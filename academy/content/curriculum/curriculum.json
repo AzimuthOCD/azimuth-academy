@@ -1,0 +1,1149 @@
+{
+  "source": {
+    "drive_file_id": "1lbJorFW2rWPyL7-1D-j3PmgOz6mzwREq9bFM6kMtwdk",
+    "title": "ERP Clinician Training",
+    "slide_count": 50,
+    "export_sha256": "8000f6526f48de694c33e72e22c8af407b20d3b7446814f7a7f407a58017c5a7"
+  },
+  "modules": [
+    {
+      "number": 1,
+      "part": 1,
+      "title": "Introduction to ERP",
+      "subtitle": "What the treatment is, where it came from, and why it works.",
+      "section_slide": 3,
+      "chunks": [
+        {
+          "slide": 4,
+          "label": "What Is ERP",
+          "title": "ERP is a behavioral form of CBT with two parts",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 4.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "PART 1",
+            "Exposure",
+            "Deliberately approach the trigger: the situation, object, image, or thought that brings on the obsession.",
+            "Targets the obsession.",
+            "PART 2",
+            "Response prevention",
+            "Refrain from the compulsion, avoidance, or reassurance seeking that would usually follow.",
+            "Targets the compulsion.",
+            "The goal is learning. The client discovers the feared outcome doesn’t happen, or that the distress is bearable and passes on its own."
+          ],
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 5,
+          "label": "History",
+          "title": "How we got here",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 5.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "1600s",
+            "The earliest reports center on religious themes.",
+            "1877",
+            "Westphal’s “Zwangsvorstellung” gives English the terms obsession and compulsion.",
+            "Early 1900s",
+            "Janet and Freud offer nerve energy and psychoanalytic explanations.",
+            "1958",
+            "Wolpe’s systematic desensitization: a fear hierarchy, gradual exposure, relaxation. Weak results for OCD.",
+            "1966",
+            "Victor Meyer adds response prevention, creating ERP for OCD.",
+            "1986 on",
+            "Foa and Kozak’s emotional processing theory, then Craske’s inhibitory learning model."
+          ],
+          "speaker_notes": [
+            "Correction from the earlier draft: ERP did not originate with a “Stanley Robinson.” Wolpe’s systematic desensitization (1958) drew on conditioning research (Pavlov, Little Albert). Victor Meyer (1966) introduced exposure with prevention of rituals for OCD. Stanley Rachman contributed later work on fear acquisition and obsessions."
+          ],
+          "status": "draft"
+        },
+        {
+          "slide": 6,
+          "label": "Indications",
+          "title": "Who benefits from exposure based treatment",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 6.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "Condition",
+            "Role of exposure",
+            "OCD",
+            "ERP is the first line psychotherapy",
+            "Body dysmorphic disorder, hoarding",
+            "ERP adapted to the disorder",
+            "Hair pulling, skin picking",
+            "Habit reversal or ComB lead; ERP plays a smaller role",
+            "Panic disorder, agoraphobia",
+            "Interoceptive and in vivo exposure",
+            "Social anxiety, specific phobia",
+            "In vivo exposure, often graded",
+            "Generalized anxiety",
+            "Exposure to worry and uncertainty within CBT",
+            "OCD and related disorders as grouped in DSM-5."
+          ],
+          "speaker_notes": [
+            "ERP is the gold standard for OCD specifically. For the anxiety disorders, the evidence supports exposure based CBT, so we describe those as exposure treatments."
+          ],
+          "status": "draft"
+        },
+        {
+          "slide": 7,
+          "label": "ERP And CBT",
+          "title": "ERP within the three waves of CBT",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 7.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "WAVE 1",
+            "Behavioral",
+            "Compulsions are reinforced by anxiety relief and block extinction.",
+            "Tools: education, exposure, response prevention.",
+            "WAVE 2",
+            "Cognitive",
+            "Anxiety comes from catastrophic misappraisals. Avoidance keeps them from being disconfirmed.",
+            "Tools: behavioral experiments, responsibility pie, examining evidence.",
+            "WAVE 3",
+            "Acceptance",
+            "Trying to control intrusive thoughts backfires. Behavior should follow values.",
+            "Tools: mindfulness, ACT.",
+            "ERP is never relaxation training, reassurance, or talk therapy about the fear. Insight oriented psychotherapy alone is ineffective for OCD."
+          ],
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 8,
+          "label": "Evidence",
+          "title": "What the outcomes show",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": true,
+          "citation": "Adapted from Saxena, S. (2024). Pharmacotherapy of obsessive compulsive disorder. IOCDF Behavior Therapy Training Institute.",
+          "source_citations": [
+            "Saxena, IOCDF BTTI 2024, citing Ruscio et al. 2010; Simpson et al.; Tolin et al. 2004; Saxena et al. 2002; Simpson et al. 2004."
+          ],
+          "needs_paraphrase": true,
+          "lines": null,
+          "speaker_notes": [],
+          "status": "draft"
+        }
+      ],
+      "objectives": [
+        {
+          "text": "Define ERP's two components and say which part of the OCD cycle each one targets.",
+          "status": "draft"
+        },
+        {
+          "text": "Explain why the aim of ERP is new learning, and name what the client can learn from an exposure.",
+          "status": "draft"
+        },
+        {
+          "text": "Trace ERP's history from systematic desensitization through response prevention to the inhibitory learning model.",
+          "status": "draft"
+        },
+        {
+          "text": "Identify which presentations use ERP as first line and which rely mainly on another method.",
+          "status": "draft"
+        },
+        {
+          "text": "Distinguish ERP from relaxation training, reassurance, and talk therapy about the fear.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "part": 1,
+      "title": "The psychology of anxiety and OCD",
+      "subtitle": "The mechanisms that keep symptoms going.",
+      "section_slide": 9,
+      "chunks": [
+        {
+          "slide": 10,
+          "label": "Definitions",
+          "title": "Obsessions raise distress. Compulsions lower it.",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 10.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "OBSESSION = TRIGGER + CORE FEAR",
+            "Trigger",
+            "The real stimulus. External, like a dirty chair or a task with responsibility. Internal, like an intrusive image of violence or blasphemy.",
+            "Core fear",
+            "The imagined consequence: “I’ll get sick and die.”",
+            "COMPULSION = FORM + INTENT",
+            "Form",
+            "Behavioral: washing, checking, repeating, asking for reassurance. Mental: counting, praying, replacing a thought, figuring it out.",
+            "Intent",
+            "Prevent the bad thing, or get reassurance that it didn’t or won’t happen."
+          ],
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 11,
+          "label": "The Anxiety Cycle",
+          "title": "The cycle that maintains OCD",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 11.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "Obsession trigger",
+            "Threat misappraisal",
+            "Anxiety",
+            "Avoidance or compulsion",
+            "No corrective experience",
+            "What feeds it",
+            "Pre-existing beliefs and environmental factors, such as family accommodation, shape how the trigger is appraised.",
+            "Negative reinforcement",
+            "The compulsion brings quick relief, so it gets repeated. The misappraisal is never tested, and danger learning grows."
+          ],
+          "speaker_notes": [
+            "Pollard’s integrated cognitive behavioral treatment model. ERP breaks the loop at two points: exposure meets the trigger, and response prevention removes the avoidant coping so a corrective experience can happen."
+          ],
+          "status": "draft"
+        },
+        {
+          "slide": 12,
+          "label": "Avoidance And Safety Behaviors",
+          "title": "How clients meet a trigger decides what they learn",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 12.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "BETTER",
+            "Exposure",
+            "Approach the trigger.",
+            "Builds safety learning.",
+            "WORSE",
+            "Primary avoidance",
+            "“Don’t go there.” The trigger is never faced.",
+            "Blocks safety learning and feeds danger learning.",
+            "WORSE",
+            "Secondary avoidance",
+            "“If you go, be sure to…” Compulsions, rituals, and pulling others in.",
+            "Blocks safety learning and feeds danger learning.",
+            "NEUTRAL",
+            "Distraction",
+            "Present with the trigger, attention elsewhere.",
+            "Blocks safety learning without feeding danger learning."
+          ],
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 13,
+          "label": "Cognitive Drivers",
+          "title": "Beliefs that drive misappraisal",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 13.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "Threat and responsibility",
+            "Overestimating danger and one’s duty to prevent it. Inflated responsibility.",
+            "Uncertainty and perfectionism",
+            "Needing to know for sure, and needing things to feel just right.",
+            "Importance and control of thoughts",
+            "Thought action fusion: thinking it makes it likelier, or is as bad as doing it.",
+            "WHY REASSURANCE MAINTAINS OCD",
+            "Reassurance works like any compulsion. Brief relief, no new learning, and a growing need for more. Family members asked for reassurance become part of the ritual."
+          ],
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 14,
+          "label": "Habituation Versus Inhibitory Learning",
+          "title": "Danger learning and safety learning behave differently",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 14.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "Danger associations",
+            "Safety associations",
+            "Generalize fast across contexts",
+            "Generalize slowly and stay tied to context",
+            "Persist without reinforcement",
+            "Fade without practice",
+            "Dominate when safety learning is weak",
+            "Must be strong enough to inhibit danger",
+            "Anxiety doesn’t have to drop during an exposure for it to work.",
+            "Exposures don’t have to be strictly sequential or graduated.",
+            "Vary contexts so safety learning generalizes, and keep practicing so it lasts."
+          ],
+          "speaker_notes": [
+            "Habituation models expected fear to fall within and across sessions. Inhibitory learning research (Craske et al.) shows the original fear memory remains; treatment builds a competing safety memory. That shifts the success measure from “did the anxiety go down” to “what did the client learn.”"
+          ],
+          "status": "draft"
+        },
+        {
+          "slide": 15,
+          "label": "The Core Idea",
+          "title": "Recovery means learning safety strong enough to outweigh the old danger.",
+          "kind": "callout",
+          "seeds": [],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 15.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "Relapse happens when that safety learning weakens. Repeated exposure in varied settings keeps it strong."
+          ],
+          "speaker_notes": [],
+          "status": "draft"
+        }
+      ],
+      "objectives": [
+        {
+          "text": "Break an obsession into trigger and core fear, and a compulsion into form and intent.",
+          "status": "draft"
+        },
+        {
+          "text": "Map a client's maintaining cycle, including how negative reinforcement blocks a corrective experience.",
+          "status": "draft"
+        },
+        {
+          "text": "Classify a behavior as exposure, primary avoidance, secondary avoidance, or distraction, and state what each does to safety learning.",
+          "status": "draft"
+        },
+        {
+          "text": "Explain why reassurance seeking works like any other compulsion.",
+          "status": "draft"
+        },
+        {
+          "text": "Contrast danger learning and safety learning under the inhibitory learning model, and explain why distress does not have to drop for an exposure to work.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "part": 1,
+      "title": "Assessment and case conceptualization",
+      "subtitle": "Understanding the person behind the symptoms.",
+      "section_slide": 16,
+      "chunks": [
+        {
+          "slide": 17,
+          "label": "Differential Diagnosis",
+          "title": "Rule out what only looks like OCD",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 17.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "Obsession or something else?",
+            "Worry about real life problems",
+            "Depressive rumination",
+            "Preoccupation or stalking",
+            "Poor insight versus psychosis",
+            "Compulsion or something else?",
+            "Tic",
+            "Addiction or impulsive behavior",
+            "OCPD traits the person values",
+            "OCD and related disorders",
+            "OCD",
+            "Body dysmorphic disorder",
+            "Hoarding disorder",
+            "Trichotillomania",
+            "Excoriation",
+            "Substance or medically induced"
+          ],
+          "speaker_notes": [
+            "DSM-5 grouping. Under DSM-5 the client no longer has to recognize the obsessions or compulsions as excessive; insight is specified as good or fair, poor, or absent/delusional."
+          ],
+          "status": "draft"
+        },
+        {
+          "slide": 18,
+          "label": "Baseline Measures",
+          "title": "Measure at intake and through treatment",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 18.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "Measure",
+            "Use",
+            "Y-BOCS, CY-BOCS (and second editions)",
+            "Clinician rated severity and symptom checklist",
+            "OCI-R",
+            "Self report OCD symptoms by dimension",
+            "DOCS",
+            "Self report, dimensional",
+            "PHQ-9, GAD-7",
+            "Depression and anxiety comorbidity",
+            "SUDS (0 to 10 or 0 to 100)",
+            "Moment to moment distress; keep the name and scale consistent",
+            "Y-BOCS RESPONSE BENCHMARKS",
+            "35% or greater drop: response. 25 to 35%: partial response. Under 25%: nonresponse."
+          ],
+          "speaker_notes": [
+            "Benchmarks from Pallanti et al. (2002), as presented by Saxena. Response also requires a clinical global impression of much or very much improved."
+          ],
+          "status": "draft"
+        },
+        {
+          "slide": 19,
+          "label": "Comorbidity And Risk",
+          "title": "Screen for comorbidity and risk at every intake",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": true,
+          "citation": "Adapted from Saxena, S. (2024). Pharmacotherapy of obsessive compulsive disorder. IOCDF Behavior Therapy Training Institute.",
+          "source_citations": [
+            "Saxena, IOCDF BTTI 2024; Pinto et al. 2006 (Brown Longitudinal OC Study)."
+          ],
+          "needs_paraphrase": true,
+          "lines": null,
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 20,
+          "label": "Cognitive Behavioral Assessment",
+          "title": "Four questions drive the assessment",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": true,
+          "citation": "Adapted from Pollard, C. A. (2024). Cognitive behavioral therapy of OCD. IOCDF Behavior Therapy Training Institute.",
+          "source_citations": [],
+          "needs_paraphrase": true,
+          "lines": null,
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 21,
+          "label": "Case Formulation",
+          "title": "The case formulation template",
+          "kind": "teaching",
+          "seeds": [
+            "formulation_template"
+          ],
+          "btti_derived": true,
+          "citation": "Adapted from Pollard, C. A. (2024). Cognitive behavioral therapy of OCD. IOCDF Behavior Therapy Training Institute.",
+          "source_citations": [],
+          "needs_paraphrase": true,
+          "lines": null,
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 22,
+          "label": "Core Fear",
+          "title": "Help the client name a usable core fear",
+          "kind": "teaching",
+          "seeds": [
+            "core_fear_quality"
+          ],
+          "btti_derived": true,
+          "citation": "Adapted from Pollard, C. A. (2024). Cognitive behavioral therapy of OCD. IOCDF Behavior Therapy Training Institute.",
+          "source_citations": [],
+          "needs_paraphrase": true,
+          "lines": null,
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 23,
+          "label": "Core Fear",
+          "title": "Three categories of core fear",
+          "kind": "teaching",
+          "seeds": [
+            "core_fear_categories"
+          ],
+          "btti_derived": true,
+          "citation": "Adapted from Pollard, C. A. (2024). Cognitive behavioral therapy of OCD. IOCDF Behavior Therapy Training Institute.",
+          "source_citations": [],
+          "needs_paraphrase": true,
+          "lines": null,
+          "speaker_notes": [],
+          "status": "draft"
+        }
+      ],
+      "objectives": [
+        {
+          "text": "Differentiate OCD from worry, rumination, tics, OCPD traits, and psychosis.",
+          "status": "draft"
+        },
+        {
+          "text": "Select baseline measures and interpret Y-BOCS change against response benchmarks.",
+          "status": "draft"
+        },
+        {
+          "text": "Screen for comorbidity and suicide risk at intake, and document it.",
+          "status": "draft"
+        },
+        {
+          "text": "Write a case formulation in the trigger, compulsion, catastrophe format.",
+          "status": "draft"
+        },
+        {
+          "text": "Name a usable core fear and assign it to one of the three core fear categories.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "part": 2,
+      "title": "Building the fear and avoidance hierarchy",
+      "subtitle": "Turning the formulation into a treatment roadmap.",
+      "section_slide": 24,
+      "chunks": [
+        {
+          "slide": 25,
+          "label": "The FAH",
+          "title": "Build the hierarchy with the client",
+          "kind": "teaching",
+          "seeds": [
+            "hierarchy_example"
+          ],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 25.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "Steps",
+            "List feared stimuli, feared outcomes, avoidance, and safety behaviors.",
+            "Rate each item with SUDS.",
+            "Choose a delivery format: graded, incremental, or flooding.",
+            "Mark items suited to imaginal exposure.",
+            "Revise it when the formulation changes or items stop teaching anything.",
+            "EXAMPLE: CONTAMINATION (FEAR OF HIV)",
+            "Challenge",
+            "Items",
+            "Low (1 to 3)",
+            "Touch chairs, pens, dishes, utensils",
+            "Medium (4 to 6)",
+            "Use a shared telephone",
+            "High (7 to 10)",
+            "Shake hands",
+            "The hierarchy guides order but isn’t a rigid ladder. Mixing difficulty can strengthen learning."
+          ],
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 26,
+          "label": "Interactive Exercise",
+          "title": "Exercise: build an FAH",
+          "kind": "exercise",
+          "seeds": [
+            "hierarchy_vignette_worked_example"
+          ],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 26.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "VIGNETTE",
+            "An adult client fears that hitting a bump while driving means he ran someone over. He avoids driving alone, checks his mirrors, retraces routes, and asks his wife whether he could have hurt anyone. Before leaving home he walks every room to make sure nothing could cause harm.",
+            "YOUR TASK",
+            "1. Write the formulation: trigger, compulsion, core fear.",
+            "2. Name the core fear category.",
+            "3. List triggers and rate SUDS.",
+            "4. Identify RP targets, including reassurance.",
+            "5. Sort items into low, medium, and high."
+          ],
+          "speaker_notes": [
+            "Answer key (Pollard harm case). Core fear: the distress of uncertainty will be intolerable and unending (category 2). Low: drive over a bump with a passenger; walk through the bedroom normally and leave. Medium: drive over a bump alone; walk through the den normally and leave. High: drive over a bump alone on a street with pedestrians; walk through the kitchen normally and leave. RP: one glance normal check; no retracing; reassurance book with the spouse."
+          ],
+          "status": "draft"
+        }
+      ],
+      "objectives": [
+        {
+          "text": "Build a fear and avoidance hierarchy with a client from a formulation, with SUDS ratings.",
+          "status": "draft"
+        },
+        {
+          "text": "Identify response prevention targets, including reassurance and covert rituals.",
+          "status": "draft"
+        },
+        {
+          "text": "Explain why a hierarchy guides order without being a rigid ladder, and when mixing difficulty helps learning.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "part": 2,
+      "title": "Conducting an ERP session",
+      "subtitle": "From the treatment plan to the exposure itself.",
+      "section_slide": 27,
+      "chunks": [
+        {
+          "slide": 28,
+          "label": "Course Of Treatment",
+          "title": "Five steps of treatment",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": true,
+          "citation": "Adapted from Pollard, C. A. (2024). Cognitive behavioral therapy of OCD. IOCDF Behavior Therapy Training Institute.",
+          "source_citations": [],
+          "needs_paraphrase": true,
+          "lines": null,
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 29,
+          "label": "Session Flow",
+          "title": "Before, during, and after the exposure",
+          "kind": "teaching",
+          "seeds": [
+            "session_flow_rubric"
+          ],
+          "btti_derived": true,
+          "citation": "Adapted from Pollard, C. A. (2024). Cognitive behavioral therapy of OCD. IOCDF Behavior Therapy Training Institute.",
+          "source_citations": [],
+          "needs_paraphrase": true,
+          "lines": null,
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 30,
+          "label": "Response Prevention",
+          "title": "Write response prevention guidelines",
+          "kind": "teaching",
+          "seeds": [
+            "response_prevention_format",
+            "write_rp_rules_exercise"
+          ],
+          "btti_derived": true,
+          "citation": "Adapted from Pollard, C. A. (2024). Cognitive behavioral therapy of OCD. IOCDF Behavior Therapy Training Institute.",
+          "source_citations": [],
+          "needs_paraphrase": true,
+          "lines": null,
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 31,
+          "label": "Coping Skills",
+          "title": "Coping during exposure serves learning",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": true,
+          "citation": "Adapted from Pollard, C. A. (2024). Cognitive behavioral therapy of OCD. IOCDF Behavior Therapy Training Institute.",
+          "source_citations": [],
+          "needs_paraphrase": true,
+          "lines": null,
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 32,
+          "label": "Homework",
+          "title": "Homework and monitoring",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 32.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "Setting homework",
+            "Aim for the progress zone: hard enough to learn from, doable enough to succeed.",
+            "Most ERP happens between sessions. Schedule it.",
+            "Adjust difficulty up or down based on performance.",
+            "Meet non-adherence with empathy and problem solving.",
+            "On telehealth, the client’s home is the exposure site. Use it.",
+            "Monitoring",
+            "Track adherence to exposure and RP, distress, outcome, and what was learned.",
+            "Use forms or portal messages between sessions.",
+            "Monitoring raises accountability.",
+            "Document progress against baseline measures."
+          ],
+          "speaker_notes": [],
+          "status": "draft"
+        }
+      ],
+      "objectives": [
+        {
+          "text": "Sequence an ERP session through the before, during, and after steps.",
+          "status": "draft"
+        },
+        {
+          "text": "State a feared prediction with a client and debrief it against what happened.",
+          "status": "draft"
+        },
+        {
+          "text": "Write response prevention guidelines that define normal behavior, or stop a ritual entirely when it has no normal form.",
+          "status": "draft"
+        },
+        {
+          "text": "Judge a coping strategy by its function, and spot when it has become avoidance.",
+          "status": "draft"
+        },
+        {
+          "text": "Set homework in the progress zone and respond to non-adherence with problem solving.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "part": 2,
+      "title": "The clinician’s role during ERP",
+      "subtitle": "Therapist behavior, clinical judgment, and common pitfalls.",
+      "section_slide": 33,
+      "chunks": [
+        {
+          "slide": 34,
+          "label": "Therapist Behavior",
+          "title": "What the therapist does during ERP",
+          "kind": "teaching",
+          "seeds": [
+            "fidelity_rubric_items"
+          ],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 34.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "DO",
+            "Say little and let the exposure teach.",
+            "Model the task if needed.",
+            "Praise even small steps.",
+            "Watch for secondary avoidance and covert rituals.",
+            "Balance validation with challenge; know when to push and when to slow down.",
+            "Keep the alliance collaborative through ambivalence.",
+            "AVOID",
+            "Becoming a source of reassurance or certainty.",
+            "Over-monitoring anxiety levels.",
+            "Letting ERP itself become a safety behavior.",
+            "Accommodating OCD to ease your own discomfort.",
+            "Exposures that miss the maintaining mechanism."
+          ],
+          "speaker_notes": [
+            "Therapist anxiety is normal. If you find yourself softening an exposure or answering a reassurance question, name it in supervision."
+          ],
+          "status": "draft"
+        }
+      ],
+      "objectives": [
+        {
+          "text": "Coach an exposure without becoming a source of reassurance or certainty.",
+          "status": "draft"
+        },
+        {
+          "text": "Notice secondary avoidance and covert rituals during an exposure.",
+          "status": "draft"
+        },
+        {
+          "text": "Balance validation with challenge, and decide when to push and when to slow down.",
+          "status": "draft"
+        },
+        {
+          "text": "Recognize your own urge to accommodate OCD and choose a response that keeps the exposure working.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "part": 3,
+      "title": "Specialized OCD presentations",
+      "subtitle": "Four worked cases and the wider range of themes.",
+      "section_slide": 35,
+      "chunks": [
+        {
+          "slide": 36,
+          "label": "Case 1",
+          "title": "Contamination",
+          "kind": "teaching",
+          "seeds": [
+            "worked_case_contamination"
+          ],
+          "btti_derived": true,
+          "citation": "Adapted from Pollard, C. A. (2024). Cognitive behavioral therapy of OCD. IOCDF Behavior Therapy Training Institute.",
+          "source_citations": [],
+          "needs_paraphrase": true,
+          "lines": null,
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 37,
+          "label": "Case 2",
+          "title": "Harm and checking",
+          "kind": "teaching",
+          "seeds": [
+            "worked_case_harm_checking"
+          ],
+          "btti_derived": true,
+          "citation": "Adapted from Pollard, C. A. (2024). Cognitive behavioral therapy of OCD. IOCDF Behavior Therapy Training Institute.",
+          "source_citations": [],
+          "needs_paraphrase": true,
+          "lines": null,
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 38,
+          "label": "Case 3",
+          "title": "Scrupulosity",
+          "kind": "teaching",
+          "seeds": [
+            "worked_case_scrupulosity"
+          ],
+          "btti_derived": true,
+          "citation": "Adapted from Pollard, C. A. (2024). Cognitive behavioral therapy of OCD. IOCDF Behavior Therapy Training Institute.",
+          "source_citations": [],
+          "needs_paraphrase": true,
+          "lines": null,
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 39,
+          "label": "Case 4",
+          "title": "Just right and symmetry",
+          "kind": "teaching",
+          "seeds": [
+            "worked_case_just_right"
+          ],
+          "btti_derived": true,
+          "citation": "Adapted from Pollard, C. A. (2024). Cognitive behavioral therapy of OCD. IOCDF Behavior Therapy Training Institute.",
+          "source_citations": [],
+          "needs_paraphrase": true,
+          "lines": null,
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 40,
+          "label": "Other Presentations",
+          "title": "Other themes and exposure tools",
+          "kind": "teaching",
+          "seeds": [
+            "faded_vignette_themes"
+          ],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 40.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "Themes",
+            "Relationship OCD",
+            "Harm OCD",
+            "Sexual orientation and sexual intrusive thoughts",
+            "Contamination and health",
+            "Existential OCD",
+            "“Pure O” is a misleading label. These clients have compulsions; they’re mental.",
+            "Tools",
+            "Imaginal exposure scripts",
+            "Loop recordings of intrusive thoughts",
+            "Uncertainty exposures",
+            "Values based exposures",
+            "Planned contact with triggers in daily life"
+          ],
+          "speaker_notes": [],
+          "status": "draft"
+        }
+      ],
+      "objectives": [
+        {
+          "text": "Formulate and plan treatment for contamination, harm and checking, scrupulosity, and just right presentations.",
+          "status": "draft"
+        },
+        {
+          "text": "Apply the same formulation to relationship, sexual intrusive thought, existential, and health themes.",
+          "status": "draft"
+        },
+        {
+          "text": "Identify mental compulsions in presentations labeled pure O.",
+          "status": "draft"
+        },
+        {
+          "text": "Choose among imaginal scripts, loop recordings, uncertainty exposures, and values based exposures.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "part": 3,
+      "title": "ERP beyond OCD",
+      "subtitle": "Applying exposure principles across diagnoses.",
+      "section_slide": 41,
+      "chunks": [
+        {
+          "slide": 42,
+          "label": "Across Diagnoses",
+          "title": "Matching the exposure to the presentation",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 42.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "Presentation",
+            "Exposure focus",
+            "Generalized anxiety",
+            "Imaginal exposure to worry and uncertainty; cut reassurance and overpreparing",
+            "Specific phobia",
+            "In vivo exposure, graded or intensive",
+            "Social anxiety",
+            "Feared social situations with safety behaviors dropped",
+            "Panic disorder",
+            "Interoceptive exposure: bring on the feared body sensations",
+            "Agoraphobia",
+            "Places avoided for fear of panic or no escape",
+            "BDD, hoarding",
+            "Appearance and mirror exposures; discarding and not acquiring",
+            "Hair pulling, skin picking",
+            "Habit reversal and ComB: awareness and competing responses, a different mechanism than ERP"
+          ],
+          "speaker_notes": [],
+          "status": "draft"
+        }
+      ],
+      "objectives": [
+        {
+          "text": "Match the exposure focus to generalized anxiety, phobia, social anxiety, panic, agoraphobia, BDD, and hoarding.",
+          "status": "draft"
+        },
+        {
+          "text": "Explain why hair pulling and skin picking call for habit reversal or ComB rather than ERP as the lead treatment.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "part": 3,
+      "title": "Troubleshooting treatment",
+      "subtitle": "What to check when ERP isn’t going as planned, including medication and level of care.",
+      "section_slide": 43,
+      "chunks": [
+        {
+          "slide": 44,
+          "label": "Troubleshooting",
+          "title": "When ERP stalls, check these first",
+          "kind": "teaching",
+          "seeds": [
+            "troubleshooting_scenarios"
+          ],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 44.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "Problem",
+            "Check",
+            "Refusal or avoidance",
+            "Engagement and rationale; is the step too big?",
+            "Homework not done",
+            "Scheduling, difficulty, understanding of the purpose",
+            "Exposures feel ineffective",
+            "Hidden or mental rituals; does it target the core fear?",
+            "Repeated reassurance seeking",
+            "Family accommodation; reassurance plan",
+            "Plateau",
+            "Reassess the formulation; vary contexts",
+            "Too hard or too easy",
+            "Return to the progress zone",
+            "Partial or no response",
+            "Dose and duration of ERP, medication, comorbidity, wrong diagnosis, chronic stressors"
+          ],
+          "speaker_notes": [
+            "Saxena’s common reasons for treatment refractory OCD: inadequate dose or duration of drug or CBT, wrong type of treatment, non-compliance or poor insight, family accommodation, substance abuse, wrong diagnosis, severe chronic stressors, and true non-response. His complex case improved only after the client stopped doing mental rituals during ERP in an intensive program."
+          ],
+          "status": "draft"
+        },
+        {
+          "slide": 45,
+          "label": "Medication",
+          "title": "What therapists should know about medication",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": true,
+          "citation": "Adapted from Saxena, S. (2024). Pharmacotherapy of obsessive compulsive disorder. IOCDF Behavior Therapy Training Institute.",
+          "source_citations": [
+            "Prescribing belongs to the prescriber. Coordinate with a signed release. Saxena, IOCDF BTTI 2024."
+          ],
+          "needs_paraphrase": true,
+          "lines": null,
+          "speaker_notes": [],
+          "status": "draft"
+        },
+        {
+          "slide": 46,
+          "label": "Level Of Care",
+          "title": "When to step up the level of care",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 46.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "IOP OR PHP",
+            "70 to 80%",
+            "respond over 4 to 8 weeks, with a 40 to 50% drop in OCD severity. Also effective for BDD and hoarding.",
+            "RESIDENTIAL",
+            "30%",
+            "average drop in OCD severity over about 66 days.",
+            "INPATIENT",
+            "34%",
+            "average drop in OCD severity over about 102 days.",
+            "Refer when adequate outpatient ERP plus an SRI trial hasn’t worked, or when severity, risk, or comorbidity outpace weekly care. Neuromodulation (TMS, DBS, surgical options) is reserved for the most refractory cases."
+          ],
+          "speaker_notes": [],
+          "status": "draft"
+        }
+      ],
+      "objectives": [
+        {
+          "text": "Work through the troubleshooting checks when ERP stalls, from engagement to hidden rituals to accommodation.",
+          "status": "draft"
+        },
+        {
+          "text": "Describe first line SRI treatment, what makes a fair trial, and the therapist's coordinating role.",
+          "status": "draft"
+        },
+        {
+          "text": "Decide when to recommend a higher level of care.",
+          "status": "draft"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "part": 3,
+      "title": "Progress and relapse prevention",
+      "subtitle": "Measuring outcomes, building independence, and making gains last.",
+      "section_slide": 47,
+      "chunks": [
+        {
+          "slide": 48,
+          "label": "Generalization And Relapse Prevention",
+          "title": "Make the gains last",
+          "kind": "teaching",
+          "seeds": [],
+          "btti_derived": false,
+          "citation": "Azimuth Behavioral Health, ERP Clinician Training, slide 48.",
+          "source_citations": [],
+          "needs_paraphrase": false,
+          "lines": [
+            "Progress and step down",
+            "Re-measure regularly with Y-BOCS or OCI-R against baseline.",
+            "Move from twice weekly to weekly sessions when appropriate.",
+            "Generalize exposures across settings outside therapy.",
+            "Build independence: the client designs their own exposures.",
+            "Assess discharge readiness.",
+            "Relapse prevention",
+            "Normalize setbacks.",
+            "Identify early warning signs and likely triggers.",
+            "Tell a setback apart from a relapse.",
+            "Agree on a plan for setbacks.",
+            "Set follow up and booster sessions.",
+            "Live by values instead of avoidance."
+          ],
+          "speaker_notes": [],
+          "status": "draft"
+        }
+      ],
+      "objectives": [
+        {
+          "text": "Track progress against baseline measures and judge readiness to step down or discharge.",
+          "status": "draft"
+        },
+        {
+          "text": "Build independence so the client designs their own exposures.",
+          "status": "draft"
+        },
+        {
+          "text": "Write a relapse prevention plan with warning signs, a setback plan, and booster sessions.",
+          "status": "draft"
+        },
+        {
+          "text": "Tell a setback apart from a relapse.",
+          "status": "draft"
+        }
+      ]
+    }
+  ],
+  "takeaways": [
+    {
+      "n": 1,
+      "text": "Formulate first: trigger, compulsion, core fear.",
+      "status": "draft"
+    },
+    {
+      "n": 2,
+      "text": "Exposure builds safety learning. Avoidance and rituals block it.",
+      "status": "draft"
+    },
+    {
+      "n": 3,
+      "text": "Response prevention needs written rules for normal behavior.",
+      "status": "draft"
+    },
+    {
+      "n": 4,
+      "text": "Distress doesn’t have to drop for an exposure to work.",
+      "status": "draft"
+    },
+    {
+      "n": 5,
+      "text": "When response stalls, look at rituals, accommodation, medication, and level of care.",
+      "status": "draft"
+    }
+  ],
+  "references": [
+    "Pollard, C. A. (2024). Cognitive behavioral therapy of OCD. IOCDF Behavior Therapy Training Institute.",
+    "Saxena, S. (2024). Pharmacotherapy of obsessive compulsive disorder. IOCDF Behavior Therapy Training Institute.",
+    "Varghese, A. ERP training outline. Azimuth Behavioral Health.",
+    "Foa, E. B., & Kozak, M. J. (1986). Psychological Bulletin, 99.",
+    "Craske, M. G., et al. (2008). Behaviour Research and Therapy, 46.",
+    "Goodman, W. K., et al. (1989). Archives of General Psychiatry, 46.",
+    "Foa, E. B., et al. (2002). Psychological Assessment, 14.",
+    "Pinto, A., et al. (2006). Journal of Clinical Psychiatry, 67.",
+    "Clark, D. A. (2004). Cognitive Behavioral Therapy for OCD. Guilford.",
+    "Eifert, G., & Forsyth, J. (2005). ACT for Anxiety Disorders. New Harbinger.",
+    "Grayson, J. (2005). Freedom From OCD. Penguin."
+  ],
+  "framing_flags": []
+}

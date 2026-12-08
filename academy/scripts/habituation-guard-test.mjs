@@ -18,6 +18,10 @@ const FLAG = [
   "Success means the distress went down by the end of the session.",
   "Anxiety coming down tells you the exposure worked.",
   "End the exposure once there is a 50% reduction in SUDS.",
+  "Keep going until SUDS drops by half.",
+  "Stop when the anxiety has come down by 50%.",
+  "The habituation model explains how ERP works.",
+  "We shifted from talking about learning to waiting until the anxiety comes down.",
   "Over time the client will get used to touching the doorknob.",
   "Exposure works through habituation.",
   "Repeated exposure lets the client habituate to the trigger.",
@@ -29,6 +33,11 @@ const PASS = [
   "The goal is learning. The client discovers the feared outcome doesn't happen, or that the distress is bearable and passes on its own.",
   "Never learns: uncertainty is tolerable and fades",
   "Never learns: the feeling passes without harm",
+  // Deck speaker notes and outcome statistics the guard once flagged
+  // (slides 14 and 46, found by the first ingestion run).
+  "Habituation models expected fear to fall within and across sessions.",
+  "That shifts the success measure from \u201cdid the anxiety go down\u201d to \u201cwhat did the client learn.\u201d",
+  "IOP or PHP: 70 to 80% respond over 4 to 8 weeks, with a 40 to 50% drop in OCD severity.",
   // Contrast and correct teaching.
   "Anxiety doesn't have to drop during an exposure for it to work.",
   "Distress does not need to come down for the exposure to succeed.",

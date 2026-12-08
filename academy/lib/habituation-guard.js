@@ -61,7 +61,10 @@ const PATTERNS = [
   },
   {
     id: "percent_reduction_rule",
-    re: /\b(?:50|fifty)\s?(?:%|percent)\s+(?:drop|reduction|decrease)\b|\b(?:drop|reduce|cut)s?\s+(?:by\s+)?(?:half|50\s?%)/i,
+    // Scoped to in-session distress measures. "A 40 to 50% drop in OCD
+    // severity" (slide 46, Y-BOCS outcomes for intensive programs) is an
+    // outcome statistic and must pass.
+    re: new RegExp(`\\b(?:50|fifty)\\s?(?:%|percent)\\s+(?:drop|reduction|decrease)\\s+(?:in|of)\\s+(?:the\\s+|their\\s+|your\\s+)?${DISTRESS}|\\b${DISTRESS}\\s+(?:\\w+\\s+){0,3}?(?:drops?|reduces?|falls?|is cut|comes? down)\\s+(?:by\\s+)?(?:half|50\\s?%)`, "i"),
     why: "Uses the 50% SUDS reduction rule as an exposure endpoint.",
   },
   {
@@ -90,6 +93,12 @@ const CONTRAST = new RegExp(
     "\\bnot\\s+(?:through|by|via|because of)\\b",
     "\\b(?:rather than|instead of|versus|vs\\.?|as opposed to|regardless of|whether or not|even if|even when|no longer|outdated|older model|myth|misconception)\\b",
     "\\binhibitory learning\\b",
+    // Describing the older model in the past tense, as Module 2 does:
+    // "Habituation models expected fear to fall within and across sessions."
+    "\\bhabituation (?:models?|theory|account)s? (?:expected|assumed|predicted|held|proposed)\\b",
+    // Describing the move away from it: "shifts the success measure from 'did
+    // the anxiety go down' to 'what did the client learn'."
+    "\\b(?:shift|shifts|shifted|moves|moved)\\b[^.?!]{0,40}\\bfrom\\b[^.?!]{1,80}\\bto\\b[^.?!]{0,10}\\bwhat\\b[^.?!]{0,30}\\blearn",
   ].join("|"),
   "i"
 );

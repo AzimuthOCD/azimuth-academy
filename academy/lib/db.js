@@ -294,7 +294,15 @@ export function migrate(d) {
       created_at TEXT NOT NULL DEFAULT (datetime('now'))
     );
   `);
+  addColumn(d, "curriculum_sources", "export_sha256", "TEXT");
   seedModules(d);
+}
+
+// Additive, idempotent column add. SQLite has no ADD COLUMN IF NOT EXISTS, so
+// check first; a second boot is then a no-op rather than an error.
+function addColumn(d, table, column, type) {
+  const cols = d.prepare(`PRAGMA table_info(${table})`).all().map((c) => c.name);
+  if (!cols.includes(column)) d.exec(`ALTER TABLE ${table} ADD COLUMN ${column} ${type}`);
 }
 
 // Structure only: numbers, parts and titles straight from the deck's overview
