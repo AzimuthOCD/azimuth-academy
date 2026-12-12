@@ -35,6 +35,8 @@ export default async function Supervise() {
               <p className="queue-meta">
                 <span className={`chip ${i.clearance.colead ? "chip-on" : ""}`}>{i.clearance.colead ? "Cleared to co-lead" : "Not cleared to co-lead"}</span>
                 <span className={`chip ${i.clearance.solo ? "chip-on" : ""}`}>{i.clearance.solo ? "Cleared for solo ERP cases" : "Not cleared for solo cases"}</span>
+                {i.maintenance?.overdue && <span className="chip chip-warn">Maintenance overdue</span>}
+                {i.maintenance?.flagged && <span className="chip chip-warn">Maintenance result to discuss</span>}
               </p>
             </li>
           ))}

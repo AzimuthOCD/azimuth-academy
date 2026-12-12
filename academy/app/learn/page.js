@@ -4,6 +4,7 @@ import { currentUser, hasRole } from "../../lib/auth.js";
 import { overview, dueCount, CHECKPOINT_PASS } from "../../lib/learn.js";
 import { attitudesStatus } from "../../lib/attitudes.js";
 import { capstoneOpen, capstoneState, CAPSTONE_AFTER_MODULE } from "../../lib/capstone.js";
+import { maintenanceDue } from "../../lib/maintenance.js";
 
 export const dynamic = "force-dynamic";
 
@@ -25,6 +26,7 @@ export default async function Learn() {
   const due = dueCount(user.id);
   const check = attitudesStatus(user.id).due;
   const capstone = capstoneState(user.id);
+  const upkeep = maintenanceDue(user.id);
   const capstoneReached = capstone || capstoneOpen(user.id);
 
   return (
@@ -35,6 +37,18 @@ export default async function Learn() {
           <h2>Beliefs about exposure</h2>
           <p className="muted">A five minute check ({check.label.toLowerCase()}). {check.blocksFromModule ? `It comes before module ${check.blocksFromModule}.` : "It comes before your final signoff."}</p>
           <p><Link className="btn" href="/learn/attitudes">Start the check</Link></p>
+        </div>
+      )}
+      {upkeep && (
+        <div className="card">
+          <h2>Maintenance</h2>
+          <p className="muted">
+            {[
+              upkeep.sets.length === 1 ? `Review set ${upkeep.sets[0]} is ready.` : upkeep.sets.length ? `Review sets ${upkeep.sets.join(" and ")} are ready.` : "",
+              upkeep.monthly ? `This month's rehearsal: ${upkeep.monthly}.` : "",
+            ].filter(Boolean).join(" ") || "Nothing due right now."}
+          </p>
+          <p><Link className="btn" href="/learn/maintenance">Go to maintenance</Link></p>
         </div>
       )}
       {capstoneReached && (

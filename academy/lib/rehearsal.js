@@ -30,6 +30,9 @@ export const MIN_INTERN_TURNS = 6;
 export const MAX_INTERN_TURNS = 60;
 export const TURN_MAX_CHARS = 1500;
 export const PAUSE = "/pause";
+// Monthly maintenance rehearsals after final signoff (lib/maintenance.js) are
+// stored as this week. Like capstone sessions, they never touch module progress.
+export const MAINTENANCE_WEEK = 12;
 
 // Test seam, same as lib/grade.js: offline mocks only.
 export const testHooks = { clientReply: null, graderReply: null };
@@ -46,8 +49,11 @@ function moduleRow(n) {
 // is scored on that module's rubric, the same one the intern passed there.
 const MODULE_BY_SKILL = Object.fromEntries(Object.entries(SKILL_BY_MODULE).map(([n, skill]) => [skill, Number(n)]));
 
+// Capstone and maintenance sessions aren't a module's own rehearsal.
+const outsideModules = (r) => Boolean(r.capstone_id) || r.week === MAINTENANCE_WEEK;
+
 function rubricModule(r) {
-  return moduleRow(r.capstone_id ? MODULE_BY_SKILL[r.skill] : r.week);
+  return moduleRow(outsideModules(r) ? MODULE_BY_SKILL[r.skill] : r.week);
 }
 
 export function approvedRubric(moduleId, skill) {
@@ -124,7 +130,10 @@ export function rehearsalView(internId, id) {
   return {
     id: r.id, status: r.status, module: r.week, skill: r.skill, skillLabel: SKILL_LABELS[r.skill], startedAt: r.started_at,
     capstone: r.capstone_id || null,
-    back: r.capstone_id ? { href: "/learn/capstone", label: "the capstone" } : { href: `/learn/${r.week}`, label: "the module" },
+    maintenance: r.week === MAINTENANCE_WEEK,
+    back: r.capstone_id ? { href: "/learn/capstone", label: "the capstone" }
+      : r.week === MAINTENANCE_WEEK ? { href: "/learn/maintenance", label: "maintenance" }
+      : { href: `/learn/${r.week}`, label: "the module" },
     presenting: v.payload.presenting, subtype: v.payload.subtype,
     turns: turns.map(({ role, body }) => ({ role, body })),
     internTurns: internTurns(turns).length, minTurns: MIN_INTERN_TURNS, maxTurns: MAX_INTERN_TURNS,
@@ -405,9 +414,9 @@ export async function endRehearsal(internId, id) {
         VALUES (?,?,?,?,?,?,?,?)`).run(r.id, rubric.id, JSON.stringify(result.scores), JSON.stringify(result.strengths),
         JSON.stringify(result.misses), result.tryNext, passed ? 1 : 0, model);
       d.prepare("UPDATE rehearsals SET status = 'graded' WHERE id = ?").run(r.id);
-      // A capstone session counts toward the capstone, not the module, which
-      // the intern already passed. lib/capstone.js settles it below.
-      if (!r.capstone_id) {
+      // A capstone or maintenance session doesn't count toward the module,
+      // which the intern already passed. lib/capstone.js settles a capstone below.
+      if (!outsideModules(r)) {
         const row = d.prepare("SELECT * FROM module_progress WHERE intern_id = ? AND module_id = ?").get(internId, mod.id);
         const best = Math.max(row?.rehearsal_best ?? 0, mean);
         // A pass finishes the module only alongside a passed checkpoint, which

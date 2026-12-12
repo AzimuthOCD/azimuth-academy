@@ -243,6 +243,23 @@ export function migrate(d) {
       passed_at TEXT
     );
 
+    -- Maintenance after final signoff: the review sets at about 1, 2 and 3
+    -- months. Items are fixed when the set is opened, so a reload shows the
+    -- same questions. Tied to the signoff that started the clock; a revoked
+    -- and re-given signoff starts a new cycle and keeps the old rows.
+    CREATE TABLE IF NOT EXISTS maintenance_reviews (
+      id INTEGER PRIMARY KEY,
+      intern_id INTEGER NOT NULL REFERENCES users(id),
+      signoff_id INTEGER NOT NULL REFERENCES signoffs(id),
+      set_number INTEGER NOT NULL,
+      items_json TEXT NOT NULL,
+      answers_json TEXT,
+      score REAL,
+      started_at TEXT NOT NULL DEFAULT (datetime('now')),
+      completed_at TEXT,
+      UNIQUE (signoff_id, set_number)
+    );
+
     CREATE TABLE IF NOT EXISTS rehearsal_turns (
       id INTEGER PRIMARY KEY,
       rehearsal_id INTEGER NOT NULL REFERENCES rehearsals(id),
