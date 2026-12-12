@@ -28,7 +28,7 @@ export default async function RehearsalReview({ params }) {
     <main className="wide">
       <p className="small"><Link href={`/supervise/${r.intern.id}`}>Back to {r.intern.name}</Link></p>
       <h1>Rehearsal: {r.skillLabel}</h1>
-      <p className="small muted">Module {r.module}. Started {moment(r.startedAt)}.{r.endedAt ? ` Ended ${moment(r.endedAt)}.` : ""}</p>
+      <p className="small muted">{r.capstone ? "Capstone" : `Module ${r.module}`}. Started {moment(r.startedAt)}.{r.endedAt ? ` Ended ${moment(r.endedAt)}.` : ""}</p>
 
       <div className="card">
         <h2>The case</h2>

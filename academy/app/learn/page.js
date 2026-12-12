@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 import { currentUser, hasRole } from "../../lib/auth.js";
 import { overview, dueCount, CHECKPOINT_PASS } from "../../lib/learn.js";
 import { attitudesStatus } from "../../lib/attitudes.js";
+import { capstoneOpen, capstoneState, CAPSTONE_AFTER_MODULE } from "../../lib/capstone.js";
 
 export const dynamic = "force-dynamic";
 
@@ -23,6 +24,8 @@ export default async function Learn() {
   const mods = overview(user.id);
   const due = dueCount(user.id);
   const check = attitudesStatus(user.id).due;
+  const capstone = capstoneState(user.id);
+  const capstoneReached = capstone || capstoneOpen(user.id);
 
   return (
     <main>
@@ -32,6 +35,17 @@ export default async function Learn() {
           <h2>Beliefs about exposure</h2>
           <p className="muted">A five minute check ({check.label.toLowerCase()}). {check.blocksFromModule ? `It comes before module ${check.blocksFromModule}.` : "It comes before your final signoff."}</p>
           <p><Link className="btn" href="/learn/attitudes">Start the check</Link></p>
+        </div>
+      )}
+      {capstoneReached && (
+        <div className="card">
+          <h2>Capstone</h2>
+          <p className="muted">
+            {capstone === "passed"
+              ? "Passed. Next is a live roleplay with your program supervisor, then their final signoff."
+              : `One client from assessment to relapse prevention, now that modules 1 to ${CAPSTONE_AFTER_MODULE} are passed.`}
+          </p>
+          <p><Link className="btn" href="/learn/capstone">{capstone === "passed" ? "Look back at it" : capstone ? "Continue the capstone" : "Start the capstone"}</Link></p>
         </div>
       )}
       <div className="card">

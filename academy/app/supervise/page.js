@@ -27,7 +27,7 @@ export default async function Supervise() {
           {interns.map((i) => (
             <li key={i.id} className="card">
               <h2><Link href={`/supervise/${i.id}`}>{i.name}</Link></h2>
-              <p className="small muted">{i.status === "active" ? "" : `${i.status}. `}{i.passed} of {i.modules} modules passed{i.current ? `, working on module ${i.current}` : ""}.</p>
+              <p className="small muted">{i.status === "active" ? "" : `${i.status}. `}{i.passed} of {i.modules} modules passed{i.current ? `, working on module ${i.current}` : ""}.{i.capstone === "passed" ? " Capstone passed." : i.capstone === "active" ? " Capstone in progress." : ""}</p>
               <p className="small">
                 Review retention, last {RETENTION_WINDOW_DAYS} days: {pct(i.retention)}. {i.due} review{i.due === 1 ? "" : "s"} due.
                 {i.lastRehearsal ? ` Last scored rehearsal ${day(i.lastRehearsal.at)}: ${i.lastRehearsal.mean.toFixed(1)} of 4, ${i.lastRehearsal.passed ? "passed" : "not passed"}.` : " No scored rehearsals yet."}

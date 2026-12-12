@@ -8,7 +8,7 @@ import { post } from "../../learn/post.js";
 const ORDER = ["colead_clearance", "final_competency", "azimuth_cosign"];
 const WHAT = {
   colead_clearance: (r) => `Lets the intern co-lead ERP sessions with a supervisor. Opens once modules 1 to ${r.coleadAfter} are passed. A site supervisor gives it.`,
-  final_competency: (r) => `The program supervisor's competency signoff, after all ${r.finalAfter} modules and a live roleplay with you.`,
+  final_competency: (r) => `The program supervisor's competency signoff, after all ${r.finalAfter} modules, the capstone, and a live roleplay with you.`,
   azimuth_cosign: () => "An assigned Azimuth site supervisor countersigns the final signoff before the intern carries ERP cases solo.",
 };
 
@@ -18,6 +18,7 @@ export default function SignoffPanel({ internId, actions, labels, signoffs, requ
   const router = useRouter();
   const [open, setOpen] = useState(null); // {mode: "sign"|"revoke", kind, id}
   const [text, setText] = useState("");
+  const [roleplay, setRoleplay] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState(null);
 
@@ -28,10 +29,11 @@ export default function SignoffPanel({ internId, actions, labels, signoffs, requ
     setError(null);
     try {
       await post(`/api/supervise/${internId}`, open.mode === "sign"
-        ? { action: "sign", kind: open.kind, note: text }
+        ? { action: "sign", kind: open.kind, note: text, ...(open.kind === "final_competency" ? { liveRoleplay: roleplay } : {}) }
         : { action: "revoke", signoffId: open.id, reason: text });
       setOpen(null);
       setText("");
+      setRoleplay(false);
       router.refresh();
     } catch (e) {
       setError(e.message);
@@ -42,8 +44,17 @@ export default function SignoffPanel({ internId, actions, labels, signoffs, requ
 
   function form() {
     const signing = open.mode === "sign";
+    // Spec: a live roleplay with the program supervisor comes before the
+    // final signoff. The server refuses the signoff without this box.
+    const needsRoleplay = signing && open.kind === "final_competency";
     return (
       <div className="signoff-form">
+        {needsRoleplay && (
+          <label className="check">
+            <input type="checkbox" checked={roleplay} onChange={(e) => setRoleplay(e.target.checked)} />
+            <span>I conducted the live roleplay with this intern.</span>
+          </label>
+        )}
         <FreeText
           label={signing ? "Note (optional)" : "Why is this being revoked?"}
           rows={3}
@@ -54,10 +65,10 @@ export default function SignoffPanel({ internId, actions, labels, signoffs, requ
         />
         {error && <p className="error-text" role="alert">{error}</p>}
         <div className="row">
-          <button type="button" className="btn" disabled={busy || (!signing && text.trim().length < 10)} onClick={submit}>
+          <button type="button" className="btn" disabled={busy || (!signing && text.trim().length < 10) || (needsRoleplay && !roleplay)} onClick={submit}>
             {signing ? `Sign ${labels[open.kind].toLowerCase()}` : "Revoke"}
           </button>
-          <button type="button" className="btn btn-secondary" disabled={busy} onClick={() => { setOpen(null); setText(""); setError(null); }}>Cancel</button>
+          <button type="button" className="btn btn-secondary" disabled={busy} onClick={() => { setOpen(null); setText(""); setRoleplay(false); setError(null); }}>Cancel</button>
         </div>
       </div>
     );

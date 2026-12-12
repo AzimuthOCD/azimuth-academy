@@ -21,13 +21,18 @@ import { PASS_MEAN, FAIL_SCORE } from "./rehearsal.js";
 import { SKILL_LABELS } from "./skills.js";
 import { userById, rolesFor } from "./users.js";
 import { attitudesHistory, blocksFinalSignoff } from "./attitudes.js";
+import { capstonePassed, capstoneState, capstoneSummary } from "./capstone.js";
 
 // Spec: interns may co-lead once modules 1 to 6 are passed (decision
 // 2026-12-08: clearance is a site supervisor's action, not automatic).
 export const COLEAD_AFTER_MODULE = 6;
-// Final competency needs every module passed. The capstone (week 11) and the
-// live roleplay will add to this when they're built.
+// Final competency needs every module passed, the week 11 capstone passed,
+// and the program supervisor's confirmation that they ran the live roleplay
+// (decision 2026-12-12: a required box on the signoff form, no separate record).
 export const FINAL_AFTER_MODULE = 10;
+export const CAPSTONE_REQUIRED_FOR_FINAL = true;
+// Starts the stored note of a final signoff, so the confirmation stays with it.
+export const LIVE_ROLEPLAY_NOTE = "Live roleplay conducted.";
 // Review retention is reported over this window, and over all time.
 export const RETENTION_WINDOW_DAYS = 30;
 export const NOTE_MAX = 1000;
@@ -119,14 +124,14 @@ function checkpoints(internId) {
 const meanOf = (scores) => scores.reduce((a, s) => a + s.score, 0) / (scores.length || 1);
 
 function rehearsals(internId) {
-  return getDb().prepare(`SELECT r.id, r.week, r.skill, r.status, r.started_at, r.ended_at,
+  return getDb().prepare(`SELECT r.id, r.week, r.skill, r.status, r.started_at, r.ended_at, r.capstone_id,
       (SELECT COUNT(*) FROM rehearsal_turns t WHERE t.rehearsal_id = r.id AND t.role = 'intern') AS turns,
       s.scores_json, s.passed
     FROM rehearsals r LEFT JOIN rehearsal_scores s ON s.id = (SELECT MAX(id) FROM rehearsal_scores WHERE rehearsal_id = r.id)
     WHERE r.intern_id = ? ORDER BY r.started_at, r.id`).all(internId).map((r) => {
     const scores = r.scores_json ? JSON.parse(r.scores_json) : null;
     return {
-      id: r.id, module: r.week, skill: r.skill, skillLabel: SKILL_LABELS[r.skill] || r.skill,
+      id: r.id, module: r.week, capstone: r.capstone_id || null, skill: r.skill, skillLabel: SKILL_LABELS[r.skill] || r.skill,
       status: r.status, startedAt: r.started_at, endedAt: r.ended_at, internTurns: r.turns,
       scores, mean: scores ? meanOf(scores) : null, passed: scores ? r.passed === 1 : null,
     };
@@ -184,6 +189,7 @@ function actionsFor(user, row, mods, list) {
   if (!isProgram) final.why = row.program_supervisor_id ? "Only this intern's program supervisor signs this." : "This intern has no program supervisor assigned yet.";
   else if (activeOf(list, "final_competency")) final.why = "Already signed.";
   else if (!passedThrough(mods, FINAL_AFTER_MODULE)) final.why = `Opens once all ${FINAL_AFTER_MODULE} modules are passed.`;
+  else if (CAPSTONE_REQUIRED_FOR_FINAL && !capstonePassed(row.id)) final.why = "Opens once the intern passes the capstone.";
   else if (blocksFinalSignoff(row.id)) final.why = "Opens once the intern finishes the completion attitudes check.";
   else final.can = true;
   out.final_competency = final;
@@ -210,7 +216,7 @@ function screened(fields) {
   if (!s.ok) throw new LearnError("Identifier found", 422, { phi: s.hits, surface: "signoff" });
 }
 
-export function sign(user, internId, kind, note = "") {
+export function sign(user, internId, kind, note = "", { liveRoleplay = false } = {}) {
   const row = visible(user, internId);
   if (!SIGNOFF_LABELS[kind]) throw new LearnError("Unknown signoff.");
   const text = String(note ?? "").trim();
@@ -219,10 +225,15 @@ export function sign(user, internId, kind, note = "") {
   const list = signoffs(row.id);
   const a = actionsFor(user, row, modulesFor(row.id), list)[kind];
   if (!a.can) throw new LearnError(a.why, 409);
+  // Spec: the live roleplay with the program supervisor comes before their
+  // signoff. Only true counts, so a missing or stringly value can't slip by.
+  const final = kind === "final_competency";
+  if (final && liveRoleplay !== true) throw new LearnError("Confirm you conducted the live roleplay with this intern.");
+  const stored = final ? (text ? `${LIVE_ROLEPLAY_NOTE} ${text}` : LIVE_ROLEPLAY_NOTE) : text;
   const role = kind === "final_competency" ? "program_supervisor" : "site_supervisor";
   const id = Number(getDb().prepare("INSERT INTO signoffs (intern_id, kind, signer_id, signer_role, note) VALUES (?,?,?,?,?)")
-    .run(row.id, kind, user.id, role, text).lastInsertRowid);
-  audit(`user:${user.id}`, "signoff_signed", { signoff: id, intern: row.id, kind });
+    .run(row.id, kind, user.id, role, stored).lastInsertRowid);
+  audit(`user:${user.id}`, "signoff_signed", { signoff: id, intern: row.id, kind, ...(final ? { liveRoleplay: true } : {}) });
   return { id };
 }
 
@@ -275,6 +286,7 @@ export function internList(user, now = new Date()) {
       current: mods.find((m) => m.state !== "passed" && m.state !== "locked")?.number ?? null,
       retention: ret.recentRate, due: ret.due,
       lastRehearsal: lastReh ? { mean: lastReh.mean, passed: lastReh.passed, at: lastReh.startedAt } : null,
+      capstone: capstoneState(id),
       clearance: clearance(row, signoffs(id)),
     };
   });
@@ -298,6 +310,7 @@ export function internDetail(user, internId, now = new Date()) {
     checkpoints: checkpoints(row.id),
     rehearsals: rehearsals(row.id),
     beliefs: attitudesHistory(row.id),
+    capstone: capstoneSummary(row.id),
     signoffs: list,
     clearance: clearance(row, list),
     actions: actionsFor(user, row, mods, list),
@@ -315,7 +328,7 @@ export function rehearsalForSupervisor(user, internId, rehearsalId) {
   const scores = s ? JSON.parse(s.scores_json) : null;
   return {
     intern: { id: row.id, name: row.display_name || row.email },
-    id: r.id, module: r.week, skill: r.skill, skillLabel: SKILL_LABELS[r.skill] || r.skill, status: r.status,
+    id: r.id, module: r.week, capstone: r.capstone_id || null, skill: r.skill, skillLabel: SKILL_LABELS[r.skill] || r.skill, status: r.status,
     startedAt: r.started_at, endedAt: r.ended_at,
     vignette: { title: v.title, presenting: v.presenting, subtype: v.subtype, severity: v.severity, insight: v.insight, difficulty: v.difficulty, accommodation: v.accommodation, profile: v.profile },
     turns: getDb().prepare("SELECT role, body FROM rehearsal_turns WHERE rehearsal_id = ? ORDER BY id").all(r.id),

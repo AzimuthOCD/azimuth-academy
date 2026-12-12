@@ -20,7 +20,7 @@ export async function POST(request, { params }) {
     return NextResponse.json({ error: "Bad request" }, { status: 400 });
   }
   try {
-    if (body?.action === "sign") return NextResponse.json(sign(user, Number(id), body.kind, body.note));
+    if (body?.action === "sign") return NextResponse.json(sign(user, Number(id), body.kind, body.note, { liveRoleplay: body.liveRoleplay === true }));
     if (body?.action === "revoke") {
       // The signoff has to belong to the intern in the URL.
       return NextResponse.json(revoke(user, Number(body.signoffId), body.reason, Number(id)));

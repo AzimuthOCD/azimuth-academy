@@ -5,7 +5,8 @@
 //   admin see everyone. An intern you can't see reads as missing.
 // - Looking at an intern changes nothing about their progress.
 // - Co-lead clearance is a site supervisor's, after modules 1 to 6. Final
-//   competency is the assigned program supervisor's alone, after all 10. The
+//   competency is the assigned program supervisor's alone, after all 10 and
+//   the capstone, and only with the live roleplay box ticked. The
 //   co-sign is an assigned site supervisor's, after the final signoff.
 // - Solo clearance needs the final signoff, plus the co-sign when required.
 // - Revoking needs a reason, keeps the row, and revoking a final signoff
@@ -53,6 +54,14 @@ const rejects = (fn, status, phi) => {
   try { fn(); return false; } catch (e) { return e instanceof LearnError && (!status || e.status === status) && (!phi || e.phi.length > 0); }
 };
 const why = (fn) => { try { fn(); return ""; } catch (e) { return e.message; } };
+// A passed capstone, as lib/capstone.js leaves it. Its own suite covers how
+// one gets there.
+const caseId = Number(d.prepare("INSERT INTO content (type, status, payload_json) VALUES ('vignette', 'approved', ?)").run(JSON.stringify({
+  title: "Case", subtype: "harm", presenting: "An adult with harm doubts.", severity: "moderate", insight: "good", difficulty: "seeks_reassurance", accommodation: "none",
+  profile: { obsessions: ["Harming someone"], overt_rituals: [], covert_rituals: ["Reviewing"], reassurance_style: "Asks", avoidance: ["Knives"] },
+})).lastInsertRowid);
+const passCapstone = (intern) => d.prepare("INSERT INTO capstones (intern_id, vignette_id, status, passed_at) VALUES (?, ?, 'passed', datetime('now'))").run(intern, caseId);
+const ok = { liveRoleplay: true };
 const passModules = (intern, through) => {
   for (const m of d.prepare("SELECT id FROM modules WHERE number <= ?").all(through)) {
     d.prepare(`INSERT INTO module_progress (intern_id, module_id, state, checkpoint_best, passed_at) VALUES (?, ?, 'passed', 0.9, datetime('now'))
@@ -113,12 +122,24 @@ check("the intern sees co-lead clearance", S.ownClearance(ana).colead && !S.ownC
 
 check("final is closed before module 10", /all 10 modules/.test(S.internDetail(prof, ana).actions.final_competency.why));
 passModules(ana, 10);
-check("a site supervisor can't sign final competency", rejects(() => S.sign(lukas, ana, "final_competency"), 409));
-check("a site supervisor who is also some other intern's program supervisor can't sign final", rejects(() => S.sign(both, ana, "final_competency"), 409));
-check("another program supervisor can't even see the intern", rejects(() => S.sign(other, ana, "final_competency"), 404));
+check("a site supervisor can't sign final competency", rejects(() => S.sign(lukas, ana, "final_competency", "", ok), 409));
+check("a site supervisor who is also some other intern's program supervisor can't sign final", rejects(() => S.sign(both, ana, "final_competency", "", ok), 409));
+check("another program supervisor can't even see the intern", rejects(() => S.sign(other, ana, "final_competency", "", ok), 404));
+check("after module 10, final waits for the capstone", /passes the capstone/.test(S.internDetail(prof, ana).actions.final_competency.why));
+check("signing before the capstone is refused", rejects(() => S.sign(prof, ana, "final_competency", "", ok), 409));
+d.prepare("INSERT INTO capstones (intern_id, vignette_id) VALUES (?, ?)").run(ana, caseId);
+check("a capstone still in progress doesn't open it", rejects(() => S.sign(prof, ana, "final_competency", "", ok), 409));
+d.prepare("UPDATE capstones SET status = 'passed' WHERE intern_id = ?").run(ana);
+check("a passed capstone opens it", S.internDetail(prof, ana).actions.final_competency.can);
+check("the dashboard shows the capstone", S.internDetail(prof, ana).capstone?.status === "passed" && S.internList(prof).find((i) => i.id === ana).capstone === "passed");
+check("signing without the live roleplay box is refused", rejects(() => S.sign(prof, ana, "final_competency"), 400));
+check("only true counts as ticked", rejects(() => S.sign(prof, ana, "final_competency", "", { liveRoleplay: "true" }), 400));
 check("the co-sign waits for the final signoff", /final signoff/.test(S.internDetail(lukas, ana).actions.azimuth_cosign.why));
-const final = S.sign(prof, ana, "final_competency");
+const final = S.sign(prof, ana, "final_competency", "Strong exposure work in the roleplay.", ok);
 check("the program supervisor signs final competency", final.id > 0);
+const finalRow = d.prepare("SELECT note FROM signoffs WHERE id = ?").get(final.id);
+check("the stored note leads with the roleplay confirmation", finalRow.note === `${S.LIVE_ROLEPLAY_NOTE} Strong exposure work in the roleplay.`, finalRow.note);
+check("the audit records the confirmation", JSON.parse(d.prepare("SELECT detail FROM audit_log WHERE action = 'signoff_signed' ORDER BY id DESC LIMIT 1").get().detail).liveRoleplay === true);
 check("the signer role is recorded", d.prepare("SELECT signer_role FROM signoffs WHERE id = ?").get(final.id).signer_role === "program_supervisor");
 check("final without the required co-sign isn't solo clearance", !S.ownClearance(ana).solo && S.ownClearance(ana).final);
 check("an unassigned site supervisor can't co-sign", rejects(() => S.sign(ann, ana, "azimuth_cosign"), 409));
@@ -142,15 +163,17 @@ check("the co-sign says why it went", /countersigned was revoked/.test(rows.find
 check("solo clearance is gone", !S.ownClearance(ana).solo && !S.ownClearance(ana).final);
 check("each revocation is audited", audits("signoff_revoked") === 2);
 check("revoking twice is refused", rejects(() => S.revoke(prof, final.id, "Needs another live roleplay first."), 409));
-check("final can be signed again after a revoke", S.sign(prof, ana, "final_competency").id > 0);
+check("final can be signed again after a revoke", S.sign(prof, ana, "final_competency", "", ok).id > 0);
+check("with no note, the stored note is the confirmation alone", d.prepare("SELECT note FROM signoffs WHERE kind = 'final_competency' ORDER BY id DESC LIMIT 1").get().note === S.LIVE_ROLEPLAY_NOTE);
 check("history shows every signoff, revoked ones included", S.internDetail(lukas, ana).signoffs.length === 4);
 check("admin can revoke co-lead clearance", (S.revoke(admin, colead.id, "Recorded on the wrong intern."), !S.ownClearance(ana).colead));
 
 // Co-sign not required: final alone is solo clearance.
 passModules(ben, 10);
+passCapstone(ben);
 S.assignIntern(admin.id, { internId: ben, programSupervisorId: prof.id, siteSupervisorIds: [], requireCosign: false });
 check("without a site supervisor and no co-sign required, the co-sign isn't offered", /Not required/.test(S.internDetail(lukas, ben).actions.azimuth_cosign.why));
-const benFinal = S.sign(prof, ben, "final_competency").id;
+const benFinal = S.sign(prof, ben, "final_competency", "", ok).id;
 check("with no co-sign required, final alone clears solo", S.ownClearance(ben).solo);
 
 // ---------------------------------------------------------------- identifiers

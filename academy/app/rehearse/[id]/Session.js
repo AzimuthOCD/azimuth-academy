@@ -114,7 +114,7 @@ export default function Session({ initial }) {
       {status === "ended" && (
         <div className="card">
           {canGrade && <button className="btn" type="button" disabled={busy} onClick={finish}>{busy ? "Scoring" : "Try scoring again"}</button>}
-          <p><Link href={`/learn/${initial.module}`}>Back to the module</Link></p>
+          <p><Link href={initial.back.href}>Back to {initial.back.label}</Link></p>
         </div>
       )}
     </>
@@ -127,7 +127,7 @@ function Result({ view, turns }) {
     <>
       <SyntheticNotice id="rehearsal-notice" />
       <div className="card">
-        <h2>{r.passed ? "Rehearsal passed" : "Not passed yet"}</h2>
+        <h2>{r.passed ? (view.capstone ? "Session passed" : "Rehearsal passed") : "Not passed yet"}</h2>
         <p>Average {r.mean.toFixed(1)} of 4. A pass needs an average of {r.passMean} or more with no item at 1.</p>
         <table className="scores">
           <tbody>
@@ -180,7 +180,7 @@ function Result({ view, turns }) {
           </div>
         ))}
       </details>
-      <p><Link className="btn" href={`/learn/${view.module}`}>Back to the module</Link></p>
+      <p><Link className="btn" href={view.back.href}>Back to {view.back.label}</Link></p>
     </>
   );
 }
