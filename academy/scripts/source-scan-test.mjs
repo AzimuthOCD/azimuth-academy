@@ -5,7 +5,7 @@
 //    notice. One anywhere else fails unless it carries data-phi-exempt with a
 //    reason (a staff name on the admin page, for example).
 // 2. NO EM DASHES. Hard rule 6 covers UI copy; this checks every file under
-//    app/ and lib/, comments included, because comments become copy.
+//    app/, lib/ and content/, comments included, because comments become copy.
 // 3. SERVER CODE STAYS ON THE SERVER. No "use client" module may import
 //    lib/llm, lib/db, lib/users, lib/session, lib/auth, lib/email or
 //    lib/google. That is what keeps the Anthropic key and the database out of
@@ -18,9 +18,10 @@ import { check, done } from "./_harness.mjs";
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => {
   const p = path.join(d, e.name);
-  return e.isDirectory() ? walk(p) : /\.(m?js|jsx|css)$/.test(e.name) ? [p] : [];
+  return e.isDirectory() ? walk(p) : /\.(m?js|jsx|css|json|md)$/.test(e.name) ? [p] : [];
 });
-const files = ["app", "lib"].flatMap((d) => walk(path.join(root, d))).concat([path.join(root, "proxy.js")]);
+// content/ is included because curriculum JSON and review files become copy.
+const files = ["app", "lib", "content"].flatMap((d) => walk(path.join(root, d))).concat([path.join(root, "proxy.js")]);
 const rel = (p) => path.relative(root, p);
 
 const FREE_TEXT_HOME = path.join(root, "app", "components", "FreeText.js");

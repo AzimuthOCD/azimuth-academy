@@ -13,6 +13,7 @@ const SUITES = [
   "auth-test.mjs",
   "schema-test.mjs",
   "source-scan-test.mjs",
+  "ingest-test.mjs",
 ];
 const env = { ...process.env, NODE_NO_WARNINGS: "1" };
 delete env.ANTHROPIC_API_KEY;

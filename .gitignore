@@ -17,3 +17,7 @@ academy/academy-dev.sqlite*
 # Claude Code per-machine permissions and the last gate stamp.
 .claude/settings.local.json
 .claude/last-gate.json
+
+# The deck export. Contains IOCDF BTTI-derived material that must not be
+# reproduced verbatim, so it stays local and is never committed.
+academy/source/
