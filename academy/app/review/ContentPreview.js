@@ -122,6 +122,7 @@ export default function ContentPreview({ type, p }) {
             <p className="small"><strong>Avoidance</strong></p><List items={pr.avoidance} />
             <p><strong>Reassurance seeking:</strong> {pr.reassurance_style}</p>
             {p.accommodation ? <p><strong>Family accommodation:</strong> {p.accommodation}</p> : null}
+            {pr.parent ? <p><strong>Parent present:</strong> {pr.parent}</p> : null}
           </Hidden>
         </>
       );
@@ -130,6 +131,7 @@ export default function ContentPreview({ type, p }) {
       return (
         <>
           <h3>{p.title}</h3>
+          {p.skill ? <p className="small muted">Scores rehearsals of: {p.skill.replace(/_/g, " ")}</p> : null}
           {(p.items || []).map((it) => (
             <div key={it.id} className="rubric-item">
               <p><strong>{it.label}</strong></p>

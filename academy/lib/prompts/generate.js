@@ -73,6 +73,22 @@ export const TASKS = {
 - Example 3, fade 2: another presentation. Blanks: every step except the first.
 - Each example ends with a one-sentence takeaway.
 - Draw the cases from presentations the curriculum names. Vary them across the three examples.`,
+  rubric: `Write the fidelity rubric a grader will use to score an intern's rehearsal of the skill named in the request, with a simulated client. Lukas reviews it before it is used.
+
+- Title: the skill, plainly.
+- Four to six items. Each item is one observable thing the intern does, with a short id in snake_case and a label of a few words.
+- Each item has anchors for 1, 2, 3 and 4, one sentence each, describing what that score looks like in a transcript. 4 is skilled, 3 is adequate for a trainee, 2 is partly there, 1 is missing or works against ERP.
+- Ground the items in the curriculum's session flow and guidance. Include at least one item on keeping exposure aimed at new learning, where any move toward reassurance, rescuing the client from distress or ending the task early scores low.
+- Score only what can be seen in a transcript of what the intern said.`,
+  vignette: `Write three synthetic client vignettes for interns to rehearse the skill named in the request with a simulated client.
+
+- Vary them: different subtypes from the curriculum's list, different difficulty settings, and a mix of severity and insight.
+- presenting: what the intern is told before starting, two or three sentences in plain language. No names, ages to the year, dates, places or employers.
+- profile: the hidden profile the simulated client plays from. Obsessions, overt rituals, covert rituals (mental reviewing, neutralizing, checking in disguise), reassurance seeking style, and avoidance, each concrete enough to play.
+- difficulty: resists (pushes back on exposures), negotiates (bargains for smaller steps) or seeks_reassurance (keeps asking the therapist to settle the doubt).
+- accommodation: how family or a partner accommodate the symptoms, or "none".
+- For a pediatric vignette, the profile also describes the parent who is present, and accommodation describes what the parent does.
+- Fit each vignette to the skill: a client early in treatment for symptom mapping or psychoeducation, one ready for exposure for running an exposure, and so on.`,
 };
 
 export const WORKED_SKILL_GUIDE = {

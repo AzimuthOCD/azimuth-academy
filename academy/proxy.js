@@ -28,7 +28,7 @@ const REVIEW_ONLY = ["/review", "/api/review"];
 
 // Learner flow. Same deny-list rule. Interns only, so a supervisor's own
 // answers never land in anyone's progress.
-const LEARN_ONLY = ["/learn", "/daily", "/api/learn"];
+const LEARN_ONLY = ["/learn", "/daily", "/rehearse", "/api/learn", "/api/rehearse"];
 
 const under = (path, prefix) =>
   prefix.endsWith("/") ? path.startsWith(prefix) : path === prefix || path.startsWith(`${prefix}/`);
