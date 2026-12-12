@@ -35,6 +35,9 @@ academy/
                          server side only, so paraphrases can be checked
     overlap.js           Copy check: 8+ shared words with a BTTI slide drops
                          the item
+    learn.js             Learner flow: module gating, pretest, chunks,
+                         checkpoint, FSRS daily review. Teaching numbers
+                         (pass mark, retake wait, daily cap) live at its top.
     session.js           Signed cookie. The ONLY verifier; proxy.js imports it.
     users.js             Sign-in rules, invites, magic links. No next/* imports.
     auth.js              currentUser(), requireRole() for routes and pages
@@ -49,7 +52,9 @@ academy/
   app/
     components/FreeText.js   The only place a free-text field is rendered
     review/              Review queue (site supervisors only)
-    login, admin, api/auth/*, api/admin/*, api/review/*, api/health
+    learn/, daily/       Intern pages. Answer keys never reach the browser.
+    login, admin, api/auth/*, api/admin/*, api/review/*, api/learn/*,
+                         api/health
   scripts/               Plain node suites, no test runner. `npm test` runs all.
 ```
 
