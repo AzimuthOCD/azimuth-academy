@@ -54,6 +54,9 @@ academy/
     capstone.js          Week 11 capstone: one case through five stages,
                          stage order, the formulation, when it's passed.
                          Its sessions are rehearsals with capstone_id set.
+    maintenance.js       After final signoff: review sets at 30, 60 and 90
+                         days, a monthly rehearsal (week 12) rotating skills
+                         on the least rehearsed subtype. Flags, never gates.
     attitudes.js         The original attitudes check standing in for the
                          TBES: loads content/attitudes/ as drafts, timing,
                          scoring, what it holds back
@@ -145,6 +148,11 @@ so if a change seems to need it, stop and ask Lukas.
   Four sessions and a written formulation on one client, each session on its
   skill's rubric with the usual pass rule; a failed stage is redone alone.
   Final signoff needs a passed capstone and a ticked live roleplay box.
+- Maintenance (2026-12-12): clock starts at final signoff and stops if it's
+  revoked. Three 20-question sets (`maintenance_reviews`) at about 1, 2 and 3
+  months; one rehearsal a month, all eight skills in turn, on a new subtype.
+  Overdue or low results are flagged for supervisors only, while the intern
+  is active.
 - BTTI-derived slides (Pollard, Saxena 2024): 8, 19, 20 to 23, 28 to 31, 36 to
   39, 45. Paraphrase and cite; never reproduce verbatim.
 

@@ -7,6 +7,7 @@ import { day, moment, pct } from "../../../lib/when.js";
 import { CONSTRUCT_LABELS } from "../../../lib/attitudes.js";
 import SignoffPanel from "./SignoffPanel.js";
 import CapstoneCard from "./CapstoneCard.js";
+import MaintenanceCard from "./MaintenanceCard.js";
 
 const CONSTRUCTS = Object.entries(CONSTRUCT_LABELS);
 
@@ -27,7 +28,7 @@ export default async function InternDashboard({ params }) {
     if (e instanceof LearnError && e.status === 404) notFound();
     throw e;
   }
-  const { intern, modules, retention, checkpoints, rehearsals, beliefs, capstone, signoffs, clearance, actions, rules } = d;
+  const { intern, modules, retention, checkpoints, rehearsals, beliefs, capstone, maintenance, signoffs, clearance, actions, rules } = d;
 
   return (
     <main className="wide">
@@ -77,7 +78,7 @@ export default async function InternDashboard({ params }) {
             <tbody>
               {rehearsals.map((r) => (
                 <tr key={r.id} className={r.passed === false ? "low" : ""}>
-                  <td>{day(r.startedAt)}<br /><span className="small muted">{r.capstone ? "Capstone" : `Module ${r.module}`}</span></td>
+                  <td>{day(r.startedAt)}<br /><span className="small muted">{r.capstone ? "Capstone" : r.maintenance ? "Maintenance" : `Module ${r.module}`}</span></td>
                   <td>{r.skillLabel}<br /><span className="small muted">{r.internTurns} intern turns</span></td>
                   <td>{r.mean != null ? `${r.mean.toFixed(1)} of 4, ${r.passed ? "passed" : "not passed"}` : <span className="muted">{r.status === "graded" ? "graded" : r.status === "ended" ? "ended without a score" : "in progress"}</span>}</td>
                   <td><Link href={`/supervise/${intern.id}/rehearsals/${r.id}`}>Transcript</Link></td>
@@ -140,6 +141,7 @@ export default async function InternDashboard({ params }) {
         signoffs={signoffs.map((s) => ({ ...s, when: moment(s.at), revokedWhen: s.revokedAt ? moment(s.revokedAt) : null }))}
         rules={rules}
       />
+      <MaintenanceCard internId={intern.id} m={maintenance} />
       <p className="small muted">This app supports supervision. It isn&apos;t supervision. Final competency signoff belongs to the intern&apos;s program supervisor{intern.requireCosign ? ", with an Azimuth site supervisor's co-sign" : ""}.</p>
     </main>
   );

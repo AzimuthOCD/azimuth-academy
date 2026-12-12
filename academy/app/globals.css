@@ -290,3 +290,6 @@ details.card summary { cursor: pointer; font-weight: 600; min-height: 44px; disp
   .formulation { grid-template-columns: 12rem 1fr; }
   .formulation dt { margin-top: 0; }
 }
+
+/* Maintenance */
+.table-wrap + h3 { margin-top: 24px; }

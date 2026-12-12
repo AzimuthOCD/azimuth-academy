@@ -17,11 +17,12 @@
 import { getDb, audit } from "./db.js";
 import { screenFields } from "./phi-screen.js";
 import { LearnError, CHECKPOINT_PASS, REHEARSAL_FROM_MODULE } from "./learn.js";
-import { PASS_MEAN, FAIL_SCORE } from "./rehearsal.js";
+import { PASS_MEAN, FAIL_SCORE, MAINTENANCE_WEEK } from "./rehearsal.js";
 import { SKILL_LABELS } from "./skills.js";
 import { userById, rolesFor } from "./users.js";
 import { attitudesHistory, blocksFinalSignoff } from "./attitudes.js";
 import { capstonePassed, capstoneState, capstoneSummary } from "./capstone.js";
+import { maintenanceView } from "./maintenance.js";
 
 // Spec: interns may co-lead once modules 1 to 6 are passed (decision
 // 2026-12-08: clearance is a site supervisor's action, not automatic).
@@ -131,7 +132,7 @@ function rehearsals(internId) {
     WHERE r.intern_id = ? ORDER BY r.started_at, r.id`).all(internId).map((r) => {
     const scores = r.scores_json ? JSON.parse(r.scores_json) : null;
     return {
-      id: r.id, module: r.week, capstone: r.capstone_id || null, skill: r.skill, skillLabel: SKILL_LABELS[r.skill] || r.skill,
+      id: r.id, module: r.week, capstone: r.capstone_id || null, maintenance: r.week === MAINTENANCE_WEEK, skill: r.skill, skillLabel: SKILL_LABELS[r.skill] || r.skill,
       status: r.status, startedAt: r.started_at, endedAt: r.ended_at, internTurns: r.turns,
       scores, mean: scores ? meanOf(scores) : null, passed: scores ? r.passed === 1 : null,
     };
@@ -287,6 +288,7 @@ export function internList(user, now = new Date()) {
       retention: ret.recentRate, due: ret.due,
       lastRehearsal: lastReh ? { mean: lastReh.mean, passed: lastReh.passed, at: lastReh.startedAt } : null,
       capstone: capstoneState(id),
+      maintenance: (() => { const m = maintenanceView(id, now); return m ? { overdue: m.overdue, flagged: m.flagged } : null; })(),
       clearance: clearance(row, signoffs(id)),
     };
   });
@@ -311,6 +313,7 @@ export function internDetail(user, internId, now = new Date()) {
     rehearsals: rehearsals(row.id),
     beliefs: attitudesHistory(row.id),
     capstone: capstoneSummary(row.id),
+    maintenance: maintenanceView(row.id, now),
     signoffs: list,
     clearance: clearance(row, list),
     actions: actionsFor(user, row, mods, list),
@@ -328,7 +331,7 @@ export function rehearsalForSupervisor(user, internId, rehearsalId) {
   const scores = s ? JSON.parse(s.scores_json) : null;
   return {
     intern: { id: row.id, name: row.display_name || row.email },
-    id: r.id, module: r.week, capstone: r.capstone_id || null, skill: r.skill, skillLabel: SKILL_LABELS[r.skill] || r.skill, status: r.status,
+    id: r.id, module: r.week, capstone: r.capstone_id || null, maintenance: r.week === MAINTENANCE_WEEK, skill: r.skill, skillLabel: SKILL_LABELS[r.skill] || r.skill, status: r.status,
     startedAt: r.started_at, endedAt: r.ended_at,
     vignette: { title: v.title, presenting: v.presenting, subtype: v.subtype, severity: v.severity, insight: v.insight, difficulty: v.difficulty, accommodation: v.accommodation, profile: v.profile },
     turns: getDb().prepare("SELECT role, body FROM rehearsal_turns WHERE rehearsal_id = ? ORDER BY id").all(r.id),

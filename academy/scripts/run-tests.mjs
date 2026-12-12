@@ -23,6 +23,7 @@ const SUITES = [
   "supervision-test.mjs",
   "attitudes-test.mjs",
   "capstone-test.mjs",
+  "maintenance-test.mjs",
 ];
 const env = { ...process.env, NODE_NO_WARNINGS: "1" };
 delete env.ANTHROPIC_API_KEY;
