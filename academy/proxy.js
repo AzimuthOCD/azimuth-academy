@@ -26,6 +26,10 @@ const ADMIN_ONLY = ["/admin", "/api/admin"];
 // (Lukas) approves content.
 const REVIEW_ONLY = ["/review", "/api/review"];
 
+// Learner flow. Same deny-list rule. Interns only, so a supervisor's own
+// answers never land in anyone's progress.
+const LEARN_ONLY = ["/learn", "/daily", "/api/learn"];
+
 const under = (path, prefix) =>
   prefix.endsWith("/") ? path.startsWith(prefix) : path === prefix || path.startsWith(`${prefix}/`);
 
@@ -51,6 +55,10 @@ export function proxy(request) {
     return NextResponse.redirect(new URL("/", request.url));
   }
   if (REVIEW_ONLY.some((p) => under(pathname, p)) && !session.code.includes("s")) {
+    if (isApi) return NextResponse.json({ error: "Not allowed" }, { status: 403 });
+    return NextResponse.redirect(new URL("/", request.url));
+  }
+  if (LEARN_ONLY.some((p) => under(pathname, p)) && !session.code.includes("i")) {
     if (isApi) return NextResponse.json({ error: "Not allowed" }, { status: 403 });
     return NextResponse.redirect(new URL("/", request.url));
   }

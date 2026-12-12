@@ -1,0 +1,62 @@
+import Link from "next/link";
+import { redirect } from "next/navigation";
+import { currentUser, hasRole } from "../../lib/auth.js";
+import { overview, dueCount, CHECKPOINT_PASS } from "../../lib/learn.js";
+
+export const dynamic = "force-dynamic";
+
+function status(m) {
+  if (m.state === "locked") return "Opens when the module before it is passed";
+  if (!m.ready) return "Still being reviewed";
+  if (m.state === "passed") return "Passed";
+  if (m.awaitingRehearsal) return "Checkpoint passed. Rehearsal next";
+  if (m.state === "content_done") return "Checkpoint next";
+  if (m.state === "pretest_done") return "In progress";
+  return "Ready to start";
+}
+
+export default async function Learn() {
+  const user = await currentUser();
+  if (!user) redirect("/login");
+  if (!hasRole(user, "intern")) redirect("/");
+  const mods = overview(user.id);
+  const due = dueCount(user.id);
+
+  return (
+    <main>
+      <h1>Your training</h1>
+      <div className="card">
+        <h2>Daily review</h2>
+        <p className="muted">
+          {due ? `${due} question${due === 1 ? "" : "s"} due. About 15 minutes a day keeps what you've learned.` : "Nothing due right now. Questions come back here on a schedule as you work through the modules."}
+        </p>
+        {due > 0 && <p><Link className="btn" href="/daily">Start review</Link></p>}
+      </div>
+      <div className="card">
+        <h2>Modules</h2>
+        <p className="muted small">
+          Each module starts with a short pretest that doesn&apos;t count, then the material in short sections with a question after each, then a checkpoint. {Math.round(CHECKPOINT_PASS * 100)}% on the checkpoint passes it. From module 3 a rehearsal pass is also needed.
+        </p>
+        <ol className="modules">
+          {mods.map((m) => {
+            const open = m.state !== "locked" && m.ready;
+            const inner = (
+              <>
+                <span className="mod-num">{m.number}</span>
+                <span>
+                  <strong>{m.title}</strong>
+                  <span className="small muted block">{status(m)}{m.checkpointBest != null ? ` · best checkpoint ${Math.round(m.checkpointBest * 100)}%` : ""}</span>
+                </span>
+              </>
+            );
+            return (
+              <li key={m.number} className={open ? "" : "dim"}>
+                {open ? <Link href={`/learn/${m.number}`} className="mod-row">{inner}</Link> : <div className="mod-row">{inner}</div>}
+              </li>
+            );
+          })}
+        </ol>
+      </div>
+    </main>
+  );
+}

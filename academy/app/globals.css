@@ -194,3 +194,33 @@ main.wide { max-width: 960px; }
 .jobs ul { margin: 4px 0 0; padding-left: 18px; }
 .error-text { color: var(--error-ink); }
 input[type=file] { border: none; padding: 8px 0; background: none; width: auto; flex: 1; min-width: 0; }
+
+/* Learner flow ---------------------------------------------------------- */
+.block { display: block; }
+.eyebrow { font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+.alert-warn { background: var(--warn-bg); color: var(--warn-ink); }
+.alert p { margin: 6px 0 0; }
+.question { border: none; padding: 0; margin: 0 0 20px; }
+.question legend { font-weight: 600; margin-bottom: 10px; line-height: 1.45; }
+.option {
+  display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; margin-bottom: 8px;
+  border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--white); cursor: pointer; min-height: 44px;
+}
+.option input { flex: 0 0 20px; width: 20px; height: 20px; min-height: 0; padding: 0; margin: 2px 0 0; accent-color: var(--teal-hover); }
+.option span { flex: 1; }
+.option.picked { border-color: var(--teal); }
+.option.right { border-color: var(--teal-hover); background: #EBF1F1; }
+.option.wrong { border-color: #C9A6A0; background: var(--error-bg); }
+.modules { list-style: none; padding: 0; margin: 0; }
+.modules li { border-top: 1px solid var(--line); }
+.modules li:first-child { border-top: none; }
+.mod-row { display: flex; gap: 14px; align-items: center; padding: 12px 0; color: inherit; text-decoration: none; min-height: 44px; }
+a.mod-row:hover strong { color: var(--teal-hover); }
+.mod-num {
+  flex: 0 0 32px; height: 32px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--navy); color: var(--white); font-family: var(--display); font-size: 0.9rem;
+}
+.modules li.dim .mod-num { background: var(--light-gray); color: var(--muted); }
+.results { padding-left: 20px; }
+.results li { margin-bottom: 12px; }
+.results li.wrong strong { color: var(--error-ink); }

@@ -340,6 +340,10 @@ export function approve(id, reviewerId, note = "") {
       // that already points at it keeps its meaning.
       const r = d.prepare("UPDATE content SET status = 'retired' WHERE id = ? AND status = 'approved'").run(row.supersedes_id);
       if (r.changes) retired = row.supersedes_id;
+      // Review cards follow the question to its new version, so an edit
+      // doesn't wipe out what interns have already learned. Review logs and
+      // attempts stay on the old id: they record what was actually shown.
+      if (retired) d.prepare("UPDATE OR IGNORE fsrs_cards SET content_id = ? WHERE content_id = ?").run(row.id, retired);
     }
     d.exec("COMMIT");
     audit(`user:${reviewerId}`, "content_approved", { id: row.id, type: row.type, version: row.version, retired, payload: sha(row.payload_json) });

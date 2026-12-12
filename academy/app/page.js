@@ -3,13 +3,14 @@ import { redirect } from "next/navigation";
 import { currentUser, hasRole } from "../lib/auth.js";
 import { roleLabel } from "../lib/copy.js";
 import { queueCounts } from "../lib/content.js";
+import { dueCount, overview } from "../lib/learn.js";
 
 export const dynamic = "force-dynamic";
 
 
 // Home. For now this tells each person what they are signed in as and where
 // their area is. The learner flow and the supervisor dashboard replace the
-// placeholders in later PRs.
+// placeholders in later PRs. Interns get their training card from lib/learn.js.
 export default async function Home() {
   const user = await currentUser();
   if (!user) redirect("/login");
@@ -38,12 +39,7 @@ export default async function Home() {
           <span key={r} className="chip">{roleLabel(r)}</span>
         ))}
       </p>
-      {hasRole(user, "intern") && (
-        <div className="card">
-          <h2>Your training</h2>
-          <p className="muted">Modules, daily review, and rehearsals will appear here once the curriculum is approved.</p>
-        </div>
-      )}
+      {hasRole(user, "intern") && <InternCard userId={user.id} />}
       {hasRole(user, "program_supervisor", "site_supervisor", "admin") && (
         <div className="card">
           <h2>Supervision</h2>
@@ -65,5 +61,20 @@ export default async function Home() {
       )}
       <p className="small muted">This app supports supervision. It isn&apos;t supervision. Final competency signoff belongs to each intern&apos;s program supervisor.</p>
     </main>
+  );
+}
+
+function InternCard({ userId }) {
+  const due = dueCount(userId);
+  const current = overview(userId).find((m) => m.state !== "locked" && m.state !== "passed");
+  return (
+    <div className="card">
+      <h2>Your training</h2>
+      <p className="muted">
+        {current ? `You're on module ${current.number}: ${current.title}.` : "Modules open here once they're approved."}
+        {due ? ` ${due} question${due === 1 ? "" : "s"} due for review.` : ""}
+      </p>
+      <p><Link className="btn" href="/learn">Open your training</Link></p>
+    </div>
   );
 }
