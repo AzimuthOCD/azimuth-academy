@@ -156,3 +156,32 @@ th { font-weight: 600; color: var(--ink-2); }
   .btn { width: auto; }
   .card { padding: 24px; }
 }
+
+/* Review queue ----------------------------------------------------------- */
+main.wide { max-width: 960px; }
+.module-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; }
+.module-tile { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--r-sm); text-decoration: none; color: var(--ink); background: var(--white); min-height: 44px; }
+.module-tile:hover { border-color: var(--teal); color: var(--ink); }
+.module-tile.active { border-color: var(--teal); box-shadow: inset 0 0 0 1px var(--teal); }
+.tile-n { font-family: var(--display); font-weight: 600; }
+.filters { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 12px; }
+.filters .chip { text-decoration: none; color: var(--ink); padding: 6px 10px; min-height: 32px; display: inline-flex; align-items: center; }
+.chip-on { background: var(--teal-hover); border-color: var(--teal-hover); color: var(--white) !important; }
+.chip-warn { background: var(--warn-bg); border-color: #E2D6B8; color: var(--warn-ink); }
+.queue { list-style: none; margin: 0; padding: 0; }
+.queue li + li { border-top: 1px solid var(--line); }
+.queue-row { display: flex; flex-direction: column; gap: 4px; padding: 12px 4px; text-decoration: none; color: var(--ink); }
+.queue-row:hover { background: var(--section); color: var(--ink); }
+.queue-meta { display: flex; flex-wrap: wrap; gap: 0; }
+.queue-title { font-weight: 500; }
+.preview .stem { font-weight: 600; }
+.options li { margin-bottom: 6px; }
+.options li.correct { color: var(--teal-hover); font-weight: 600; }
+.reviewer-only { background: var(--section); border-left: 3px solid var(--slate); padding: 10px 14px; margin: 12px 0; border-radius: 0 var(--r-sm) var(--r-sm) 0; }
+.reviewer-label { color: var(--muted); font-weight: 600; margin-bottom: 6px; }
+.blank { display: inline-block; padding: 2px 8px; border: 1px dashed var(--slate); border-radius: var(--r-sm); color: var(--muted); font-style: italic; }
+.rubric-item + .rubric-item { border-top: 1px solid var(--line); padding-top: 8px; }
+.citation { margin-top: 12px; margin-bottom: 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.alert ul { margin: 6px 0 0; padding-left: 20px; }
+.btn:disabled, .btn:disabled:hover { background: var(--light-gray); border-color: var(--light-gray); color: var(--ink-2); cursor: not-allowed; }

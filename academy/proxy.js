@@ -22,6 +22,10 @@ const OPEN = ["/login", "/api/auth/", "/api/health", "/favicon.ico", "/icon.svg"
 // here by hand in the same commit that creates it.
 const ADMIN_ONLY = ["/admin", "/api/admin"];
 
+// Review queue. Same deny-list rule. Hard rule 3: only a site supervisor
+// (Lukas) approves content.
+const REVIEW_ONLY = ["/review", "/api/review"];
+
 const under = (path, prefix) =>
   prefix.endsWith("/") ? path.startsWith(prefix) : path === prefix || path.startsWith(`${prefix}/`);
 
@@ -43,6 +47,10 @@ export function proxy(request) {
     return NextResponse.redirect(new URL("/login", request.url));
   }
   if (ADMIN_ONLY.some((p) => under(pathname, p)) && !session.code.includes("a")) {
+    if (isApi) return NextResponse.json({ error: "Not allowed" }, { status: 403 });
+    return NextResponse.redirect(new URL("/", request.url));
+  }
+  if (REVIEW_ONLY.some((p) => under(pathname, p)) && !session.code.includes("s")) {
     if (isApi) return NextResponse.json({ error: "Not allowed" }, { status: 403 });
     return NextResponse.redirect(new URL("/", request.url));
   }

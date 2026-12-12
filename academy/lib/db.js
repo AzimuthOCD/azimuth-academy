@@ -330,3 +330,11 @@ export function audit(actor, action, detail) {
     .prepare("INSERT INTO audit_log (actor, action, detail) VALUES (?,?,?)")
     .run(actor, action, JSON.stringify(detail ?? {}));
 }
+
+// A blocked submission (hard rule 1). Records who, where and which rule ids
+// fired. The text itself is never passed in, so it can't end up stored.
+export function recordPhiBlock(userId, surface, ruleIds) {
+  getDb()
+    .prepare("INSERT INTO phi_blocks (user_id, surface, rules_hit_json) VALUES (?,?,?)")
+    .run(userId ?? null, surface, JSON.stringify([...new Set(ruleIds)]));
+}
