@@ -38,6 +38,10 @@ academy/
     learn.js             Learner flow: module gating, pretest, chunks,
                          checkpoint, FSRS daily review. Teaching numbers
                          (pass mark, retake wait, daily cap) live at its top.
+    grade.js             Claude feedback on explain why answers and faded
+                         worked example steps. Live, so it can't be
+                         pre-approved: feedback that trips the framing guard
+                         is dropped and audited.
     session.js           Signed cookie. The ONLY verifier; proxy.js imports it.
     users.js             Sign-in rules, invites, magic links. No next/* imports.
     auth.js              currentUser(), requireRole() for routes and pages

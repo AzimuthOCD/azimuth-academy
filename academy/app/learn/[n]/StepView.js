@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import Question from "../Question.js";
 import { post } from "../post.js";
+import { ExplainStep, WorkedStep } from "./FreeTextSteps.js";
 
 // Renders whatever step the server says is next. After each step the page
 // refreshes and the server decides again, so order and gating live in one
@@ -36,6 +37,10 @@ export default function StepView({ step }) {
           </Question>
         </div>
       );
+    case "explain":
+      return <ExplainStep step={step} onDone={next} />;
+    case "worked":
+      return <WorkedStep step={step} onDone={next} />;
     case "checkpoint":
       return <Checkpoint step={step} onDone={next} />;
     case "checkpoint_wait":

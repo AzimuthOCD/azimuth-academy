@@ -9,6 +9,10 @@
 // (CLAUDE.md, working style). Change them here, nowhere else.
 import { fsrs, generatorParameters, createEmptyCard, Rating } from "ts-fsrs";
 import { getDb, audit } from "./db.js";
+import { WORKED_SKILLS } from "./content.js";
+import { screenText } from "./phi-screen.js";
+import { gradeExplain, gradeWorked } from "./grade.js";
+import { PhiBlockedError } from "./llm.js";
 
 // Spec: "a module unlocks after 85% on its checkpoint quiz".
 export const CHECKPOINT_PASS = 0.85;
@@ -32,11 +36,19 @@ const scheduler = fsrs(generatorParameters({
 }));
 
 export class LearnError extends Error {
-  constructor(message, status = 400) {
+  constructor(message, status = 400, { phi = [], surface = "" } = {}) {
     super(message);
     this.status = status;
+    // Set when the identifier screen blocked the text. The route records the
+    // rule ids (never the text) and asks the intern to rephrase.
+    this.phi = phi;
+    this.surface = surface;
   }
 }
+
+// Longest free-text answer, and the shortest that counts as an attempt.
+export const ANSWER_MAX = 2000;
+export const ANSWER_MIN = 20;
 
 // ---------------------------------------------------------------- content
 
@@ -104,6 +116,11 @@ export function moduleContent(moduleNumber) {
     chunks,
     retrieval,
     pretest: approvedOf(mod.id, "pretest_q"),
+    explain: approvedOf(mod.id, "explain_why"),
+    // Grouped by skill, fully worked first, then each fade (Sweller).
+    worked: approvedOf(mod.id, "worked_example").sort((a, b) =>
+      WORKED_SKILLS.indexOf(a.payload.skill) - WORKED_SKILLS.indexOf(b.payload.skill)
+      || a.payload.fade - b.payload.fade || a.ord - b.ord || a.id - b.id),
     checkpoint: approvedOf(mod.id, "checkpoint_q"),
   };
 }
@@ -238,6 +255,30 @@ export function nextStep(internId, moduleNumber) {
       return { kind: "retrieval", module: entry, position: i + 1, total: mc.chunks.length, chunkTitle: c.payload.title, item: forDisplay(q) };
     }
   }
+  // Explain why, then worked examples. Skipped once the checkpoint is passed,
+  // so approving new items later never sends an intern back. Explain answers
+  // are recorded with context 'chunk' (answered during the module content;
+  // the attempts CHECK predates them and migrations are additive), told apart
+  // by content type.
+  if (!checkpointPassed(row)) {
+    const explainLeft = mc.explain.filter((q) => !touched(read, q));
+    if (explainLeft.length) {
+      const q = explainLeft[0];
+      return {
+        kind: "explain", module: entry, position: mc.explain.length - explainLeft.length + 1, total: mc.explain.length,
+        item: { id: q.id, prompt: q.payload.prompt, citation: q.btti_derived ? q.citation : "" },
+      };
+    }
+    const workedDone = answeredIds(internId, "worked_example");
+    const workedLeft = mc.worked.filter((w) => !touched(workedDone, w));
+    if (workedLeft.length) {
+      return {
+        kind: "worked", module: entry, position: mc.worked.length - workedLeft.length + 1, total: mc.worked.length,
+        item: workedForDisplay(workedLeft[0]),
+      };
+    }
+  }
+
   if (row.state === "pretest_done") {
     setState(internId, mod.id, "content_done");
     row = progressRow(internId, mod.id);
@@ -249,6 +290,21 @@ export function nextStep(internId, moduleNumber) {
   const wait = retryWait(internId, mod.id);
   if (wait) return { kind: "checkpoint_wait", module: entry, until: wait, best: row.checkpoint_best };
   return { kind: "checkpoint", module: entry, items: mc.checkpoint.map(forDisplay), best: row.checkpoint_best };
+}
+
+/**
+ * A worked example as the intern first sees it: blank steps carry their label
+ * and no text, so the reference answer stays on the server until they submit.
+ */
+function workedForDisplay(w) {
+  const p = w.payload;
+  const blanks = p.fade > 0 ? p.blanks : [];
+  return {
+    id: w.id, title: p.title, skill: p.skill, fade: p.fade, case: p.case,
+    steps: p.steps.map((st, i) => (blanks.includes(i) ? { label: st.label, blank: true } : { label: st.label, text: st.text })),
+    takeaway: blanks.length ? "" : p.takeaway || "",
+    citation: w.btti_derived ? w.citation : "",
+  };
 }
 
 function retryWait(internId, moduleId) {
@@ -353,6 +409,107 @@ export function submitCheckpoint(internId, moduleNumber, answers) {
   const revisit = [...new Set(picks.filter(({ q, i }) => i !== q.payload.answer)
     .map(({ q }) => titles.get(lineage.get(q.chunk_id))).filter(Boolean))];
   return { ...result, revisit, retryHours: CHECKPOINT_RETRY_HOURS };
+}
+
+// ---------------------------------------------------------------- free text
+
+// One grading call at a time per intern and item, so a double click can't
+// grade (and bill) the same answer twice or record it twice.
+const grading = new Set();
+
+function cleanAnswer(text, surface) {
+  const t = String(text ?? "").trim();
+  if (t.length < ANSWER_MIN) throw new LearnError("Write a little more: a few sentences in your own words.");
+  if (t.length > ANSWER_MAX) throw new LearnError(`Keep it under ${ANSWER_MAX} characters.`);
+  // Hard rule 1. Screened before anything is stored or sent to the model.
+  const r = screenText(t);
+  if (!r.ok) throw new LearnError("Identifier found", 422, { phi: r.hits, surface });
+  return t;
+}
+
+async function once(key, fn) {
+  if (grading.has(key)) throw new LearnError("Still grading your last answer.", 409);
+  grading.add(key);
+  try {
+    return await fn();
+  } finally {
+    grading.delete(key);
+  }
+}
+
+/**
+ * Grades an explain why answer. Grading failure (no reply, a refusal) still
+ * records the attempt and shows the model answer, so the intern isn't stuck
+ * on something they can't fix.
+ */
+export async function answerExplain(internId, contentId, text) {
+  const item = approvedItem(contentId, ["explain_why"]);
+  const step = nextStep(internId, item.module_number);
+  if (step.kind !== "explain" || step.item.id !== item.id) throw new LearnError("That isn't the question you're on.", 409);
+  const answer = cleanAnswer(text, "explain_why");
+  return once(`${internId}:${item.id}`, async () => {
+    let g = null;
+    try {
+      g = await gradeExplain(item, answer);
+    } catch (e) {
+      if (e instanceof PhiBlockedError) throw new LearnError("Identifier found", 422, { phi: e.hits, surface: "explain_why" });
+      console.error(`[grade] explain_why ${item.id} failed: ${e?.message}`);
+    }
+    getDb().prepare(`INSERT INTO attempts (intern_id, content_id, context, response, score, feedback_json, grader_model)
+      VALUES (?,?,?,?,?,?,?)`).run(internId, item.id, "chunk", answer, g ? g.score : null, JSON.stringify(g || { error: true }), g?.model || "");
+    return {
+      graded: Boolean(g),
+      points: g?.points || item.payload.key_points.map((point) => ({ point, verdict: null, evidence: "" })),
+      misconceptions: g?.misconceptions || [],
+      feedback: g?.feedback || "",
+      modelAnswer: item.payload.model_answer,
+    };
+  });
+}
+
+/** A fully worked example is studied, not answered. */
+export function markWorkedRead(internId, contentId) {
+  const item = approvedItem(contentId, ["worked_example"]);
+  const step = nextStep(internId, item.module_number);
+  if (step.kind !== "worked" || step.item.id !== item.id) throw new LearnError("That isn't the example you're on.", 409);
+  if (item.payload.fade > 0) throw new LearnError("Fill in the blank steps first.");
+  recordAttempt(internId, item.id, "worked_example", "read", null);
+  return nextStep(internId, item.module_number);
+}
+
+/** Grades the blank steps of a faded example, then reveals the reference. */
+export async function submitWorked(internId, contentId, answers) {
+  const item = approvedItem(contentId, ["worked_example"]);
+  const step = nextStep(internId, item.module_number);
+  if (step.kind !== "worked" || step.item.id !== item.id) throw new LearnError("That isn't the example you're on.", 409);
+  const p = item.payload;
+  if (!(p.fade > 0)) throw new LearnError("This example has nothing to fill in.");
+  if (!Array.isArray(answers) || answers.length !== p.blanks.length) throw new LearnError("Fill in every blank step.");
+  const texts = answers.map((a) => String(a ?? "").trim());
+  if (texts.some((t) => t.length < ANSWER_MIN)) throw new LearnError("Write a little more in each blank step.");
+  if (texts.some((t) => t.length > ANSWER_MAX)) throw new LearnError(`Keep each step under ${ANSWER_MAX} characters.`);
+  const r = screenText(texts.join("\n\n"));
+  if (!r.ok) throw new LearnError("Identifier found", 422, { phi: r.hits, surface: "worked_example" });
+  return once(`${internId}:${item.id}`, async () => {
+    let g = null;
+    try {
+      g = await gradeWorked(item, texts);
+    } catch (e) {
+      if (e instanceof PhiBlockedError) throw new LearnError("Identifier found", 422, { phi: e.hits, surface: "worked_example" });
+      console.error(`[grade] worked_example ${item.id} failed: ${e?.message}`);
+    }
+    getDb().prepare(`INSERT INTO attempts (intern_id, content_id, context, response, score, feedback_json, grader_model)
+      VALUES (?,?,?,?,?,?,?)`).run(internId, item.id, "worked_example", JSON.stringify(texts), g ? g.score : null, JSON.stringify(g || { error: true }), g?.model || "");
+    return {
+      graded: Boolean(g),
+      steps: p.blanks.map((i, k) => ({
+        index: i, label: p.steps[i].label, yours: texts[k], reference: p.steps[i].text,
+        verdict: g?.steps[k]?.verdict || null, feedback: g?.steps[k]?.feedback || "",
+      })),
+      overall: g?.overall || "",
+      takeaway: p.takeaway || "",
+    };
+  });
 }
 
 // ---------------------------------------------------------------- FSRS
