@@ -1,0 +1,96 @@
+{
+  "version": "2026-12-12",
+  "note": "Original items written for Azimuth ERP Academy. Not the Therapist Beliefs about Exposure Scale (Deacon et al. 2013) and not adapted from its items. They stand in for it until permission to use it is settled, and are labeled as a substitute wherever they appear.",
+  "items": [
+    {
+      "statement": "Asking a client to face a feared situation on purpose can do lasting harm.",
+      "construct": "safety",
+      "reverse_scored": false
+    },
+    {
+      "statement": "When an exposure is planned well, the risk of harm to the client is low.",
+      "construct": "safety",
+      "reverse_scored": true
+    },
+    {
+      "statement": "Exposure is too risky for clients who also have depression or a trauma history.",
+      "construct": "safety",
+      "reverse_scored": false
+    },
+    {
+      "statement": "Most clients can handle much more distress than they expect.",
+      "construct": "tolerability",
+      "reverse_scored": true
+    },
+    {
+      "statement": "If a client's distress gets very high, the session is going badly.",
+      "construct": "tolerability",
+      "reverse_scored": false
+    },
+    {
+      "statement": "Strong distress during an exposure is a normal part of the work.",
+      "construct": "tolerability",
+      "reverse_scored": true
+    },
+    {
+      "statement": "Keeping a client in a frightening situation is unkind, even if they agreed to it.",
+      "construct": "ethics",
+      "reverse_scored": false
+    },
+    {
+      "statement": "Helping a client approach what they fear is a caring thing to do.",
+      "construct": "ethics",
+      "reverse_scored": true
+    },
+    {
+      "statement": "When a client is very upset, my first job is to comfort them.",
+      "construct": "therapist_role",
+      "reverse_scored": false
+    },
+    {
+      "statement": "A little reassurance during an exposure does no harm.",
+      "construct": "therapist_role",
+      "reverse_scored": false
+    },
+    {
+      "statement": "It's okay for me to feel uncomfortable while a client is distressed.",
+      "construct": "therapist_role",
+      "reverse_scored": true
+    },
+    {
+      "statement": "I'd rather start with exposures that are too easy than risk one that's too hard.",
+      "construct": "dilution",
+      "reverse_scored": false
+    },
+    {
+      "statement": "If a client asks to stop an exposure, the therapist should stop it.",
+      "construct": "dilution",
+      "reverse_scored": false
+    },
+    {
+      "statement": "Letting a client keep a small safety behavior during an exposure is usually fine.",
+      "construct": "dilution",
+      "reverse_scored": false
+    },
+    {
+      "statement": "Exposures sometimes need to be harder than the client would choose on their own.",
+      "construct": "dilution",
+      "reverse_scored": true
+    },
+    {
+      "statement": "Talking through fears is usually enough without doing exposures.",
+      "construct": "effectiveness",
+      "reverse_scored": false
+    },
+    {
+      "statement": "Exposure is one of the most effective treatments for OCD.",
+      "construct": "effectiveness",
+      "reverse_scored": true
+    },
+    {
+      "statement": "Exposure only works for clients who are already highly motivated.",
+      "construct": "effectiveness",
+      "reverse_scored": false
+    }
+  ]
+}

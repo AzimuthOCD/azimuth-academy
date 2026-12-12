@@ -52,6 +52,14 @@ export default function StepView({ step, offer }) {
           <p><Link href="/learn">Back to your training</Link></p>
         </div>
       );
+    case "attitudes":
+      return (
+        <div className="card">
+          <h2>A short check first</h2>
+          <p>Before this module, answer a few statements about exposure therapy ({step.label.toLowerCase()} check). It takes about five minutes and there are no right answers.</p>
+          <p><Link className="btn" href="/learn/attitudes">Start the check</Link></p>
+        </div>
+      );
     case "awaiting_rehearsal":
       return <RehearsalOffer offer={offer} module={step.module.number} />;
     case "passed":

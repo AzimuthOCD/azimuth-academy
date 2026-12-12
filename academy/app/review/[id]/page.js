@@ -26,7 +26,7 @@ export default async function ReviewItem({ params }) {
       <p className="small"><Link href={`/review?module=${item.module_number ?? ""}`}>Back to the queue</Link></p>
       <h1>{TYPE_LABELS[item.type]} #{item.id}</h1>
       <p className="queue-meta">
-        <span className="chip">Module {item.module_number}: {item.module_title}</span>
+        <span className="chip">{item.module_number ? `Module ${item.module_number}: ${item.module_title}` : item.type === "attitudes_item" ? "Attitudes check" : "No module"}</span>
         <span className={`chip ${item.status === "approved" ? "chip-on" : ""}`}>{STATUS_LABELS[item.status]}</span>
         {item.version > 1 ? <span className="chip">Version {item.version}</span> : null}
         {item.btti_derived ? <span className="chip chip-warn">BTTI derived</span> : null}

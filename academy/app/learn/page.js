@@ -2,6 +2,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { currentUser, hasRole } from "../../lib/auth.js";
 import { overview, dueCount, CHECKPOINT_PASS } from "../../lib/learn.js";
+import { attitudesStatus } from "../../lib/attitudes.js";
 
 export const dynamic = "force-dynamic";
 
@@ -21,10 +22,18 @@ export default async function Learn() {
   if (!hasRole(user, "intern")) redirect("/");
   const mods = overview(user.id);
   const due = dueCount(user.id);
+  const check = attitudesStatus(user.id).due;
 
   return (
     <main>
       <h1>Your training</h1>
+      {check && (
+        <div className="card">
+          <h2>Beliefs about exposure</h2>
+          <p className="muted">A five minute check ({check.label.toLowerCase()}). {check.blocksFromModule ? `It comes before module ${check.blocksFromModule}.` : "It comes before your final signoff."}</p>
+          <p><Link className="btn" href="/learn/attitudes">Start the check</Link></p>
+        </div>
+      )}
       <div className="card">
         <h2>Daily review</h2>
         <p className="muted">

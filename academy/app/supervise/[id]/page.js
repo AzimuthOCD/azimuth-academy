@@ -4,12 +4,14 @@ import { currentUser, hasRole } from "../../../lib/auth.js";
 import { LearnError } from "../../../lib/learn.js";
 import { internDetail, SIGNOFF_LABELS } from "../../../lib/supervision.js";
 import { day, moment, pct } from "../../../lib/when.js";
+import { CONSTRUCT_LABELS } from "../../../lib/attitudes.js";
 import SignoffPanel from "./SignoffPanel.js";
+
+const CONSTRUCTS = Object.entries(CONSTRUCT_LABELS);
 
 export const dynamic = "force-dynamic";
 
 const STATE_LABELS = { locked: "Locked", open: "Started", pretest_done: "Started", content_done: "Started", passed: "Passed" };
-const TIMEPOINTS = { baseline: "Baseline", week4: "Week 4", completion: "Completion" };
 
 export default async function InternDashboard({ params }) {
   const user = await currentUser();
@@ -103,16 +105,28 @@ export default async function InternDashboard({ params }) {
 
       <div className="card">
         <h2>Beliefs about exposure</h2>
-        {beliefs.length === 0 ? (
-          <p className="muted">No responses yet. The attitudes check comes at baseline, week 4 and completion; it&apos;s being built next.</p>
+        <p className="small muted">{beliefs.label}. Each statement is rated 1 to 5. The mean runs from 1 to 5, and higher means more caution about exposure, the kind of beliefs that tend to come with cautious or diluted ERP. It isn&apos;t scored against TBES norms.</p>
+        {beliefs.rows.length === 0 ? (
+          <p className="muted">{!beliefs.ready ? "No responses yet. The check opens to interns once its statements are approved in the review queue." : beliefs.due ? `The ${beliefs.due.toLowerCase()} check is waiting for the intern.` : "No responses yet."}</p>
         ) : (
-          <div className="table-wrap"><table className="scores">
-            <thead><tr><th>When</th><th>Timepoint</th><th>Total</th></tr></thead>
-            <tbody>
-              {beliefs.map((b, i) => <tr key={i}><td>{day(b.at)}</td><td>{TIMEPOINTS[b.timepoint]}</td><td>{b.total ?? "none"}</td></tr>)}
-            </tbody>
-          </table></div>
+          <div className="table-wrap">
+            <table className="scores">
+              <thead><tr><th>Timepoint</th><th>Mean</th>{CONSTRUCTS.map(([k, l]) => <th key={k} className="small">{l}</th>)}</tr></thead>
+              <tbody>
+                {beliefs.rows.map((b, i) => (
+                  <tr key={i}>
+                    <td>{b.label}<br /><span className="small muted">{day(b.at)}{b.afterModule == null ? "" : b.afterModule === 0 ? ", before module 1" : `, after module ${b.afterModule}`}</span></td>
+                    <td className="num">{b.total.toFixed(1)}</td>
+                    {CONSTRUCTS.map(([k]) => <td key={k}>{b.constructs[k] != null ? b.constructs[k].toFixed(1) : ""}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         )}
+        {beliefs.itemsChanged && <p className="small">The approved statements changed between timepoints, so the means aren&apos;t strictly comparable.</p>}
+        {beliefs.missed.length > 0 && <p className="small">Missed: {beliefs.missed.join(", ")}. The statements weren&apos;t approved yet when this intern reached it.</p>}
+        {beliefs.rows.length > 0 && beliefs.due && <p className="small">The {beliefs.due.toLowerCase()} check is waiting for the intern.</p>}
       </div>
 
       <SignoffPanel

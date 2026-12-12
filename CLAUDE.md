@@ -25,7 +25,8 @@ academy/
                          reject, edit, retire. Interns read approvedContent()
                          and nothing else.
     curriculum.js        Loads content/curriculum/curriculum.json as drafts.
-                         Runs at boot from instrumentation.js.
+                         Runs at boot from instrumentation.js, as does the
+                         attitudes item import.
     generate.js          Drafting jobs: chunk text, questions, worked
                          examples, scenarios. One job at a time, in process.
                          Everything it writes is a draft.
@@ -50,6 +51,9 @@ academy/
                          revocations, intern assignment. Read only on
                          learner state. Gating numbers live at its top.
     when.js              Dates for supervisors, pinned to Central
+    attitudes.js         The original attitudes check standing in for the
+                         TBES: loads content/attitudes/ as drafts, timing,
+                         scoring, what it holds back
     session.js           Signed cookie. The ONLY verifier; proxy.js imports it.
     users.js             Sign-in rules, invites, magic links. No next/* imports.
     auth.js              currentUser(), requireRole() for routes and pages
