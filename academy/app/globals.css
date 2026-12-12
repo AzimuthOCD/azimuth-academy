@@ -224,3 +224,15 @@ a.mod-row:hover strong { color: var(--teal-hover); }
 .results { padding-left: 20px; }
 .results li { margin-bottom: 12px; }
 .results li.wrong strong { color: var(--error-ink); }
+.question-text { font-size: 1.1rem; line-height: 1.45; }
+.yours { margin: 8px 0 12px; padding: 10px 14px; border-left: 3px solid var(--light-gray); background: var(--section); border-radius: 0 var(--r-sm) var(--r-sm) 0; white-space: pre-wrap; }
+.points { list-style: none; padding: 0; }
+.points li { margin-bottom: 8px; }
+.points li.missed .chip { background: var(--warn-bg); border-color: #E2D6B8; color: var(--warn-ink); }
+.points li.hit .chip { background: #EBF1F1; border-color: var(--teal); color: var(--teal-hover); }
+.case { background: var(--section); padding: 12px 14px; border-radius: var(--r-sm); }
+.steps { padding-left: 22px; }
+.steps li { margin-bottom: 14px; }
+.steps li p { margin: 4px 0 0; }
+.step-review { margin-top: 6px; }
+.takeaway { font-weight: 600; color: var(--teal-hover); }
