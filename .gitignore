@@ -1,0 +1,19 @@
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+npm-debug.log*
+
+# Secrets. Keys live in Railway variables, never in the repo.
+.env*
+!.env.example
+
+# Local dev database
+academy/academy-dev.sqlite*
+
+# Claude Code per-machine permissions and the last gate stamp.
+.claude/settings.local.json
+.claude/last-gate.json

@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"const fs=require('fs'),p=require('path'),u=require('url');let d=process.cwd(),f=null;for(;;){const c=p.join(d,'.claude','hooks','pre-push-gate.mjs');if(fs.existsSync(c)){f=c;break}const up=p.dirname(d);if(up===d)break;d=up}if(!f){process.stderr.write('pre-push gate could not find itself from '+process.cwd()+'. The safety gate is not running. Tell Lukas before pushing anything.\\n');process.exit(2)}import(u.pathToFileURL(f).href).catch(e=>{process.stderr.write('pre-push gate failed to load: '+e.message+'\\n');process.exit(2)})\"",
+            "timeout": 900
+          }
+        ]
+      }
+    ]
+  }
+}
