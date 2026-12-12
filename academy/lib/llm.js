@@ -55,9 +55,13 @@ function systemBlocks(system) {
  * @param {{role:"user"|"assistant", content:string}[]} [opts.messages]
  * @param {string} [opts.user] Shorthand for a single user turn.
  * @param {"text"|"json"} [opts.output] json skips markdown stripping.
+ * @param {object} [opts.schema] JSON schema for structured output. Implies
+ *   output "json". Every object in it needs additionalProperties: false and
+ *   all its properties listed in required, or the API rejects it.
  * @param {(system:string, lastUser:string) => string} [opts.mock] Offline reply.
  */
-export async function llm({ job, system, messages, user, output = "text", mock }) {
+export async function llm({ job, system, messages, user, output = "text", schema, mock }) {
+  if (schema) output = "json";
   const cfg = JOBS[job];
   if (!cfg) throw new Error(`unknown llm job "${job}"`);
   announce();
@@ -78,6 +82,7 @@ export async function llm({ job, system, messages, user, output = "text", mock }
 
   let out;
   let model = cfg.model;
+  let usage = null;
   if (process.env.ANTHROPIC_API_KEY) {
     const { default: Anthropic } = await import("@anthropic-ai/sdk");
     const client = new Anthropic();
@@ -91,7 +96,14 @@ export async function llm({ job, system, messages, user, output = "text", mock }
       // Sonnet 5.5 rejects with a 400. See the comment block in lib/models.js
       // for why this differs from Compass.
       thinking: { type: "adaptive" },
-      output_config: { effort: cfg.effort },
+      output_config: {
+        effort: cfg.effort,
+        // Structured output: the reply is constrained to the schema, so a
+        // generator gets parseable items instead of prose to scrape. Callers
+        // still validate (lib/content.js) because a schema can't express
+        // everything, such as "answer points at one of the options".
+        ...(schema ? { format: { type: "json_schema", schema } } : {}),
+      },
     };
     let msg;
     if (isSonnet55) {
@@ -109,6 +121,7 @@ export async function llm({ job, system, messages, user, output = "text", mock }
       msg = await client.messages.create(params);
     }
     model = msg.model || cfg.model;
+    usage = msg.usage || null;
 
     if (msg.stop_reason === "refusal") {
       // The whole fallback chain declined. Name the category and nothing else:
@@ -133,7 +146,7 @@ export async function llm({ job, system, messages, user, output = "text", mock }
     model = "mock";
   }
 
-  return { text: output === "json" ? noDashes(out) : humanize(out), model };
+  return { text: output === "json" ? noDashes(out) : humanize(out), model, usage };
 }
 
 function defaultMock(job) {

@@ -2,6 +2,10 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { currentUser, hasRole } from "../../lib/auth.js";
 import { listQueue, queueCounts, TYPES, TYPE_LABELS, STATUSES } from "../../lib/content.js";
+import { tasksFor, jobsFor, TASK_LABELS } from "../../lib/generate.js";
+import { sourceStatus } from "../../lib/sources.js";
+import GeneratePanel from "./GeneratePanel.js";
+import SourceUpload from "./SourceUpload.js";
 
 export const dynamic = "force-dynamic";
 
@@ -35,7 +39,7 @@ export default async function ReviewQueue({ searchParams }) {
   return (
     <main className="wide">
       <h1>Review queue</h1>
-      <p className="muted">Nothing here reaches an intern until you approve it. {waiting(null)} waiting.</p>
+      <p className="muted">Nothing here reaches an intern until you approve it. {waiting(null)} waiting.{!mod ? " Pick a module to draft content for it." : ""}</p>
 
       <div className="card">
         <h2>By module</h2>
@@ -52,6 +56,19 @@ export default async function ReviewQueue({ searchParams }) {
           ))}
         </div>
       </div>
+
+      {mod ? (
+        <GeneratePanel
+          key={mod}
+          moduleNumber={Number(mod)}
+          available={tasksFor(Number(mod))}
+          labels={TASK_LABELS}
+          initialJobs={jobsFor(Number(mod), 5)}
+          live={Boolean(process.env.ANTHROPIC_API_KEY)}
+        />
+      ) : (
+        <SourceUpload status={sourceStatus()} />
+      )}
 
       <nav className="filters" aria-label="Filter by status">
         {["draft", "approved", "rejected", "retired", "all"].map((s) => (

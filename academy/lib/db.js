@@ -294,6 +294,41 @@ export function migrate(d) {
       created_at TEXT NOT NULL DEFAULT (datetime('now'))
     );
   `);
+  d.exec(`
+    -- Generation runs (PR 4b). One row per "draft content for module N"
+    -- request. The run happens in the server process after the request
+    -- returns; this row is how the review page shows progress. A run that was
+    -- still going when the server stopped is marked interrupted at the next
+    -- boot (lib/generate.js), never left looking alive.
+    CREATE TABLE IF NOT EXISTS generation_jobs (
+      id INTEGER PRIMARY KEY,
+      module_id INTEGER NOT NULL REFERENCES modules(id),
+      tasks_json TEXT NOT NULL,
+      status TEXT NOT NULL DEFAULT 'queued'
+        CHECK (status IN ('queued','running','done','failed','interrupted')),
+      created_by INTEGER REFERENCES users(id),
+      created_at TEXT NOT NULL DEFAULT (datetime('now')),
+      started_at TEXT,
+      finished_at TEXT,
+      log_json TEXT NOT NULL DEFAULT '[]',     -- per task: made, dropped, why (rule ids)
+      input_tokens INTEGER NOT NULL DEFAULT 0,
+      output_tokens INTEGER NOT NULL DEFAULT 0,
+      error TEXT NOT NULL DEFAULT ''
+    );
+
+    -- BTTI slide text, kept server side ONLY so the generator can write an
+    -- original paraphrase of it. Never rendered anywhere in the app, never
+    -- sent to a browser, never copied into content. Uploaded by a site
+    -- supervisor from the deck's Drive text export. Only the 15 BTTI slides
+    -- are kept; everything else is already in the committed curriculum.
+    CREATE TABLE IF NOT EXISTS source_slides (
+      slide INTEGER PRIMARY KEY,
+      text TEXT NOT NULL,
+      export_sha256 TEXT NOT NULL,
+      uploaded_by INTEGER REFERENCES users(id),
+      uploaded_at TEXT NOT NULL DEFAULT (datetime('now'))
+    );
+  `);
   addColumn(d, "curriculum_sources", "export_sha256", "TEXT");
   seedModules(d);
 }

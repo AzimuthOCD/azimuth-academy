@@ -185,3 +185,12 @@ main.wide { max-width: 960px; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .alert ul { margin: 6px 0 0; padding-left: 20px; }
 .btn:disabled, .btn:disabled:hover { background: var(--light-gray); border-color: var(--light-gray); color: var(--ink-2); cursor: not-allowed; }
+.checks { border: 1px solid var(--line); border-radius: var(--r-sm); padding: 8px 12px; margin: 0 0 12px; }
+.checks legend { padding: 0 4px; color: var(--muted); }
+.check { display: flex; align-items: center; gap: 10px; font-weight: 400; margin: 0; min-height: 40px; }
+.check input { width: 20px; height: 20px; margin: 0; }
+.jobs { list-style: none; padding: 0; margin: 16px 0 0; }
+.jobs > li { border-top: 1px solid var(--line); padding: 10px 0; }
+.jobs ul { margin: 4px 0 0; padding-left: 18px; }
+.error-text { color: var(--error-ink); }
+input[type=file] { border: none; padding: 8px 0; background: none; width: auto; flex: 1; min-width: 0; }

@@ -299,6 +299,24 @@ export function insertDraft({ type, moduleNumber, chunkId = null, ord = 0, slide
   return Number(id);
 }
 
+/**
+ * The generator writing into a draft it didn't create, such as the body of an
+ * imported chunk. Drafts only: an approved row is changed by revision, by a
+ * person. Same framing gate as insertDraft.
+ */
+export function fillDraft(id, payload, generatedBy) {
+  const row = load(id);
+  if (row.status !== "draft") throw new ReviewError(`Only drafts can be filled; this one is ${row.status}.`, { status: 409 });
+  const loose = validatePayload(row.type, payload, { strict: false });
+  if (loose.length) throw new ReviewError(loose.join("; "));
+  const framing = checkFramingDeep(payload);
+  if (!framing.ok) throw new ReviewError("draft fails the framing guard", { reasons: framing.hits.map((h) => `${h.id} at ${h.where || "text"}`) });
+  const json = JSON.stringify(payload);
+  getDb().prepare("UPDATE content SET payload_json = ?, generated_by = ? WHERE id = ? AND status = 'draft'").run(json, generatedBy, row.id);
+  audit("system", "content_drafted", { id: row.id, type: row.type, by: generatedBy, before: sha(row.payload_json), after: sha(json) });
+  return row.id;
+}
+
 function load(id) {
   const row = getDb().prepare("SELECT * FROM content WHERE id = ?").get(Number(id));
   if (!row) throw new ReviewError("Not found", { status: 404 });
