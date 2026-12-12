@@ -19,7 +19,13 @@ academy/
   proxy.js               Request gate (Next 16's renamed middleware, Node
                          runtime). Uses lib/session.js directly.
   lib/
-    db.js                SQLite schema, additive migrations, audit()
+    db.js                SQLite schema, additive migrations, audit(),
+                         recordPhiBlock()
+    content.js           Review queue: payload shapes per type, approve,
+                         reject, edit, retire. Interns read approvedContent()
+                         and nothing else.
+    curriculum.js        Loads content/curriculum/curriculum.json as drafts.
+                         Runs at boot from instrumentation.js.
     session.js           Signed cookie. The ONLY verifier; proxy.js imports it.
     users.js             Sign-in rules, invites, magic links. No next/* imports.
     auth.js              currentUser(), requireRole() for routes and pages
@@ -33,7 +39,8 @@ academy/
     email.js, google.js  Resend and Google OAuth
   app/
     components/FreeText.js   The only place a free-text field is rendered
-    login, admin, api/auth/*, api/admin/*, api/health
+    review/              Review queue (site supervisors only)
+    login, admin, api/auth/*, api/admin/*, api/review/*, api/health
   scripts/               Plain node suites, no test runner. `npm test` runs all.
 ```
 
@@ -62,7 +69,10 @@ so if a change seems to need it, stop and ask Lukas.
    enter the review queue.
 3. **Lukas approves all content.** Everything generated lands in `content` as
    `draft`. Interns only ever see `approved` rows. Approved rows are never
-   edited in place; an edit is a new row with `supersedes_id`.
+   edited in place; an edit is a new row with `supersedes_id`, and approving
+   it retires the old one. Only site supervisors review (`/review`, gated in
+   proxy.js and again by requireRole). Approval needs a complete payload and a
+   clean guard and identifier screen; see `lib/content.js`.
 4. **The app supports supervision; it isn't supervision.** Final competency
    signoff is the program supervisor's action. Azimuth co-sign is required per
    intern by default.
