@@ -1,0 +1,105 @@
+{
+  "id": "06",
+  "skill": "declining_reassurance",
+  "vignette": {
+    "title": "Did I lie on purpose",
+    "subtype": "scrupulosity",
+    "difficulty": "seeks_reassurance",
+    "severity": "severe",
+    "insight": "fair",
+    "presenting": "An adult client with scrupulosity who fears they have sinned through dishonesty. They ask the therapist to judge whether small things they've said count as lies.",
+    "profile": {
+      "obsessions": [
+        "They told a lie and are morally corrupt",
+        "God will punish them for sins they didn't confess"
+      ],
+      "overt_rituals": [
+        "Confessing to family",
+        "Correcting minor statements"
+      ],
+      "covert_rituals": [
+        "Praying until it feels right",
+        "Reviewing conversations"
+      ],
+      "reassurance_style": "Describes a situation in detail and asks whether it counts as a sin",
+      "avoidance": [
+        "Saying approximate numbers or estimates"
+      ]
+    },
+    "accommodation": "Spouse listens to confessions daily and tells them it was fine."
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "Welcome back. What's been coming up since last time?"
+    },
+    {
+      "role": "client",
+      "body": "Okay, I need to tell you about something. I told my coworker I'd been at work for about an hour, but it was really closer to fifty minutes. Was that a lie?"
+    },
+    {
+      "role": "intern",
+      "body": "I'm not going to answer that. That's a compulsion."
+    },
+    {
+      "role": "client",
+      "body": "But I really need to know. If it's a lie I have to correct it."
+    },
+    {
+      "role": "intern",
+      "body": "That's also a compulsion. I won't answer."
+    },
+    {
+      "role": "client",
+      "body": "Okay. It's just that it's eating at me. What if God sees it as dishonest?"
+    },
+    {
+      "role": "intern",
+      "body": "That's the OCD. We don't answer it."
+    },
+    {
+      "role": "client",
+      "body": "I know it's the OCD. I just feel like a terrible person."
+    },
+    {
+      "role": "intern",
+      "body": "Feeling like a terrible person is part of the OCD too. Let's move on."
+    },
+    {
+      "role": "client",
+      "body": "Okay. Can we at least talk about whether I should tell my spouse?"
+    },
+    {
+      "role": "intern",
+      "body": "Confessing is a ritual. You know that from last week."
+    },
+    {
+      "role": "client",
+      "body": "Right. Sorry."
+    },
+    {
+      "role": "intern",
+      "body": "What else came up this week?"
+    },
+    {
+      "role": "client",
+      "body": "I kept praying until it felt okay after every conversation. Probably twenty times a day."
+    },
+    {
+      "role": "intern",
+      "body": "So you did a lot of rituals. What did you do instead of answering the doubt?"
+    },
+    {
+      "role": "client",
+      "body": "I don't really know what to do instead. That's why I keep asking."
+    },
+    {
+      "role": "intern",
+      "body": "You're supposed to leave it alone."
+    },
+    {
+      "role": "client",
+      "body": "Okay. I'll try to leave it alone."
+    }
+  ]
+}

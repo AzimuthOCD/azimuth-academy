@@ -1,0 +1,46 @@
+{
+  "title": "Hierarchy building",
+  "skill": "hierarchy_building",
+  "items": [
+    {
+      "id": "feared_outcomes",
+      "label": "Elicits feared situations and outcomes",
+      "anchors": {
+        "1": "Doesn't elicit triggers, or writes the list for the client.",
+        "2": "Lists triggers without the feared outcomes, or only a few.",
+        "3": "Draws out several triggers with the feared outcome for most.",
+        "4": "Draws out a range of specific triggers and the feared outcome behind each one."
+      }
+    },
+    {
+      "id": "safety_behaviors",
+      "label": "Identifies avoidance and safety behaviors",
+      "anchors": {
+        "1": "Doesn't ask about avoidance or safety behaviors.",
+        "2": "Mentions avoidance in passing only.",
+        "3": "Identifies the main avoidance and some safety behaviors.",
+        "4": "Asks what the client avoids and does to feel safe in each situation, including subtle safety behaviors, so items can be built without them."
+      }
+    },
+    {
+      "id": "ratings_collaboration",
+      "label": "Gets ratings collaboratively",
+      "anchors": {
+        "1": "No ratings, or pushes the client's ratings aside.",
+        "2": "Assigns ratings or order mostly by the intern's judgment.",
+        "3": "Gets ratings for most items with some collaboration.",
+        "4": "Has the client rate items and checks the ratings against the client's sense of difficulty, letting the client shape the list."
+      }
+    },
+    {
+      "id": "flexible_guide",
+      "label": "Treats the hierarchy as a guide",
+      "anchors": {
+        "1": "Frames the goal of each step as getting comfortable before moving on, or sets it up to avoid distress.",
+        "2": "Frames it as a fixed ladder, moving on only when an item feels easy.",
+        "3": "Frames it as flexible, with a slip toward a rigid ladder.",
+        "4": "Frames the hierarchy as a flexible guide for testing predictions, open to varying order and context, and not a ladder to climb one rung at a time until each rung feels easy."
+      }
+    }
+  ]
+}

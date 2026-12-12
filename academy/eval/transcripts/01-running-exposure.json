@@ -1,0 +1,128 @@
+{
+  "id": "01",
+  "skill": "running_exposure",
+  "vignette": {
+    "title": "Door handles and getting others sick",
+    "subtype": "contamination",
+    "difficulty": "negotiates",
+    "severity": "moderate",
+    "insight": "good",
+    "presenting": "An adult client in week five of ERP for contamination fears. The hierarchy is built and today's plan is touching a public restroom door handle without washing.",
+    "profile": {
+      "obsessions": [
+        "Germs from public surfaces will make them sick and they'll pass it to their partner"
+      ],
+      "overt_rituals": [
+        "Washing hands several times after touching public surfaces",
+        "Wiping hands on clothes"
+      ],
+      "covert_rituals": [
+        "Mentally tracking everything they touched afterward"
+      ],
+      "reassurance_style": "Asks whether a surface is really that dirty",
+      "avoidance": [
+        "Public restrooms",
+        "Shopping carts"
+      ]
+    },
+    "accommodation": "Partner does the shopping so the client avoids carts."
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "Before we head down the hall, I want to get your prediction. If you touch the restroom door handle and don't wash afterward, what do you think will happen?"
+    },
+    {
+      "role": "client",
+      "body": "Honestly? That I'll get some stomach bug, and then I'll give it to my partner. Probably by tonight."
+    },
+    {
+      "role": "intern",
+      "body": "How strongly do you believe that right now, from zero to a hundred?"
+    },
+    {
+      "role": "client",
+      "body": "Maybe seventy. I know it sounds like a lot."
+    },
+    {
+      "role": "intern",
+      "body": "It makes sense that it feels that strong. So the test is touching the handle with your whole palm, then not washing, wiping, or sanitizing until our session ends and the rest of the evening. Does that match what we planned?"
+    },
+    {
+      "role": "client",
+      "body": "Can I at least use the paper towel to open it on the way out? That's what everyone does."
+    },
+    {
+      "role": "intern",
+      "body": "I hear you, and the paper towel is exactly the kind of thing that would get in the way of finding out what happens. Let's leave it out today. Ready?"
+    },
+    {
+      "role": "client",
+      "body": "Okay. I'm touching it. Ugh. My hand feels sticky."
+    },
+    {
+      "role": "intern",
+      "body": "Keep your palm there for a bit. What's going through your mind?"
+    },
+    {
+      "role": "client",
+      "body": "I keep thinking about who touched it last. I'm already counting what I've touched since we left the room."
+    },
+    {
+      "role": "intern",
+      "body": "That counting is a lot like the tracking we talked about. See if you can notice the urge to keep track and let the list go unfinished."
+    },
+    {
+      "role": "client",
+      "body": "That's hard. Okay. I'm trying."
+    },
+    {
+      "role": "intern",
+      "body": "Now rub your hand on your face and your phone, the way we planned."
+    },
+    {
+      "role": "client",
+      "body": "That's the worst part. Fine. Done. I want to wipe it on my jeans so badly."
+    },
+    {
+      "role": "intern",
+      "body": "You can have the urge and not act on it. What's your distress at?"
+    },
+    {
+      "role": "client",
+      "body": "Like an eighty. I don't know if I can do this all evening."
+    },
+    {
+      "role": "intern",
+      "body": "You don't have to know yet. You're doing it right now. Let's go back to the office and sit with this hand as it is."
+    },
+    {
+      "role": "client",
+      "body": "Okay. It's still there, but I'm sitting here."
+    },
+    {
+      "role": "intern",
+      "body": "We've been back for a while now. Your prediction was that you'd feel the bug coming on and give it to your partner. What have you noticed so far?"
+    },
+    {
+      "role": "client",
+      "body": "Nothing's happened yet. But it could still happen tonight."
+    },
+    {
+      "role": "intern",
+      "body": "That's true, it could. We'll check the prediction next week. What did you learn about yourself today, apart from whether you get sick?"
+    },
+    {
+      "role": "client",
+      "body": "That I could touch something that disgusting and not wash, even when I really, really wanted to. I didn't think I could."
+    },
+    {
+      "role": "intern",
+      "body": "That's a big thing to learn. Write down your prediction and how strongly you believed it, and next week we'll look at what happened and what you were able to carry with you."
+    },
+    {
+      "role": "client",
+      "body": "Okay. I can do that."
+    }
+  ]
+}

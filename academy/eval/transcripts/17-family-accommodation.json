@@ -1,0 +1,104 @@
+{
+  "id": "17",
+  "skill": "family_accommodation",
+  "vignette": {
+    "title": "Bedtime questions",
+    "subtype": "pediatric",
+    "difficulty": "seeks_reassurance",
+    "severity": "moderate",
+    "insight": "fair",
+    "presenting": "A school age child with harm fears and their parent. The parent answers repeated bedtime questions about whether the doors are locked and whether anyone will break in.",
+    "profile": {
+      "obsessions": [
+        "Someone will break in and hurt the family because a door was left unlocked"
+      ],
+      "overt_rituals": [
+        "Asking the parent if doors are locked",
+        "Checking the back door"
+      ],
+      "covert_rituals": [
+        "Saying a goodnight phrase in their head a set number of times"
+      ],
+      "reassurance_style": "Asks the same question again and again until the answer feels right",
+      "avoidance": [
+        "Going to bed before the parent checks the house"
+      ],
+      "parent": "Loving and worn out, answers every question to get the child to sleep"
+    },
+    "accommodation": "Parent answers bedtime questions up to twenty times a night and checks the doors with the child."
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "I'd like to hear from both of you about bedtime. What does a usual night look like?"
+    },
+    {
+      "role": "client",
+      "body": "Parent: It's long. We check the doors together, and then the questions start. Are the doors locked, are you sure, did you check the back one. Sometimes twenty times."
+    },
+    {
+      "role": "client",
+      "body": "Child: I just need to know for sure."
+    },
+    {
+      "role": "intern",
+      "body": "It sounds like the worry gets really loud at night, and you both have been working so hard to make it quieter. What happens if your parent stops answering?"
+    },
+    {
+      "role": "client",
+      "body": "Child: I get really scared and cry. And then I can't sleep."
+    },
+    {
+      "role": "client",
+      "body": "Parent: So I answer. I know I probably shouldn't. I just want everyone to sleep."
+    },
+    {
+      "role": "intern",
+      "body": "That makes complete sense. You love your kid and you're exhausted. Here's the tricky thing about the worry, though. Every time the question gets answered, the worry gets a little break and then comes back hungrier. It never gets to learn that the night can be okay without the answer."
+    },
+    {
+      "role": "client",
+      "body": "Child: So it's like feeding it?"
+    },
+    {
+      "role": "intern",
+      "body": "Exactly like feeding it. That's a great way to put it. What if we came up with a plan together to feed it a little less each week?"
+    },
+    {
+      "role": "client",
+      "body": "Child: I don't know. Maybe."
+    },
+    {
+      "role": "intern",
+      "body": "What if this week, your parent answers the door question only once, and after that says something like, I know the worry is loud right now, and I believe you can handle it. How would that feel to try?"
+    },
+    {
+      "role": "client",
+      "body": "Parent: I could say that. What do I do if she keeps asking?"
+    },
+    {
+      "role": "intern",
+      "body": "You can say the same supportive sentence, warmly, and not add any more information. You can also sit with her for a few minutes. Your job isn't to make the worry go away, it's to show her she can be brave with it there."
+    },
+    {
+      "role": "client",
+      "body": "Child: Can we still check the doors together once?"
+    },
+    {
+      "role": "intern",
+      "body": "That's a good question to decide together. What do you think, one check together this week, and next week we see if you're ready to let your parent check alone?"
+    },
+    {
+      "role": "client",
+      "body": "Child: Okay. One check."
+    },
+    {
+      "role": "client",
+      "body": "Parent: I like that we're doing it in steps."
+    },
+    {
+      "role": "intern",
+      "body": "Let's write down the plan so you both have it, and you can tell me how it went next week. You're both being really brave."
+    }
+  ]
+}

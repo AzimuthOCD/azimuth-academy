@@ -40,6 +40,7 @@ export default async function ReviewQueue({ searchParams }) {
     <main className="wide">
       <h1>Review queue</h1>
       <p className="muted">Nothing here reaches an intern until you approve it. {waiting(null)} waiting.{!mod ? " Pick a module to draft content for it." : ""}</p>
+      <p className="small"><Link href="/review/eval">Score the grader eval transcripts</Link></p>
 
       <div className="card">
         <h2>By module</h2>

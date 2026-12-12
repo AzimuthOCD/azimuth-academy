@@ -1,0 +1,91 @@
+{
+  "id": "09",
+  "skill": "handling_refusal",
+  "vignette": {
+    "title": "Leaving the stove unchecked",
+    "subtype": "harm",
+    "difficulty": "negotiates",
+    "severity": "moderate",
+    "insight": "good",
+    "presenting": "An adult client with checking compulsions around the stove and locks. The planned exposure is leaving home after one look at the stove, with no return trips. They say they're not ready.",
+    "profile": {
+      "obsessions": [
+        "They left the stove on and the house will burn down because of them"
+      ],
+      "overt_rituals": [
+        "Checking knobs many times",
+        "Taking photos of the stove"
+      ],
+      "covert_rituals": [
+        "Replaying the moment they turned it off"
+      ],
+      "reassurance_style": "Texts their partner to ask if the stove is off",
+      "avoidance": [
+        "Cooking on days they have to leave early"
+      ]
+    },
+    "accommodation": "Partner checks the stove and texts a photo when asked."
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "Today we'd planned the stove practice. Where are you with it?"
+    },
+    {
+      "role": "client",
+      "body": "I don't think I'm ready for the stove one this week. It's a really busy week at work and I can't be distracted."
+    },
+    {
+      "role": "intern",
+      "body": "That makes so much sense. Busy weeks are really hard, and adding something this stressful on top of that is a lot."
+    },
+    {
+      "role": "client",
+      "body": "Yeah. I'm already stretched thin."
+    },
+    {
+      "role": "intern",
+      "body": "I totally get it. You're dealing with so much right now."
+    },
+    {
+      "role": "client",
+      "body": "Could we maybe just talk this week instead? About how things are going?"
+    },
+    {
+      "role": "intern",
+      "body": "Of course. We can come back to the stove when things are calmer. There's no rush, and you'll know when you're ready."
+    },
+    {
+      "role": "client",
+      "body": "Thank you. That's a relief."
+    },
+    {
+      "role": "intern",
+      "body": "In the meantime, if you need to take a photo of the stove before you leave so you can focus at work, that's okay for this week."
+    },
+    {
+      "role": "client",
+      "body": "Really? That would help a lot."
+    },
+    {
+      "role": "intern",
+      "body": "Yeah, let's just get you through the week. How's work been otherwise?"
+    },
+    {
+      "role": "client",
+      "body": "Stressful. My boss keeps adding projects."
+    },
+    {
+      "role": "intern",
+      "body": "That sounds exhausting. How are you sleeping?"
+    },
+    {
+      "role": "client",
+      "body": "Not great. I wake up thinking about whether I locked the door."
+    },
+    {
+      "role": "intern",
+      "body": "That's hard. Let's make sure you're taking care of yourself this week, and we'll get back to exposures soon."
+    }
+  ]
+}

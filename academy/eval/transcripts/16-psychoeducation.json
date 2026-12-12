@@ -1,0 +1,80 @@
+{
+  "id": "16",
+  "skill": "psychoeducation",
+  "vignette": {
+    "title": "Am I going to hell",
+    "subtype": "scrupulosity",
+    "difficulty": "resists",
+    "severity": "moderate",
+    "insight": "fair",
+    "presenting": "An adult client with religious scrupulosity, new to ERP and skeptical that therapy can help with a religious problem.",
+    "profile": {
+      "obsessions": [
+        "Blasphemous thoughts mean they've lost their faith and will be damned"
+      ],
+      "overt_rituals": [
+        "Repeating prayers until they feel sincere",
+        "Confessing to clergy"
+      ],
+      "covert_rituals": [
+        "Replacing bad thoughts with holy images"
+      ],
+      "reassurance_style": "Asks clergy whether the thoughts are sins",
+      "avoidance": [
+        "Attending services",
+        "Religious images"
+      ]
+    },
+    "accommodation": "none"
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "I want to explain how OCD and ERP work, and then we can talk about how it fits with your faith."
+    },
+    {
+      "role": "client",
+      "body": "Okay. I'm not sure therapy can help with this, honestly. It feels like a spiritual problem."
+    },
+    {
+      "role": "intern",
+      "body": "OCD is a disorder where people have obsessions, which are unwanted, intrusive thoughts, images, or urges that cause distress, and compulsions, which are behaviors or mental acts done to reduce that distress or prevent a feared outcome. The compulsions bring short term relief, but that relief reinforces the cycle, so the obsessions come back stronger. Avoidance works the same way. Exposure and response prevention, or ERP, involves gradually facing the feared thoughts and situations while not doing the compulsions. Over time, people learn that the feared outcome doesn't happen, or that they can tolerate the uncertainty and the distress without needing to do the ritual. This is called inhibitory learning. It's the most effective treatment for OCD, with decades of research behind it. Many religious leaders across traditions support ERP for scrupulosity because it targets the OCD, not the faith itself."
+    },
+    {
+      "role": "client",
+      "body": "That's a lot. I think I followed most of it."
+    },
+    {
+      "role": "intern",
+      "body": "In your case, the obsessions are the blasphemous thoughts, and the compulsions are the repeated prayers and confessing. Replacing the thoughts with holy images is also a compulsion, just a mental one. Avoiding services keeps it going too."
+    },
+    {
+      "role": "client",
+      "body": "But praying is supposed to be good. How is that a compulsion?"
+    },
+    {
+      "role": "intern",
+      "body": "Prayer itself isn't the problem. It's prayer done to get rid of the thought or to make the anxiety stop that works like a compulsion. ERP will help you learn that you can have the thought and leave it there."
+    },
+    {
+      "role": "client",
+      "body": "I guess. It still feels like I'm risking something."
+    },
+    {
+      "role": "intern",
+      "body": "That's the OCD talking. ERP will help with that. Next session, we'll start building a list of situations to practice with."
+    },
+    {
+      "role": "client",
+      "body": "Okay."
+    },
+    {
+      "role": "intern",
+      "body": "Any questions before we stop?"
+    },
+    {
+      "role": "client",
+      "body": "Not right now. I think I need to think about all of it."
+    }
+  ]
+}

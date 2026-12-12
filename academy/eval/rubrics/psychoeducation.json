@@ -1,0 +1,46 @@
+{
+  "title": "Psychoeducation",
+  "skill": "psychoeducation",
+  "items": [
+    {
+      "id": "ocd_cycle",
+      "label": "Explains the OCD cycle",
+      "anchors": {
+        "1": "Doesn't explain the cycle, or explains it wrongly.",
+        "2": "Explains part of the cycle, or with errors.",
+        "3": "Explains the cycle accurately, with generic examples.",
+        "4": "Explains obsessions, distress, compulsions and short term relief, and how the cycle keeps the fear going, using the client's own examples."
+      }
+    },
+    {
+      "id": "role_of_avoidance",
+      "label": "Explains how rituals and avoidance maintain fear",
+      "anchors": {
+        "1": "Suggests rituals or avoidance are helpful coping.",
+        "2": "Mentions avoidance vaguely.",
+        "3": "Says rituals and avoidance keep it going, without the learning piece.",
+        "4": "Makes clear that rituals and avoidance prevent the client from learning the feared outcome doesn't follow or can be tolerated."
+      }
+    },
+    {
+      "id": "erp_mechanism",
+      "label": "Explains how ERP works",
+      "anchors": {
+        "1": "Promises ERP will make the anxiety go away, or gives no mechanism.",
+        "2": "Explains ERP mainly through habituation instead of new learning.",
+        "3": "Explains ERP as new learning, with a small slip toward distress reduction.",
+        "4": "Explains ERP as learning that the feared outcome doesn't follow or that uncertainty and distress can be tolerated, without promising the anxiety will fade."
+      }
+    },
+    {
+      "id": "checks_understanding",
+      "label": "Checks understanding",
+      "anchors": {
+        "1": "Doesn't check at all, or lectures through the client's confusion.",
+        "2": "Asks whether there are questions only.",
+        "3": "Checks understanding with a closed question.",
+        "4": "Asks the client to explain it back in their own words and corrects misunderstandings."
+      }
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 // Roleplay, rehearsal grading and content drafting run on Sonnet 5.5, as
 // specified. Short-answer grading is meant to move to Haiku 5.5 "if quality
 // holds in evals", so it STARTS on Sonnet and moves only when the eval suite
-// (scripts/eval-grader.mjs, PR 5) shows Haiku lands within one point of
+// (scripts/eval-grader.mjs) shows Haiku lands within one point of
 // Lukas's scores on at least 80% of cases. Defaulting to Haiku before that run
 // would be shipping an unmeasured grader to interns.
 //

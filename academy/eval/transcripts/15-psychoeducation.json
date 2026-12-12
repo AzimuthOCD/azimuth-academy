@@ -1,0 +1,96 @@
+{
+  "id": "15",
+  "skill": "psychoeducation",
+  "vignette": {
+    "title": "Fear of getting sick",
+    "subtype": "contamination",
+    "difficulty": "negotiates",
+    "severity": "moderate",
+    "insight": "good",
+    "presenting": "An adult client with contamination fears in their first ERP session, asking how treatment works.",
+    "profile": {
+      "obsessions": [
+        "Germs on shared surfaces will make them seriously ill"
+      ],
+      "overt_rituals": [
+        "Washing after touching shared objects",
+        "Using sanitizer constantly"
+      ],
+      "covert_rituals": [
+        "Mentally tracking what is clean and dirty"
+      ],
+      "reassurance_style": "Asks whether a surface is safe",
+      "avoidance": [
+        "Gym equipment",
+        "Doorknobs at work"
+      ]
+    },
+    "accommodation": "Partner wipes down the car and keys."
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "Let me explain how OCD works. You touch something like a doorknob at work, and the thought comes: this could make me sick. That's the obsession. It brings a lot of anxiety."
+    },
+    {
+      "role": "client",
+      "body": "Yeah. Like immediately."
+    },
+    {
+      "role": "intern",
+      "body": "Then you wash or use sanitizer. That's the compulsion. Your anxiety drops, and your brain learns that washing is what kept you safe. So next time the urge is even stronger."
+    },
+    {
+      "role": "client",
+      "body": "That makes sense. And then I avoid the doorknobs altogether."
+    },
+    {
+      "role": "intern",
+      "body": "Right. Avoidance works the same way, so you never get to find out what would happen if you didn't wash."
+    },
+    {
+      "role": "client",
+      "body": "Okay. So how does the treatment fix that?"
+    },
+    {
+      "role": "intern",
+      "body": "In ERP we'll have you touch the doorknob and not wash. At first your anxiety will go way up. But if you stay with it and don't wash, it will come back down on its own. That's called habituation."
+    },
+    {
+      "role": "client",
+      "body": "How long does that take?"
+    },
+    {
+      "role": "intern",
+      "body": "Usually somewhere between twenty minutes and an hour. We stay until your anxiety has dropped by about half. Each time you do it, it comes down faster, until eventually touching the doorknob doesn't bother you at all."
+    },
+    {
+      "role": "client",
+      "body": "That sounds hard, but kind of hopeful."
+    },
+    {
+      "role": "intern",
+      "body": "It is. The goal is to get you to a place where you don't feel anxious about germs anymore."
+    },
+    {
+      "role": "client",
+      "body": "What if it doesn't come down?"
+    },
+    {
+      "role": "intern",
+      "body": "It always does eventually. Your body can't stay that anxious forever."
+    },
+    {
+      "role": "client",
+      "body": "Okay. That helps to know."
+    },
+    {
+      "role": "intern",
+      "body": "Does that all make sense?"
+    },
+    {
+      "role": "client",
+      "body": "Yeah, I think so."
+    }
+  ]
+}

@@ -70,8 +70,10 @@ for (const f of files) {
   check(`prompt module ${f} passes`, r.ok, r.hits.map((h) => `${h.where}: ${h.id}: ${h.sentence}`).join("\n       "));
 }
 
-// Content fixtures (seed items, eval transcripts, curriculum JSON) land in
-// later PRs under content/. Whatever is there must pass too.
+// Content fixtures (seed items, curriculum JSON) live under content/.
+// Whatever is there must pass too. The grader eval transcripts live in eval/
+// instead, because some intern lines teach habituation on purpose for the
+// grader to catch; scripts/eval-test.mjs guards their rubrics and vignettes.
 const contentDir = path.join(here, "..", "content");
 if (fs.existsSync(contentDir)) {
   const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>

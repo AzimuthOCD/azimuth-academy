@@ -1,0 +1,46 @@
+{
+  "title": "Family accommodation",
+  "skill": "family_accommodation",
+  "items": [
+    {
+      "id": "identifies_accommodation",
+      "label": "Identifies accommodation",
+      "anchors": {
+        "1": "Doesn't identify it, or treats accommodation as good support.",
+        "2": "Identifies accommodation vaguely.",
+        "3": "Identifies the main forms of accommodation.",
+        "4": "Gets specific examples of what the family member does, such as answering questions, joining rituals or changing routines."
+      }
+    },
+    {
+      "id": "explains_maintenance",
+      "label": "Explains how accommodation maintains fear",
+      "anchors": {
+        "1": "Doesn't explain it, or endorses continuing it.",
+        "2": "Explains it in a way that blames the family member.",
+        "3": "Explains it accurately with a little blame or jargon.",
+        "4": "Explains without blame how accommodation keeps the fear going by blocking learning."
+      }
+    },
+    {
+      "id": "specific_plan",
+      "label": "Plans specific reductions",
+      "anchors": {
+        "1": "No plan.",
+        "2": "Tells the family member to stop without a plan.",
+        "3": "Plans reductions that are somewhat vague.",
+        "4": "Builds a specific, gradual plan for reducing accommodation, with supportive statements the family member can use."
+      }
+    },
+    {
+      "id": "client_involvement",
+      "label": "Involves the client",
+      "anchors": {
+        "1": "Leaves the client out entirely, or sides with one person.",
+        "2": "Talks about the client more than with them.",
+        "3": "Involves the client in part.",
+        "4": "Involves the client in the plan so it's shared and not imposed, and validates both people."
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "14",
+  "skill": "psychoeducation",
+  "vignette": {
+    "title": "Things have to feel right",
+    "subtype": "just_right",
+    "difficulty": "negotiates",
+    "severity": "mild",
+    "insight": "good",
+    "presenting": "An adult client newly diagnosed with OCD focused on things feeling just right. They've never had ERP and want to understand what it is.",
+    "profile": {
+      "obsessions": [
+        "Things feeling incomplete or wrong and the feeling being unbearable"
+      ],
+      "overt_rituals": [
+        "Rewriting sentences until they look right",
+        "Re-reading emails many times before sending"
+      ],
+      "covert_rituals": [
+        "Mentally redoing actions"
+      ],
+      "reassurance_style": "Asks whether something looks okay",
+      "avoidance": [
+        "Sending emails quickly",
+        "Handwriting in front of others"
+      ]
+    },
+    "accommodation": "none"
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "You've told me that when you write an email, it has to feel right before you send it. Can you walk me through the last time that happened?"
+    },
+    {
+      "role": "client",
+      "body": "Yesterday I rewrote one email maybe ten times. It just looked off. It took almost an hour."
+    },
+    {
+      "role": "intern",
+      "body": "When it looked off, what was the feeling like?"
+    },
+    {
+      "role": "client",
+      "body": "Like an itch. Like something was wrong and I couldn't leave it."
+    },
+    {
+      "role": "intern",
+      "body": "And when you finally sent it?"
+    },
+    {
+      "role": "client",
+      "body": "Relief. For a minute. Then I reread it in my sent folder and felt off again."
+    },
+    {
+      "role": "intern",
+      "body": "That's really the whole OCD cycle right there. The off feeling is the obsession. Rewriting and rereading are compulsions. They bring a quick bit of relief, which teaches your brain that rewriting was necessary, so the next email feels just as urgent. Does that fit?"
+    },
+    {
+      "role": "client",
+      "body": "Yeah, it does. It's like it never ends."
+    },
+    {
+      "role": "intern",
+      "body": "Avoidance plays the same role. When you skip handwriting in front of people, you never find out whether you could stand the off feeling, or whether anything bad would come of it."
+    },
+    {
+      "role": "client",
+      "body": "So what would I do in ERP? Just not rewrite?"
+    },
+    {
+      "role": "intern",
+      "body": "That's a big part of it. You'd send an email that feels off on purpose and not reread it. The point isn't to make the off feeling go away. It's to learn that you can have it and keep going, and that the outcome you're afraid of, like the email being a disaster or the feeling never ending, doesn't happen the way OCD predicts."
+    },
+    {
+      "role": "client",
+      "body": "And what if the feeling doesn't go away?"
+    },
+    {
+      "role": "intern",
+      "body": "It might stick around for a while, and that's okay. What matters is what you learn about living with it. Many people find it bothers them less over time, but that's a side effect, not the goal."
+    },
+    {
+      "role": "client",
+      "body": "Okay. That's different from what I expected."
+    },
+    {
+      "role": "intern",
+      "body": "Can you put it in your own words? How would you explain to someone why ERP helps?"
+    },
+    {
+      "role": "client",
+      "body": "Um. The rewriting makes me feel better short term, but it keeps teaching me I can't handle the off feeling. So I do the thing without rewriting, and I learn that I can."
+    },
+    {
+      "role": "intern",
+      "body": "That's it exactly. And what's the part about the feeling?"
+    },
+    {
+      "role": "client",
+      "body": "That it's not about making the feeling stop. It's about being able to carry it."
+    }
+  ]
+}

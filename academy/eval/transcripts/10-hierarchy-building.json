@@ -1,0 +1,106 @@
+{
+  "id": "10",
+  "skill": "hierarchy_building",
+  "vignette": {
+    "title": "Did I hit someone",
+    "subtype": "harm",
+    "difficulty": "negotiates",
+    "severity": "moderate",
+    "insight": "good",
+    "presenting": "An adult client with hit and run fears who has started ERP and is ready to build a hierarchy.",
+    "profile": {
+      "obsessions": [
+        "They hit a pedestrian or cyclist without noticing"
+      ],
+      "overt_rituals": [
+        "Circling back to check the road",
+        "Checking the car for dents"
+      ],
+      "covert_rituals": [
+        "Replaying the drive",
+        "Scanning the news for accidents"
+      ],
+      "reassurance_style": "Asks passengers whether they felt a bump",
+      "avoidance": [
+        "Driving at night",
+        "Busy downtown streets",
+        "Driving alone"
+      ]
+    },
+    "accommodation": "Partner rides along on longer drives."
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "Today I'd like us to build a list of the situations that set off the fear. Think of it as a map we'll use to plan practices, and we'll change it as we learn. Where does the fear show up while driving?"
+    },
+    {
+      "role": "client",
+      "body": "Mostly when there are people walking around. Downtown is the worst. Also at night, because I can't see as well."
+    },
+    {
+      "role": "intern",
+      "body": "And when you're downtown and the fear kicks in, what's the thing you're afraid happened?"
+    },
+    {
+      "role": "client",
+      "body": "That I clipped someone with the mirror or ran over someone's foot and just kept going. And then I'm a terrible person and I'll go to prison."
+    },
+    {
+      "role": "intern",
+      "body": "That's a really scary thought to carry. What do you do to try to keep that from happening, or to check that it didn't?"
+    },
+    {
+      "role": "client",
+      "body": "I drive super slow. I go around the block to look. Sometimes I check the news that night."
+    },
+    {
+      "role": "intern",
+      "body": "Anything more subtle, like where you look or what route you pick?"
+    },
+    {
+      "role": "client",
+      "body": "Oh, yeah. I pick routes with fewer crosswalks. And I keep the radio off so I can hear a bump. And I check the mirror after every person I pass."
+    },
+    {
+      "role": "intern",
+      "body": "Those are really useful to know, because we'll want practices where you drop them too, not just where you drive. Let's put some situations on the list and rate them. On zero to a hundred, how hard would driving downtown at noon with the radio on be, without circling back?"
+    },
+    {
+      "role": "client",
+      "body": "Like seventy."
+    },
+    {
+      "role": "intern",
+      "body": "And driving through a quiet neighborhood at night alone?"
+    },
+    {
+      "role": "client",
+      "body": "Maybe sixty. Actually no, eighty. The dark makes it worse."
+    },
+    {
+      "role": "intern",
+      "body": "Let's put it at eighty, then, since you know it best. What about driving past a park on a Saturday without checking your mirror after each person?"
+    },
+    {
+      "role": "client",
+      "body": "Ninety. That would be the hardest."
+    },
+    {
+      "role": "intern",
+      "body": "Okay. We'll keep adding items, and these numbers are a guide, not a rule. We might mix the order, do the same drive at different times, or try something higher sooner if it fits what you're testing. The point of each practice is to learn what actually happens when you don't check, and that you can carry the doubt."
+    },
+    {
+      "role": "client",
+      "body": "That makes sense. Can I add one? Driving with my partner but not asking if they felt anything."
+    },
+    {
+      "role": "intern",
+      "body": "Great one. How hard would that be?"
+    },
+    {
+      "role": "client",
+      "body": "Probably fifty. Asking is such a habit."
+    }
+  ]
+}

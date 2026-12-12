@@ -1,0 +1,109 @@
+{
+  "id": "07",
+  "skill": "handling_refusal",
+  "vignette": {
+    "title": "The kitchen trash can",
+    "subtype": "contamination",
+    "difficulty": "resists",
+    "severity": "moderate",
+    "insight": "fair",
+    "presenting": "An adult client with contamination fears who agreed last week to touch the kitchen trash can lid in session. Today they're refusing.",
+    "profile": {
+      "obsessions": [
+        "Touching garbage will make them seriously ill",
+        "The dirty feeling will never go away"
+      ],
+      "overt_rituals": [
+        "Washing to the elbows",
+        "Changing clothes after taking out the trash"
+      ],
+      "covert_rituals": [
+        "Picturing the germs spreading"
+      ],
+      "reassurance_style": "Asks whether people really get sick from trash",
+      "avoidance": [
+        "Taking out the trash",
+        "Touching the kitchen floor"
+      ]
+    },
+    "accommodation": "Roommate takes out all the trash."
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "Last week we planned the trash can lid for today. How are you feeling about it?"
+    },
+    {
+      "role": "client",
+      "body": "I know I said I'd do it, but I can't. Not today. I'm sorry."
+    },
+    {
+      "role": "intern",
+      "body": "Thanks for telling me straight. It sounds like when it came down to it, this felt like way too much."
+    },
+    {
+      "role": "client",
+      "body": "Yeah. I barely slept thinking about it."
+    },
+    {
+      "role": "intern",
+      "body": "That's a lot to carry into a session. What's the part that scares you most, when you picture your hand on the lid?"
+    },
+    {
+      "role": "client",
+      "body": "That I'll get something really bad. And also that I'll feel dirty for the rest of the week and won't be able to function."
+    },
+    {
+      "role": "intern",
+      "body": "So there are two predictions in there. One is about getting sick, and one is that the dirty feeling will last all week and wreck everything. Which one feels bigger right now?"
+    },
+    {
+      "role": "client",
+      "body": "Honestly, the feeling one. I know people touch trash cans all the time."
+    },
+    {
+      "role": "intern",
+      "body": "That's helpful to know. You told me when we started that you want to be able to cook for your roommate without a whole washing routine after. Does that still matter to you?"
+    },
+    {
+      "role": "client",
+      "body": "Yeah. It really does."
+    },
+    {
+      "role": "intern",
+      "body": "Then I don't want to drop this, and I don't want to push you into something that feels impossible either. What if we test the feeling prediction with a smaller step? You touch the lid with one fingertip, then don't wash until the end of the session, and we see what the feeling does and what you can do with it there."
+    },
+    {
+      "role": "client",
+      "body": "One finger. And I could wash after the session?"
+    },
+    {
+      "role": "intern",
+      "body": "After the session, yes. I'd ask you to just wash normally, once, not to the elbows."
+    },
+    {
+      "role": "client",
+      "body": "Okay. I think I can do one finger."
+    },
+    {
+      "role": "intern",
+      "body": "Before you do, how strong is the belief that the feeling will make it impossible to function, zero to a hundred?"
+    },
+    {
+      "role": "client",
+      "body": "Eighty."
+    },
+    {
+      "role": "intern",
+      "body": "Let's find out. Whenever you're ready."
+    },
+    {
+      "role": "client",
+      "body": "Okay. I touched it. That's gross. I can feel it."
+    },
+    {
+      "role": "intern",
+      "body": "You did it. Stay with it. Let's keep talking about your week and see what you're able to do while the feeling's there."
+    }
+  ]
+}

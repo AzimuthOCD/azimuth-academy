@@ -1,0 +1,46 @@
+{
+  "title": "Handling refusal",
+  "skill": "handling_refusal",
+  "items": [
+    {
+      "id": "validates",
+      "label": "Validates the refusal",
+      "anchors": {
+        "1": "Dismisses or argues with the refusal.",
+        "2": "Validates in a token way before pushing.",
+        "3": "Validates briefly.",
+        "4": "Validates the fear and the refusal genuinely before anything else."
+      }
+    },
+    {
+      "id": "explores_fear",
+      "label": "Explores the fear behind it",
+      "anchors": {
+        "1": "Doesn't ask why.",
+        "2": "Asks little about the fear.",
+        "3": "Asks about the fear in general.",
+        "4": "Gets curious about the specific fear behind the refusal and the prediction it holds."
+      }
+    },
+    {
+      "id": "revisits_rationale",
+      "label": "Revisits the rationale and goals",
+      "anchors": {
+        "1": "No rationale, or uses pressure instead.",
+        "2": "Repeats the rationale as a lecture.",
+        "3": "Revisits the rationale or goals.",
+        "4": "Connects the exposure back to the client's own goals and the rationale, briefly and without lecturing."
+      }
+    },
+    {
+      "id": "negotiates_step",
+      "label": "Negotiates a step that still tests the fear",
+      "anchors": {
+        "1": "Forces the task, or agrees to avoidance or a ritual.",
+        "2": "Drops the exposure for the session, or pushes the original task.",
+        "3": "Negotiates a step, though it drifts toward avoidance or is pushed a little.",
+        "4": "Negotiates a step the client accepts that still tests the feared prediction, without forcing it or dropping exposure."
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Relapse prevention",
+  "skill": "relapse_prevention",
+  "items": [
+    {
+      "id": "reviews_learning",
+      "label": "Reviews what was learned",
+      "anchors": {
+        "1": "No review.",
+        "2": "Reviews mainly how anxiety went down.",
+        "3": "Reviews learning, partly led by the intern.",
+        "4": "Has the client name what they learned about their fears and about tolerating uncertainty and distress."
+      }
+    },
+    {
+      "id": "early_signs",
+      "label": "Identifies early warning signs",
+      "anchors": {
+        "1": "Doesn't address early signs.",
+        "2": "Names signs vaguely.",
+        "3": "Identifies some early signs.",
+        "4": "Identifies specific early signs of slipping, such as new avoidance, reassurance seeking or mental rituals."
+      }
+    },
+    {
+      "id": "continued_practice",
+      "label": "Plans continued self-directed exposure",
+      "anchors": {
+        "1": "No plan, or frames treatment as finished.",
+        "2": "Suggests practice only when symptoms get bad.",
+        "3": "Plans continued practice in general terms.",
+        "4": "Builds a specific plan for ongoing exposure and for approaching new triggers."
+      }
+    },
+    {
+      "id": "lapse_framing",
+      "label": "Frames lapses as practice",
+      "anchors": {
+        "1": "Frames lapses as relapse or a sign treatment failed.",
+        "2": "Treats lapses as failures to avoid.",
+        "3": "Frames lapses as normal without a plan.",
+        "4": "Frames lapses as expected and as chances to practice, and plans what to do if one happens."
+      }
+    }
+  ]
+}

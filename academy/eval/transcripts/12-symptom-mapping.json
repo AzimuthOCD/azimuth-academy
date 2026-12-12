@@ -1,0 +1,106 @@
+{
+  "id": "12",
+  "skill": "symptom_mapping",
+  "vignette": {
+    "title": "Thoughts about children",
+    "subtype": "sexual",
+    "difficulty": "seeks_reassurance",
+    "severity": "severe",
+    "insight": "good",
+    "presenting": "An adult client referred for intrusive thoughts they describe only as horrible thoughts about kids. This is the mapping session.",
+    "profile": {
+      "obsessions": [
+        "Unwanted sexual thoughts about children, and the fear this means they're a danger to children"
+      ],
+      "overt_rituals": [
+        "Avoiding looking at children",
+        "Asking their partner whether they're a good person"
+      ],
+      "covert_rituals": [
+        "Checking their body for signs of arousal",
+        "Replaying interactions with nieces and nephews"
+      ],
+      "reassurance_style": "Asks whether people with these thoughts are dangerous",
+      "avoidance": [
+        "Family gatherings with children",
+        "Parks",
+        "Kids' movies"
+      ]
+    },
+    "accommodation": "Partner reassures them several times a week."
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "You mentioned on the phone that there are some horrible thoughts. I want to understand them well enough to help, and nothing you tell me will shock me. Can you tell me what they're about?"
+    },
+    {
+      "role": "client",
+      "body": "It's really hard to say. They're about kids. Sexual thoughts. I'd never do anything, I'm disgusted by them."
+    },
+    {
+      "role": "intern",
+      "body": "Thank you for telling me. Unwanted thoughts like this are one of the most common forms OCD takes, and the disgust you feel is part of the picture. When the thought shows up, what are you afraid it means?"
+    },
+    {
+      "role": "client",
+      "body": "That I'm secretly a pedophile. That I'm dangerous. Do people with these thoughts ever hurt kids?"
+    },
+    {
+      "role": "intern",
+      "body": "I can hear how much you want an answer to that, and I'm going to hold off on answering for now, because we'll work with that question together later. For now, I want to understand what you do when the thought comes."
+    },
+    {
+      "role": "client",
+      "body": "I stop looking at kids. I check my body to make sure I'm not, you know, reacting. Then I go over the whole moment again in my head."
+    },
+    {
+      "role": "intern",
+      "body": "So there's the avoidance, the body checking, and the replaying. Is there anything you ask other people?"
+    },
+    {
+      "role": "client",
+      "body": "I ask my partner if I'm a good person. A lot."
+    },
+    {
+      "role": "intern",
+      "body": "How much of your day does all of this take, the thoughts plus everything you do about them?"
+    },
+    {
+      "role": "client",
+      "body": "Maybe three hours on bad days. It's mostly in my head."
+    },
+    {
+      "role": "intern",
+      "body": "And how much does it get in the way? Work, family, things you'd like to do?"
+    },
+    {
+      "role": "client",
+      "body": "I've skipped every family holiday this year because my sister's kids are there. And I can't watch movies with kids in them."
+    },
+    {
+      "role": "intern",
+      "body": "When the thought comes, how much do you try to push back on it, and how much control do you have over it?"
+    },
+    {
+      "role": "client",
+      "body": "I fight it all the time. I almost never win."
+    },
+    {
+      "role": "intern",
+      "body": "Let me say back what I'm hearing, and you correct me. A thought about children pops up, and you're terrified it means you're dangerous. To deal with that you check your body, replay, ask your partner if you're good, and avoid kids altogether. It takes hours a day and it's cost you time with your family. Is that close?"
+    },
+    {
+      "role": "client",
+      "body": "Yeah. That's exactly it. It's weird to hear it out loud like that."
+    },
+    {
+      "role": "intern",
+      "body": "It's a cycle that makes a lot of sense once it's laid out, and it's the cycle we'll work on. How much do you think the thoughts mean something about you, right now?"
+    },
+    {
+      "role": "client",
+      "body": "Part of me knows they don't. But in the moment, like ninety percent."
+    }
+  ]
+}

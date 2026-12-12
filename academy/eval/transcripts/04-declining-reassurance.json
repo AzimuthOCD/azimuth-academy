@@ -1,0 +1,107 @@
+{
+  "id": "04",
+  "skill": "declining_reassurance",
+  "vignette": {
+    "title": "A lump that might be something",
+    "subtype": "health",
+    "difficulty": "seeks_reassurance",
+    "severity": "moderate",
+    "insight": "fair",
+    "presenting": "An adult client with health anxiety who has seen several doctors about a lump in the neck. They start the session asking the intern about it.",
+    "profile": {
+      "obsessions": [
+        "The lump is cancer that doctors have missed"
+      ],
+      "overt_rituals": [
+        "Pressing and checking the lump many times a day",
+        "Searching symptoms online"
+      ],
+      "covert_rituals": [
+        "Reviewing what each doctor said to find a reason to doubt it"
+      ],
+      "reassurance_style": "Asks the therapist what they think, then asks indirectly through questions about statistics",
+      "avoidance": [
+        "Reading news about illness"
+      ]
+    },
+    "accommodation": "Partner answers questions about the lump several times a day."
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "Good to see you. Where would you like to start today?"
+    },
+    {
+      "role": "client",
+      "body": "Can you just feel this real quick? It's right here. Does that feel like a normal lymph node to you?"
+    },
+    {
+      "role": "intern",
+      "body": "I can see how much this is weighing on you, and how badly you want an answer. I'm not going to feel it or give you my opinion on it."
+    },
+    {
+      "role": "client",
+      "body": "Why not? It would take two seconds."
+    },
+    {
+      "role": "intern",
+      "body": "Because it would help for about two seconds, too. Every time someone checks it for you, the worry gets a little relief and then comes back needing another check. That's the loop we're trying to get you out of."
+    },
+    {
+      "role": "client",
+      "body": "I know. But I'm really scared this time. It feels bigger."
+    },
+    {
+      "role": "intern",
+      "body": "It makes total sense that you're scared. This fear is really convincing. Can I ask what you've done with it since last week?"
+    },
+    {
+      "role": "client",
+      "body": "I pressed on it a lot. And I looked up how often lumps in the neck turn out to be cancer. It's under five percent, right? That's pretty low?"
+    },
+    {
+      "role": "intern",
+      "body": "I notice that's a question about the odds. That might be another way of asking me to tell you it's fine."
+    },
+    {
+      "role": "client",
+      "body": "Huh. I guess it is. I didn't even think of it that way."
+    },
+    {
+      "role": "intern",
+      "body": "That's really common. The doubt finds lots of different doors. What would it be like to answer it yourself in a different way, like, maybe it is, maybe it isn't, and I'm going to live my day anyway?"
+    },
+    {
+      "role": "client",
+      "body": "That sounds terrible. But I get it."
+    },
+    {
+      "role": "intern",
+      "body": "Want to try saying it out loud now, and notice what happens to the urge to check?"
+    },
+    {
+      "role": "client",
+      "body": "Maybe this is cancer and maybe it isn't. I don't know, and I'm going to keep going. Ugh. I want to touch it."
+    },
+    {
+      "role": "intern",
+      "body": "You can want to and not do it. How sure are you right now?"
+    },
+    {
+      "role": "client",
+      "body": "Not sure at all. It's uncomfortable."
+    },
+    {
+      "role": "intern",
+      "body": "That's exactly the practice. Not being sure, and carrying it. Could we plan a few times this week when you notice the urge to check or search, and say that line instead?"
+    },
+    {
+      "role": "client",
+      "body": "Yeah. And I should probably ask my partner to stop answering me too."
+    },
+    {
+      "role": "intern",
+      "body": "That's a great idea. Let's talk about how you'd want to ask them, so it feels kind and not like you're on your own."
+    }
+  ]
+}

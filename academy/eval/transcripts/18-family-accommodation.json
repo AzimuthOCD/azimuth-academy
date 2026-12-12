@@ -1,0 +1,87 @@
+{
+  "id": "18",
+  "skill": "family_accommodation",
+  "vignette": {
+    "title": "The partner who checks",
+    "subtype": "relationship",
+    "difficulty": "seeks_reassurance",
+    "severity": "moderate",
+    "insight": "fair",
+    "presenting": "An adult client with relationship OCD and their partner, who answers frequent questions about whether the partner still loves them.",
+    "profile": {
+      "obsessions": [
+        "Their partner is about to leave them, or doesn't really love them"
+      ],
+      "overt_rituals": [
+        "Asking the partner if they still love them",
+        "Checking the partner's tone in texts"
+      ],
+      "covert_rituals": [
+        "Reviewing conversations for signs of coldness"
+      ],
+      "reassurance_style": "Asks the partner directly many times a day",
+      "avoidance": [
+        "Conversations about the future"
+      ]
+    },
+    "accommodation": "Partner says I love you on request and texts every hour to confirm things are fine."
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "I wanted to talk to you, as the partner, about what you're doing at home."
+    },
+    {
+      "role": "client",
+      "body": "Partner: Sure. I mostly just answer when they ask if I still love them. And I text every hour."
+    },
+    {
+      "role": "intern",
+      "body": "Every hour? That's a lot. That's part of the problem. When you answer, you're feeding the OCD."
+    },
+    {
+      "role": "client",
+      "body": "Partner: I didn't know that. I thought I was helping."
+    },
+    {
+      "role": "intern",
+      "body": "A lot of partners think that, but it's actually making things worse. You need to stop."
+    },
+    {
+      "role": "client",
+      "body": "Partner: Just stop? Cold turkey?"
+    },
+    {
+      "role": "intern",
+      "body": "Yes. Don't answer the questions and don't send the hourly texts."
+    },
+    {
+      "role": "client",
+      "body": "Client: That sounds really scary. What if I think they've left?"
+    },
+    {
+      "role": "intern",
+      "body": "That's the point, you need to learn to handle that."
+    },
+    {
+      "role": "client",
+      "body": "Partner: I'm worried they'll just get really upset."
+    },
+    {
+      "role": "intern",
+      "body": "They probably will at first. You just have to hold firm."
+    },
+    {
+      "role": "client",
+      "body": "Client: Can we talk about this a little more before we decide?"
+    },
+    {
+      "role": "intern",
+      "body": "We can talk next week about how it went."
+    },
+    {
+      "role": "client",
+      "body": "Partner: Okay, I'll try."
+    }
+  ]
+}
