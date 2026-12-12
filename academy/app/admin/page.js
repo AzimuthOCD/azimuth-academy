@@ -2,7 +2,9 @@ import { redirect } from "next/navigation";
 import { currentUser, hasRole } from "../../lib/auth.js";
 import { listUsers } from "../../lib/users.js";
 import { roleLabel as label } from "../../lib/copy.js";
+import { internAssignments } from "../../lib/supervision.js";
 import InviteForm from "./InviteForm.js";
+import Assignments from "./Assignments.js";
 
 export const dynamic = "force-dynamic";
 
@@ -13,6 +15,7 @@ export default async function Admin() {
   if (!user) redirect("/login");
   if (!hasRole(user, "admin")) redirect("/");
   const users = listUsers();
+  const assign = internAssignments();
 
   return (
     <main>
@@ -21,6 +24,11 @@ export default async function Admin() {
         <h2>Invite someone</h2>
         <p className="muted small">Outside accounts can sign in only after an invite. Program supervisors see only the interns assigned to them.</p>
         <InviteForm />
+      </div>
+      <div className="card">
+        <h2>Interns and their supervisors</h2>
+        <p className="muted small">A program supervisor sees only the interns assigned here and signs their final competency. Either assigned site supervisor can co-sign.</p>
+        <Assignments {...assign} />
       </div>
       <div className="card">
         <h2>People</h2>

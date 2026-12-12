@@ -256,3 +256,18 @@ a.mod-row:hover strong { color: var(--teal-hover); }
 figure { margin: 0 0 14px; }
 figcaption { font-size: 0.92rem; color: var(--ink-2); }
 details.card summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+
+/* Supervision ----------------------------------------------------------- */
+.intern-list { list-style: none; padding: 0; margin: 0; }
+.intern-list h2 { margin-bottom: 4px; }
+.signoff { border-top: 1px solid var(--line); padding-top: 12px; margin-top: 12px; }
+.signoff:first-of-type { border-top: 0; margin-top: 0; padding-top: 0; }
+.signoff-history { padding-left: 18px; }
+.signoff-history li { margin-bottom: 8px; }
+.signoff-history li.revoked { color: var(--muted); }
+.signoff-form { margin-top: 10px; }
+.btn-inline { background: none; border: 0; color: var(--teal-hover); text-decoration: underline; font: inherit; cursor: pointer; padding: 4px 8px; min-height: 44px; }
+.assignment { border: 1px solid var(--line); border-radius: var(--r-sm); padding: 12px 14px; margin: 0 0 12px; }
+.assignment legend { font-weight: 600; padding: 0 4px; }
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table-wrap .scores th { width: auto; }

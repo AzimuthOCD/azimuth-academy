@@ -30,6 +30,11 @@ const REVIEW_ONLY = ["/review", "/api/review"];
 // answers never land in anyone's progress.
 const LEARN_ONLY = ["/learn", "/daily", "/rehearse", "/api/learn", "/api/rehearse"];
 
+// Supervisor dashboard. Same deny-list rule. Program supervisors, site
+// supervisors and admin; lib/supervision.js narrows a program supervisor to
+// their own interns.
+const SUPERVISE_ONLY = ["/supervise", "/api/supervise"];
+
 const under = (path, prefix) =>
   prefix.endsWith("/") ? path.startsWith(prefix) : path === prefix || path.startsWith(`${prefix}/`);
 
@@ -59,6 +64,10 @@ export function proxy(request) {
     return NextResponse.redirect(new URL("/", request.url));
   }
   if (LEARN_ONLY.some((p) => under(pathname, p)) && !session.code.includes("i")) {
+    if (isApi) return NextResponse.json({ error: "Not allowed" }, { status: 403 });
+    return NextResponse.redirect(new URL("/", request.url));
+  }
+  if (SUPERVISE_ONLY.some((p) => under(pathname, p)) && !/[aps]/.test(session.code)) {
     if (isApi) return NextResponse.json({ error: "Not allowed" }, { status: 403 });
     return NextResponse.redirect(new URL("/", request.url));
   }
