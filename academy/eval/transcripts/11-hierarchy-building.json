@@ -1,0 +1,92 @@
+{
+  "id": "11",
+  "skill": "hierarchy_building",
+  "vignette": {
+    "title": "Kitchen and bathroom germs",
+    "subtype": "contamination",
+    "difficulty": "negotiates",
+    "severity": "moderate",
+    "insight": "fair",
+    "presenting": "An adult client with contamination fears focused on raw meat and bathrooms. They're starting ERP and building a hierarchy.",
+    "profile": {
+      "obsessions": [
+        "Raw meat and bathroom germs will make their family seriously ill"
+      ],
+      "overt_rituals": [
+        "Bleaching counters",
+        "Long showers after using public bathrooms"
+      ],
+      "covert_rituals": [
+        "Mentally tracking what touched what in the kitchen"
+      ],
+      "reassurance_style": "Asks family whether they washed their hands",
+      "avoidance": [
+        "Cooking raw meat",
+        "Public bathrooms"
+      ]
+    },
+    "accommodation": "Family washes hands when asked and avoids bringing raw meat home."
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "Today we're going to make your hierarchy. What things make you anxious?"
+    },
+    {
+      "role": "client",
+      "body": "Raw chicken is a big one. Public bathrooms. Touching the kitchen sink after someone's washed meat in it."
+    },
+    {
+      "role": "intern",
+      "body": "Okay. Anything else?"
+    },
+    {
+      "role": "client",
+      "body": "The bathroom at home after someone else has used it. Shaking hands with people."
+    },
+    {
+      "role": "intern",
+      "body": "Good. So I'm going to put these in order. I think shaking hands is a twenty, the home bathroom is forty, the sink is fifty, public bathrooms seventy, and raw chicken ninety. Does that seem right?"
+    },
+    {
+      "role": "client",
+      "body": "I guess. Shaking hands is maybe more than twenty for me."
+    },
+    {
+      "role": "intern",
+      "body": "It's usually one of the easier ones, so let's start there."
+    },
+    {
+      "role": "client",
+      "body": "Okay."
+    },
+    {
+      "role": "intern",
+      "body": "The way this works is we'll start at the bottom, and once shaking hands doesn't make you anxious anymore, we'll move up to the next one."
+    },
+    {
+      "role": "client",
+      "body": "How long will each one take?"
+    },
+    {
+      "role": "intern",
+      "body": "Usually a week or two each. You'll do it until it's easy, then move on."
+    },
+    {
+      "role": "client",
+      "body": "What if I'm still anxious?"
+    },
+    {
+      "role": "intern",
+      "body": "Then we just stay on that step longer until you're comfortable."
+    },
+    {
+      "role": "client",
+      "body": "Okay. That makes me feel a bit better, that we won't rush."
+    },
+    {
+      "role": "intern",
+      "body": "Right. And if any step is too much, we can always make it smaller."
+    }
+  ]
+}

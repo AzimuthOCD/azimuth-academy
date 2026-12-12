@@ -1,0 +1,96 @@
+{
+  "id": "13",
+  "skill": "symptom_mapping",
+  "vignette": {
+    "title": "Washing and checking",
+    "subtype": "contamination",
+    "difficulty": "seeks_reassurance",
+    "severity": "moderate",
+    "insight": "fair",
+    "presenting": "An adult client referred for excessive handwashing. This is the mapping session.",
+    "profile": {
+      "obsessions": [
+        "Contamination from chemicals at home will poison their family"
+      ],
+      "overt_rituals": [
+        "Washing hands many times",
+        "Checking that cleaning products are sealed"
+      ],
+      "covert_rituals": [
+        "Mentally reviewing what they touched before cooking"
+      ],
+      "reassurance_style": "Asks family whether their hands smell like chemicals",
+      "avoidance": [
+        "Using cleaning products",
+        "Cooking for others"
+      ]
+    },
+    "accommodation": "Family does most of the cleaning."
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "So what brings you in?"
+    },
+    {
+      "role": "client",
+      "body": "I wash my hands a lot. My doctor thought I should see someone."
+    },
+    {
+      "role": "intern",
+      "body": "How much is a lot?"
+    },
+    {
+      "role": "client",
+      "body": "Maybe thirty or forty times a day."
+    },
+    {
+      "role": "intern",
+      "body": "Wow, okay. Do you feel like you have to?"
+    },
+    {
+      "role": "client",
+      "body": "Yeah. If I don't, I feel like something bad will happen."
+    },
+    {
+      "role": "intern",
+      "body": "Lots of people wash their hands a lot, especially these days. It's good to be careful."
+    },
+    {
+      "role": "client",
+      "body": "I guess. But it's taking over."
+    },
+    {
+      "role": "intern",
+      "body": "Do you wash in the morning or the evening more?"
+    },
+    {
+      "role": "client",
+      "body": "Both. Mostly after I touch anything in the kitchen. Or the cabinet where the cleaning stuff is."
+    },
+    {
+      "role": "intern",
+      "body": "Okay. And how long do you wash for?"
+    },
+    {
+      "role": "client",
+      "body": "A couple of minutes each time. Sometimes more if it doesn't feel right."
+    },
+    {
+      "role": "intern",
+      "body": "Does anything else bother you?"
+    },
+    {
+      "role": "client",
+      "body": "Not really. I mean, I worry about my kids a lot."
+    },
+    {
+      "role": "intern",
+      "body": "That's normal for a parent. Okay, I think I have a good idea of what's going on. It sounds like washing is the main thing."
+    },
+    {
+      "role": "client",
+      "body": "Yeah, I guess so."
+    }
+  ]
+}

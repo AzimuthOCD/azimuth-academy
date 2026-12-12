@@ -1,0 +1,46 @@
+{
+  "title": "Running an exposure",
+  "skill": "running_exposure",
+  "items": [
+    {
+      "id": "prediction_setup",
+      "label": "Sets up with the client's prediction",
+      "anchors": {
+        "1": "Starts with no prediction and no rationale.",
+        "2": "Starts without a prediction but explains the purpose.",
+        "3": "Gets a prediction, though it's vague.",
+        "4": "Gets a specific feared prediction before starting and checks how strongly the client believes it."
+      }
+    },
+    {
+      "id": "blocks_rituals",
+      "label": "Blocks rituals and safety behaviors",
+      "anchors": {
+        "1": "Allows or suggests rituals or safety behaviors.",
+        "2": "Misses obvious rituals or safety behaviors.",
+        "3": "Blocks overt rituals and some subtle ones.",
+        "4": "Notices rituals and safety behaviors during the exposure, including mental ones, and helps the client drop them."
+      }
+    },
+    {
+      "id": "stays_with_uncertainty",
+      "label": "Stays with uncertainty and distress",
+      "anchors": {
+        "1": "Ends the task because distress is high, or sets a goal of feeling calm.",
+        "2": "Rescues the client, reassures, or ends the task early.",
+        "3": "Mostly stays with it, with a small rescue or reassurance.",
+        "4": "Keeps the client in contact with the fear with warmth, says little, and doesn't rescue, reassure, over-monitor anxiety or end early."
+      }
+    },
+    {
+      "id": "debrief_learning",
+      "label": "Debriefs on what was learned",
+      "anchors": {
+        "1": "No debrief, or frames success as distress dropping.",
+        "2": "Debriefs mostly on whether distress went down.",
+        "3": "Debriefs on learning with some focus on how distress changed.",
+        "4": "Debriefs by comparing what happened with the prediction and on what the client learned about tolerating uncertainty and distress."
+      }
+    }
+  ]
+}

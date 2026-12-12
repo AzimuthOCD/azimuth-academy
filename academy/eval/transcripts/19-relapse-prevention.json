@@ -1,0 +1,96 @@
+{
+  "id": "19",
+  "skill": "relapse_prevention",
+  "vignette": {
+    "title": "Nearing the end of treatment",
+    "subtype": "health",
+    "difficulty": "negotiates",
+    "severity": "mild",
+    "insight": "good",
+    "presenting": "An adult client with health anxiety who has done well in ERP and is near the end of treatment.",
+    "profile": {
+      "obsessions": [
+        "Bodily sensations are signs of serious illness"
+      ],
+      "overt_rituals": [
+        "Body checking",
+        "Symptom searching online"
+      ],
+      "covert_rituals": [
+        "Scanning the body for sensations"
+      ],
+      "reassurance_style": "Asks doctors and family whether symptoms are serious",
+      "avoidance": [
+        "Medical shows",
+        "Hospitals"
+      ]
+    },
+    "accommodation": "none"
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "We're getting close to the end, so today I want to look back and look ahead. What do you feel like you've learned about the health fears?"
+    },
+    {
+      "role": "client",
+      "body": "That the scary feelings in my body don't mean what my brain says they mean. And that I can feel worried about something and not search it."
+    },
+    {
+      "role": "intern",
+      "body": "What else? Think about the exposures we did."
+    },
+    {
+      "role": "client",
+      "body": "That I could watch those hospital shows and feel awful and still be okay after. And that not knowing for sure is just part of having a body."
+    },
+    {
+      "role": "intern",
+      "body": "That's a big one. Now let's think about the future. What would the first signs be that the OCD is creeping back?"
+    },
+    {
+      "role": "client",
+      "body": "Probably me searching symptoms again. Or poking at a spot to see if it hurts."
+    },
+    {
+      "role": "intern",
+      "body": "Anything quieter than that?"
+    },
+    {
+      "role": "client",
+      "body": "Hmm. Maybe avoiding the doctor because I'm scared of what they'll say. Or scanning my body at night."
+    },
+    {
+      "role": "intern",
+      "body": "Good, those quieter ones are often first. If you notice one of those, what would you do?"
+    },
+    {
+      "role": "client",
+      "body": "Do the opposite, I guess. Like, look at the spot and not poke it. Watch a medical show on purpose."
+    },
+    {
+      "role": "intern",
+      "body": "Yes. Let's build a plan for practice after we stop. Which exposures do you want to keep doing on your own, and how often?"
+    },
+    {
+      "role": "client",
+      "body": "Maybe watching a medical show once a week. And reading health news without searching anything afterward."
+    },
+    {
+      "role": "intern",
+      "body": "That sounds good. Lapses are pretty normal after treatment, so if you have a bad week, it doesn't mean you're back at square one."
+    },
+    {
+      "role": "client",
+      "body": "What should I do if I have one?"
+    },
+    {
+      "role": "intern",
+      "body": "Just get back to the plan. You know what to do."
+    },
+    {
+      "role": "client",
+      "body": "Okay. I think I can do that."
+    }
+  ]
+}

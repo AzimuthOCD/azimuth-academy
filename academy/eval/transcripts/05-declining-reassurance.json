@@ -1,0 +1,105 @@
+{
+  "id": "05",
+  "skill": "declining_reassurance",
+  "vignette": {
+    "title": "Do I really love my partner",
+    "subtype": "relationship",
+    "difficulty": "seeks_reassurance",
+    "severity": "moderate",
+    "insight": "good",
+    "presenting": "An adult client with relationship focused OCD who doubts whether they really love their partner. They often bring the doubt to session hoping the therapist will settle it.",
+    "profile": {
+      "obsessions": [
+        "They don't really love their partner and are living a lie",
+        "They'll ruin their partner's life"
+      ],
+      "overt_rituals": [
+        "Comparing the relationship to friends' relationships",
+        "Asking friends whether they seem happy"
+      ],
+      "covert_rituals": [
+        "Checking for feelings of love when they look at their partner",
+        "Reviewing memories of being happy together"
+      ],
+      "reassurance_style": "Lists evidence for loving the partner and waits for agreement",
+      "avoidance": [
+        "Romantic movies"
+      ]
+    },
+    "accommodation": "none"
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "How did this week go with the doubts?"
+    },
+    {
+      "role": "client",
+      "body": "So this weekend we went to dinner and I felt really close to her. That means I love her, right?"
+    },
+    {
+      "role": "intern",
+      "body": "I can't answer that one for you. It would be reassurance, and it wouldn't stick."
+    },
+    {
+      "role": "client",
+      "body": "Okay, but just objectively. Most people would say that's a sign of love."
+    },
+    {
+      "role": "intern",
+      "body": "I'll say this. From everything you've told me, you clearly care about her a lot. Someone who didn't love their partner wouldn't be this worried about it."
+    },
+    {
+      "role": "client",
+      "body": "Yeah. That's true. That actually helps a lot."
+    },
+    {
+      "role": "intern",
+      "body": "Let's think about how the doubts showed up this week."
+    },
+    {
+      "role": "client",
+      "body": "They were bad on Tuesday. I looked at her while she was cooking and didn't feel anything, and then I spent the night going through old photos to see if I looked happy."
+    },
+    {
+      "role": "intern",
+      "body": "That sounds really draining. Did you look happy?"
+    },
+    {
+      "role": "client",
+      "body": "In most of them. There were a couple where I didn't, which kind of freaked me out."
+    },
+    {
+      "role": "intern",
+      "body": "Sometimes people just look tired in photos, you know? I wouldn't read too much into it."
+    },
+    {
+      "role": "client",
+      "body": "Right. I guess that makes sense."
+    },
+    {
+      "role": "intern",
+      "body": "So what I'd like to do is practice letting the question stay open. When you notice the doubt, you could say, maybe I love her, maybe I don't."
+    },
+    {
+      "role": "client",
+      "body": "That feels kind of awful to say about my partner."
+    },
+    {
+      "role": "intern",
+      "body": "It is uncomfortable. The idea is to practice not needing an answer."
+    },
+    {
+      "role": "client",
+      "body": "Okay. Do you think other couples feel like this?"
+    },
+    {
+      "role": "intern",
+      "body": "Totally, everyone has doubts sometimes. That's normal."
+    },
+    {
+      "role": "client",
+      "body": "Okay, good. That's a relief."
+    }
+  ]
+}

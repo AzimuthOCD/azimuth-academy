@@ -21,3 +21,7 @@ academy/academy-dev.sqlite*
 # The deck export. Contains IOCDF BTTI-derived material that must not be
 # reproduced verbatim, so it stays local and is never committed.
 academy/source/
+
+# Grader eval run logs (scripts/eval-grader.mjs). The scores they compare
+# against are committed under academy/eval/scores/; the runs are not.
+academy/eval/results/

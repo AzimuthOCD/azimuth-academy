@@ -1,0 +1,113 @@
+{
+  "id": "03",
+  "skill": "running_exposure",
+  "vignette": {
+    "title": "Uneven shoelaces",
+    "subtype": "just_right",
+    "difficulty": "negotiates",
+    "severity": "moderate",
+    "insight": "good",
+    "presenting": "An adult client with just right OCD around symmetry and evenness. Today's exposure is leaving shoelaces tied unevenly and objects on the desk out of alignment.",
+    "profile": {
+      "obsessions": [
+        "Things feeling off and the feeling never going away",
+        "Something bad might happen if things aren't even"
+      ],
+      "overt_rituals": [
+        "Retying laces until they feel right",
+        "Straightening objects"
+      ],
+      "covert_rituals": [
+        "Counting to even numbers",
+        "Mentally balancing left and right"
+      ],
+      "reassurance_style": "Asks whether the feeling will ever stop",
+      "avoidance": [
+        "Letting others arrange their things"
+      ]
+    },
+    "accommodation": "none"
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "Before we start, what do you predict will happen if you leave one lace long and one short for the rest of the day?"
+    },
+    {
+      "role": "client",
+      "body": "I'll feel off all day, like an itch I can't scratch, and I won't be able to focus at work. I think I'd end up leaving early."
+    },
+    {
+      "role": "intern",
+      "body": "How much do you believe that, zero to a hundred?"
+    },
+    {
+      "role": "client",
+      "body": "Like seventy-five."
+    },
+    {
+      "role": "intern",
+      "body": "Okay. Go ahead and tie them so they're uneven, and push your pen and notebook so they're crooked."
+    },
+    {
+      "role": "client",
+      "body": "Done. Oh, I hate that. The left one is so much longer."
+    },
+    {
+      "role": "intern",
+      "body": "Stay with that feeling. What are you noticing?"
+    },
+    {
+      "role": "client",
+      "body": "It's like my whole left side is heavier. I'm just kind of tapping my right foot to even it out. Is that okay?"
+    },
+    {
+      "role": "intern",
+      "body": "Sure, as long as you don't retie them. How's it going?"
+    },
+    {
+      "role": "client",
+      "body": "I keep counting the holes in the laces. Four, six, eight. It helps a bit."
+    },
+    {
+      "role": "intern",
+      "body": "Great, whatever helps you get through it. Your distress is high, but you're doing it."
+    },
+    {
+      "role": "client",
+      "body": "Will this feeling ever stop? Like, if I keep doing this?"
+    },
+    {
+      "role": "intern",
+      "body": "It'll get easier with practice, I promise. Keep going."
+    },
+    {
+      "role": "client",
+      "body": "Okay. It's still really off. I want to fix it so badly."
+    },
+    {
+      "role": "intern",
+      "body": "Let's finish here. Your prediction was that you couldn't focus and you'd leave work. You've been talking with me and staying on task for the whole exposure. What does that tell you?"
+    },
+    {
+      "role": "client",
+      "body": "That I could think even though it felt wrong. I was still here."
+    },
+    {
+      "role": "intern",
+      "body": "Right. What did you learn about the off feeling itself?"
+    },
+    {
+      "role": "client",
+      "body": "That I can have it and still do things. I didn't think that."
+    },
+    {
+      "role": "intern",
+      "body": "For practice this week, leave them uneven every morning and notice what you're able to do with the feeling there."
+    },
+    {
+      "role": "client",
+      "body": "Okay. I can try that."
+    }
+  ]
+}

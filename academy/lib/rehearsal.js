@@ -301,6 +301,38 @@ export function checkGrade(reply, rubric, turns) {
 }
 
 /**
+ * One grading call, with one retry when the reply has problems. Shared by
+ * endRehearsal and scripts/eval-grader.mjs, so the eval measures exactly the
+ * grader interns get. rubric and vignette are content rows (or anything with
+ * the same payload); turns are {role, body} with role intern, client or
+ * system. Throws when the model call fails.
+ */
+export async function gradeTranscript({ rubric, vignette, skill, turns }) {
+  const rubricText = `RUBRIC: ${rubric.payload.title}\n\n${rubric.payload.items.map((it) =>
+    `${it.id}: ${it.label}\n  4: ${it.anchors["4"]}\n  3: ${it.anchors["3"]}\n  2: ${it.anchors["2"]}\n  1: ${it.anchors["1"]}`).join("\n\n")}`;
+  const caseText = `THE CASE\nWhat the intern was told: ${vignette.payload.presenting}\nHidden profile: ${JSON.stringify({ ...vignette.payload.profile, difficulty: vignette.payload.difficulty })}`;
+  const system = [
+    { text: `${INHIBITORY_FRAME}\n\n${REHEARSAL_GRADER_ROLE}\n\nSkill practiced: ${SKILL_LABELS[skill]}. ${SKILL_GUIDE[skill]}`, cache: true },
+    { text: `${rubricText}\n\n${caseText}`, cache: true },
+  ];
+  const user = `Score this transcript. Use each rubric item's id.\n\n${transcriptText(turns)}`;
+
+  let result = null;
+  let model = "";
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const ask = attempt === 0 ? user : `${user}\n\nYour last scoring had problems: ${result.problems.join("; ")}. Score again, quoting the intern's exact words.`;
+    const out = await llm({
+      job: "grade", system, user: ask, schema: SCORE_SCHEMA,
+      mock: () => (testHooks.graderReply ? testHooks.graderReply(attempt, turns) : mockGrade(rubric, turns)),
+    });
+    model = out.model;
+    result = checkGrade(JSON.parse(out.text), rubric, turns);
+    if (!result.problems.length) break;
+  }
+  return { result, model };
+}
+
+/**
  * Ends the session and grades it. A session too short to grade ends without
  * a score. A grading failure leaves it ended, and calling this again retries.
  */
@@ -319,28 +351,9 @@ export async function endRehearsal(internId, id) {
     const rubric = approvedRubric(mod.id, r.skill);
     if (!rubric) return { graded: false, reason: "The rubric for this skill isn't approved right now, so this session can't be scored yet." };
     const v = parse(getDb().prepare("SELECT * FROM content WHERE id = ?").get(r.vignette_id));
-    const rubricText = `RUBRIC: ${rubric.payload.title}\n\n${rubric.payload.items.map((it) =>
-      `${it.id}: ${it.label}\n  4: ${it.anchors["4"]}\n  3: ${it.anchors["3"]}\n  2: ${it.anchors["2"]}\n  1: ${it.anchors["1"]}`).join("\n\n")}`;
-    const caseText = `THE CASE\nWhat the intern was told: ${v.payload.presenting}\nHidden profile: ${JSON.stringify({ ...v.payload.profile, difficulty: v.payload.difficulty })}`;
-    const system = [
-      { text: `${INHIBITORY_FRAME}\n\n${REHEARSAL_GRADER_ROLE}\n\nSkill practiced: ${SKILL_LABELS[r.skill]}. ${SKILL_GUIDE[r.skill]}`, cache: true },
-      { text: `${rubricText}\n\n${caseText}`, cache: true },
-    ];
-    const user = `Score this transcript. Use each rubric item's id.\n\n${transcriptText(turns)}`;
-
-    let result = null;
-    let model = "";
+    let result, model;
     try {
-      for (let attempt = 0; attempt < 2; attempt++) {
-        const ask = attempt === 0 ? user : `${user}\n\nYour last scoring had problems: ${result.problems.join("; ")}. Score again, quoting the intern's exact words.`;
-        const out = await llm({
-          job: "grade", system, user: ask, schema: SCORE_SCHEMA,
-          mock: () => (testHooks.graderReply ? testHooks.graderReply(attempt) : mockGrade(rubric, turns)),
-        });
-        model = out.model;
-        result = checkGrade(JSON.parse(out.text), rubric, turns);
-        if (!result.problems.length) break;
-      }
+      ({ result, model } = await gradeTranscript({ rubric, vignette: v, skill: r.skill, turns }));
     } catch (e) {
       console.error(`[rehearsal] grading ${r.id} failed: ${e?.message}`);
       return { graded: false, reason: "Grading didn't go through. Try again in a minute; your transcript is saved." };

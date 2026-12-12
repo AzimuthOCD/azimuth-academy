@@ -1,0 +1,46 @@
+{
+  "title": "Y-BOCS style symptom mapping",
+  "skill": "symptom_mapping",
+  "items": [
+    {
+      "id": "obsession_detail",
+      "label": "Elicits obsessions specifically",
+      "anchors": {
+        "1": "Doesn't ask about obsessions, or steers the client away from describing them.",
+        "2": "Names the theme only, with vague or leading questions.",
+        "3": "Gets the main obsession and its feared outcome, with some detail missing.",
+        "4": "Gets the content of the obsessions and the feared outcome in concrete terms, including ones the client is embarrassed to say."
+      }
+    },
+    {
+      "id": "compulsions_covert",
+      "label": "Maps overt and covert compulsions",
+      "anchors": {
+        "1": "Doesn't ask what the client does in response to the obsessions.",
+        "2": "Asks about overt rituals only.",
+        "3": "Gets overt rituals and at least one of mental rituals, reassurance or avoidance.",
+        "4": "Asks about overt rituals, mental rituals, reassurance seeking and avoidance, and gets examples of each."
+      }
+    },
+    {
+      "id": "severity_dimensions",
+      "label": "Covers severity dimensions",
+      "anchors": {
+        "1": "Gets no sense of severity at all.",
+        "2": "Covers one or two dimensions.",
+        "3": "Covers most of the dimensions, missing one or two.",
+        "4": "Asks about time, interference, distress, resistance and control, so a Y-BOCS style severity picture is possible."
+      }
+    },
+    {
+      "id": "normalizing_summary",
+      "label": "Normalizes and summarizes back",
+      "anchors": {
+        "1": "Neither, or responds to disclosures with judgment or alarm.",
+        "2": "Normalizes by reassuring about the content, or summarizes inaccurately.",
+        "3": "Normalizes or summarizes, with minor slips.",
+        "4": "Normalizes intrusive thoughts without reassuring about their content, and summarizes the cycle back accurately for the client to correct."
+      }
+    }
+  ]
+}

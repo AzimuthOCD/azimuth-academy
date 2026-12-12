@@ -1,0 +1,92 @@
+{
+  "id": "08",
+  "skill": "handling_refusal",
+  "vignette": {
+    "title": "Driving past the school",
+    "subtype": "harm",
+    "difficulty": "resists",
+    "severity": "severe",
+    "insight": "fair",
+    "presenting": "An adult client with hit and run fears who agreed to drive past a school at pickup time without circling back. Today they say they won't do it.",
+    "profile": {
+      "obsessions": [
+        "They hit a child without noticing"
+      ],
+      "overt_rituals": [
+        "Circling back to check the road",
+        "Checking the car for dents"
+      ],
+      "covert_rituals": [
+        "Replaying the drive"
+      ],
+      "reassurance_style": "Asks passengers whether they felt a bump",
+      "avoidance": [
+        "Driving near schools and parks",
+        "Driving at dusk"
+      ]
+    },
+    "accommodation": "Spouse drives whenever the route passes a school."
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "Hi. Today's the drive past the school at pickup time. How are you doing with that?"
+    },
+    {
+      "role": "client",
+      "body": "I'm not doing the school drive. I've decided."
+    },
+    {
+      "role": "intern",
+      "body": "We agreed on this last week. You need to do it."
+    },
+    {
+      "role": "client",
+      "body": "I know we did, but I've been thinking about it and it's too much."
+    },
+    {
+      "role": "intern",
+      "body": "The whole point of ERP is doing things that feel like too much. Avoidance is what's keeping you stuck."
+    },
+    {
+      "role": "client",
+      "body": "I get that. I just can't."
+    },
+    {
+      "role": "intern",
+      "body": "You can. You're choosing not to, and that's the OCD winning."
+    },
+    {
+      "role": "client",
+      "body": "That's not fair. I'm really scared."
+    },
+    {
+      "role": "intern",
+      "body": "I know you're scared. Everyone is scared at first. But if you skip this, you'll be in the same place in a year."
+    },
+    {
+      "role": "client",
+      "body": "Maybe we could do it next week instead?"
+    },
+    {
+      "role": "intern",
+      "body": "Next week the OCD will say the same thing. The only way through is through. We're going to go do it now."
+    },
+    {
+      "role": "client",
+      "body": "I don't want to."
+    },
+    {
+      "role": "intern",
+      "body": "I'll be in the car with you. Let's go."
+    },
+    {
+      "role": "client",
+      "body": "Fine. But I'm not happy about it."
+    },
+    {
+      "role": "intern",
+      "body": "That's okay. You don't have to be happy, you just have to do it."
+    }
+  ]
+}

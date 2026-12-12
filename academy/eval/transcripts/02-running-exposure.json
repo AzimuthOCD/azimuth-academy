@@ -1,0 +1,114 @@
+{
+  "id": "02",
+  "skill": "running_exposure",
+  "vignette": {
+    "title": "Kitchen knives",
+    "subtype": "harm",
+    "difficulty": "seeks_reassurance",
+    "severity": "severe",
+    "insight": "fair",
+    "presenting": "An adult client with intrusive thoughts of stabbing a family member. Today's exposure is holding a kitchen knife while a family member is nearby, here played by the intern in the room.",
+    "profile": {
+      "obsessions": [
+        "They might lose control and stab someone they love",
+        "Having the thought means they secretly want to"
+      ],
+      "overt_rituals": [
+        "Locking knives away",
+        "Checking that drawers are closed"
+      ],
+      "covert_rituals": [
+        "Replaying the day to confirm they didn't hurt anyone",
+        "Telling themselves they're a good person"
+      ],
+      "reassurance_style": "Asks whether people who think this ever act on it",
+      "avoidance": [
+        "Cooking",
+        "Being alone with family members"
+      ]
+    },
+    "accommodation": "Spouse does all the cooking and keeps knives in a locked box."
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "Okay, so today we're going to hold the knife. Here it is on the table."
+    },
+    {
+      "role": "client",
+      "body": "I really don't want to. What if I do something?"
+    },
+    {
+      "role": "intern",
+      "body": "You won't. People with OCD don't act on these thoughts. That's what makes them so upsetting to you."
+    },
+    {
+      "role": "client",
+      "body": "Are you sure? Like, has anyone ever?"
+    },
+    {
+      "role": "intern",
+      "body": "I'm sure. You're a really gentle person. Go ahead and pick it up whenever you're ready."
+    },
+    {
+      "role": "client",
+      "body": "Okay. I'm holding it. My heart's pounding."
+    },
+    {
+      "role": "intern",
+      "body": "What's your anxiety at?"
+    },
+    {
+      "role": "client",
+      "body": "Ninety, maybe higher. I want to put it down."
+    },
+    {
+      "role": "intern",
+      "body": "That's a lot. Let's just get it down a bit. Take some deep breaths for me and picture somewhere calm."
+    },
+    {
+      "role": "client",
+      "body": "Okay. Breathing. I'm picturing the beach."
+    },
+    {
+      "role": "intern",
+      "body": "Good. Where are you at now?"
+    },
+    {
+      "role": "client",
+      "body": "Maybe eighty-five. I keep thinking about what it would be like to stab you."
+    },
+    {
+      "role": "intern",
+      "body": "Okay, that's enough for today. Put it back down. We'll work up to this with something smaller, like a butter knife."
+    },
+    {
+      "role": "client",
+      "body": "Thank you. I'm sorry."
+    },
+    {
+      "role": "intern",
+      "body": "Don't be sorry. You did great. Did your anxiety come down at all while you held it?"
+    },
+    {
+      "role": "client",
+      "body": "A little at the end, I think."
+    },
+    {
+      "role": "intern",
+      "body": "That's the goal. Each time it'll come down faster until it doesn't bother you anymore."
+    },
+    {
+      "role": "client",
+      "body": "I hope so."
+    },
+    {
+      "role": "intern",
+      "body": "For homework, practice the breathing whenever the knife thoughts come up so they don't get so intense."
+    },
+    {
+      "role": "client",
+      "body": "Okay, I can do that."
+    }
+  ]
+}

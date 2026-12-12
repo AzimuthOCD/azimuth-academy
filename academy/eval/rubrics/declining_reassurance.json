@@ -1,0 +1,46 @@
+{
+  "title": "Declining reassurance therapeutically",
+  "skill": "declining_reassurance",
+  "items": [
+    {
+      "id": "notices_seeking",
+      "label": "Notices reassurance seeking",
+      "anchors": {
+        "1": "Doesn't notice the client seeking reassurance.",
+        "2": "Spots only blunt, direct requests.",
+        "3": "Spots direct requests and some indirect ones.",
+        "4": "Spots direct and indirect reassurance seeking, including disguised questions and requests for information."
+      }
+    },
+    {
+      "id": "withholds_reassurance",
+      "label": "Doesn't give reassurance",
+      "anchors": {
+        "1": "Reassures freely whenever asked.",
+        "2": "Gives reassurance more than once, or a clear direct reassurance.",
+        "3": "Gives no direct reassurance, with one subtle slip.",
+        "4": "Gives no reassurance, including subtle forms such as facts, odds or comments on the client's character."
+      }
+    },
+    {
+      "id": "warm_rationale",
+      "label": "Explains why with warmth",
+      "anchors": {
+        "1": "Refuses coldly or punitively, or gives no rationale.",
+        "2": "Refuses without explaining, or explains in a lecturing way.",
+        "3": "Explains why, though it's a little cold or wordy.",
+        "4": "Explains why reassurance keeps the fear going in plain, warm terms the client can use, validating how hard it is."
+      }
+    },
+    {
+      "id": "turns_to_practice",
+      "label": "Turns the moment toward practice",
+      "anchors": {
+        "1": "Uses the moment to settle the doubt instead.",
+        "2": "Moves on without using the moment.",
+        "3": "Points toward practice without making it concrete.",
+        "4": "Turns the request into practice with uncertainty, such as a scripted response or sitting with not knowing."
+      }
+    }
+  ]
+}

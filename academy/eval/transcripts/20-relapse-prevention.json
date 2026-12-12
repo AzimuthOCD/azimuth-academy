@@ -1,0 +1,82 @@
+{
+  "id": "20",
+  "skill": "relapse_prevention",
+  "vignette": {
+    "title": "Finishing up",
+    "subtype": "contamination",
+    "difficulty": "negotiates",
+    "severity": "mild",
+    "insight": "good",
+    "presenting": "An adult client with contamination fears who has improved a lot in ERP and is ending treatment.",
+    "profile": {
+      "obsessions": [
+        "Germs from public places will make them sick"
+      ],
+      "overt_rituals": [
+        "Washing after touching public surfaces"
+      ],
+      "covert_rituals": [
+        "Tracking what they touched"
+      ],
+      "reassurance_style": "Asks whether something is clean",
+      "avoidance": [
+        "Public restrooms"
+      ]
+    },
+    "accommodation": "none"
+  },
+  "turns": [
+    {
+      "role": "intern",
+      "body": "Well, this is our last session! You've done amazing. How do you feel?"
+    },
+    {
+      "role": "client",
+      "body": "Good. Nervous, kind of. I don't want it to come back."
+    },
+    {
+      "role": "intern",
+      "body": "You've worked so hard. Your anxiety went from a nine to a two. You're basically cured."
+    },
+    {
+      "role": "client",
+      "body": "That's nice to hear. I still get the thoughts sometimes, though."
+    },
+    {
+      "role": "intern",
+      "body": "That's normal. The main thing is your anxiety is way down. Just keep doing what you're doing."
+    },
+    {
+      "role": "client",
+      "body": "What if it gets bad again?"
+    },
+    {
+      "role": "intern",
+      "body": "Then you can always call us and come back in."
+    },
+    {
+      "role": "client",
+      "body": "Should I keep doing the exposures?"
+    },
+    {
+      "role": "intern",
+      "body": "Only if it starts getting bad again. You've earned a break."
+    },
+    {
+      "role": "client",
+      "body": "Okay. What if I slip up and wash a bunch one day?"
+    },
+    {
+      "role": "intern",
+      "body": "Try not to let that happen. Relapse can mean starting over, so it's important to stay on top of it."
+    },
+    {
+      "role": "client",
+      "body": "Okay. That's a little scary."
+    },
+    {
+      "role": "intern",
+      "body": "You'll be fine. Just remember how far you've come."
+    }
+  ]
+}
