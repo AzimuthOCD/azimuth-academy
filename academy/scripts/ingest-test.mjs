@@ -60,7 +60,7 @@ for (const s of BTTI) {
   check(`committed slide ${s} is BTTI with body withheld`, c && c.btti_derived && c.lines === null && c.speaker_notes.length === 0 && /IOCDF/.test(c.citation));
 }
 check("no committed chunk is anything but a draft", chunks.every((c) => c.status === "draft"));
-check("every module has draft objectives", cur.modules.every((m) => m.objectives.length > 0 && m.objectives.every((o) => o.status === "draft")));
+check("every module has objectives with a review status", cur.modules.every((m) => m.objectives.length > 0 && m.objectives.every((o) => o.status === "draft" || o.status === "approved")));
 
 // Import: drafts only, idempotent.
 const r1 = importCurriculum(cur);

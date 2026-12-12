@@ -14,7 +14,7 @@ What to check:
 
 Part 1. What the treatment is, where it came from, and why it works.
 
-**Objectives (draft)**
+**Objectives (approved by Lukas)**
 
 1. Define ERP's two components and say which part of the OCD cycle each one targets.
 2. Explain why the aim of ERP is new learning, and name what the client can learn from an exposure.
@@ -34,7 +34,7 @@ Part 1. What the treatment is, where it came from, and why it works.
 
 Part 1. The mechanisms that keep symptoms going.
 
-**Objectives (draft)**
+**Objectives (approved by Lukas)**
 
 1. Break an obsession into trigger and core fear, and a compulsion into form and intent.
 2. Map a client's maintaining cycle, including how negative reinforcement blocks a corrective experience.
@@ -55,7 +55,7 @@ Part 1. The mechanisms that keep symptoms going.
 
 Part 1. Understanding the person behind the symptoms.
 
-**Objectives (draft)**
+**Objectives (approved by Lukas)**
 
 1. Differentiate OCD from worry, rumination, tics, OCPD traits, and psychosis.
 2. Select baseline measures and interpret Y-BOCS change against response benchmarks.
@@ -77,7 +77,7 @@ Part 1. Understanding the person behind the symptoms.
 
 Part 2. Turning the formulation into a treatment roadmap.
 
-**Objectives (draft)**
+**Objectives (approved by Lukas)**
 
 1. Build a fear and avoidance hierarchy with a client from a formulation, with SUDS ratings.
 2. Identify response prevention targets, including reassurance and covert rituals.
@@ -92,7 +92,7 @@ Part 2. Turning the formulation into a treatment roadmap.
 
 Part 2. From the treatment plan to the exposure itself.
 
-**Objectives (draft)**
+**Objectives (approved by Lukas)**
 
 1. Sequence an ERP session through the before, during, and after steps.
 2. State a feared prediction with a client and debrief it against what happened.
@@ -112,7 +112,7 @@ Part 2. From the treatment plan to the exposure itself.
 
 Part 2. Therapist behavior, clinical judgment, and common pitfalls.
 
-**Objectives (draft)**
+**Objectives (approved by Lukas)**
 
 1. Coach an exposure without becoming a source of reassurance or certainty.
 2. Notice secondary avoidance and covert rituals during an exposure.
@@ -127,7 +127,7 @@ Part 2. Therapist behavior, clinical judgment, and common pitfalls.
 
 Part 3. Four worked cases and the wider range of themes.
 
-**Objectives (draft)**
+**Objectives (approved by Lukas)**
 
 1. Formulate and plan treatment for contamination, harm and checking, scrupulosity, and just right presentations.
 2. Apply the same formulation to relationship, sexual intrusive thought, existential, and health themes.
@@ -146,7 +146,7 @@ Part 3. Four worked cases and the wider range of themes.
 
 Part 3. Applying exposure principles across diagnoses.
 
-**Objectives (draft)**
+**Objectives (approved by Lukas)**
 
 1. Match the exposure focus to generalized anxiety, phobia, social anxiety, panic, agoraphobia, BDD, and hoarding.
 2. Explain why hair pulling and skin picking call for habit reversal or ComB rather than ERP as the lead treatment.
@@ -159,7 +159,7 @@ Part 3. Applying exposure principles across diagnoses.
 
 Part 3. What to check when ERP isn’t going as planned, including medication and level of care.
 
-**Objectives (draft)**
+**Objectives (approved by Lukas)**
 
 1. Work through the troubleshooting checks when ERP stalls, from engagement to hidden rituals to accommodation.
 2. Describe first line SRI treatment, what makes a fair trial, and the therapist's coordinating role.
@@ -175,7 +175,7 @@ Part 3. What to check when ERP isn’t going as planned, including medication an
 
 Part 3. Measuring outcomes, building independence, and making gains last.
 
-**Objectives (draft)**
+**Objectives (approved by Lukas)**
 
 1. Track progress against baseline measures and judge readiness to step down or discharge.
 2. Build independence so the client designs their own exposures.

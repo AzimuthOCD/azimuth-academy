@@ -242,7 +242,7 @@ function renderReview(c) {
     out.push("");
     out.push(`Part ${m.part}. ${m.subtitle}`);
     out.push("");
-    out.push("**Objectives (draft)**");
+    out.push(m.objectives.length && m.objectives.every((o) => o.status === "approved") ? "**Objectives (approved by Lukas)**" : "**Objectives (draft)**");
     out.push("");
     if (m.objectives.length) m.objectives.forEach((o, i) => out.push(`${i + 1}. ${o.text}`));
     else out.push("_None drafted yet._");
