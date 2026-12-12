@@ -21,8 +21,8 @@ export default async function RehearsalPage({ params }) {
   }
   return (
     <main>
-      <p className="small"><Link href={`/learn/${view.module}`}>Module {view.module}</Link></p>
-      <h1>Rehearsal: {view.skillLabel}</h1>
+      <p className="small"><Link href={view.back.href}>{view.capstone ? "Capstone" : `Module ${view.module}`}</Link></p>
+      <h1>{view.capstone ? "Capstone" : "Rehearsal"}: {view.skillLabel}</h1>
       <Session initial={view} />
     </main>
   );

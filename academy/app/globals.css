@@ -278,3 +278,15 @@ details.card summary { cursor: pointer; font-weight: 600; min-height: 44px; disp
 .likert-options .option { margin: 0; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 10px 4px; font-size: 0.8rem; line-height: 1.25; }
 .likert-options .option input { margin: 0; }
 @media (min-width: 720px) { .likert-options .option { font-size: 0.9rem; padding: 12px 8px; } }
+
+/* Capstone */
+.capstone-stages { list-style: none; padding: 0; margin: 0; }
+.capstone-stages > li { margin-bottom: 12px; }
+.capstone-stages h2 .chip { vertical-align: middle; margin-left: 6px; }
+.formulation { display: grid; grid-template-columns: 1fr; gap: 2px 16px; margin: 8px 0; }
+.formulation dt { font-weight: 600; margin-top: 8px; }
+.formulation dd { margin: 0; overflow-wrap: anywhere; }
+@media (min-width: 640px) {
+  .formulation { grid-template-columns: 12rem 1fr; }
+  .formulation dt { margin-top: 0; }
+}

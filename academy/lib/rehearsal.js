@@ -42,12 +42,20 @@ function moduleRow(n) {
   return getDb().prepare("SELECT * FROM modules WHERE number = ?").get(Number(n));
 }
 
-function approvedRubric(moduleId, skill) {
+// The module whose rehearsal practices a skill. A capstone session (week 11)
+// is scored on that module's rubric, the same one the intern passed there.
+const MODULE_BY_SKILL = Object.fromEntries(Object.entries(SKILL_BY_MODULE).map(([n, skill]) => [skill, Number(n)]));
+
+function rubricModule(r) {
+  return moduleRow(r.capstone_id ? MODULE_BY_SKILL[r.skill] : r.week);
+}
+
+export function approvedRubric(moduleId, skill) {
   return parse(getDb().prepare(`SELECT * FROM content WHERE type = 'rubric' AND status = 'approved' AND module_id = ?
     AND json_extract(payload_json, '$.skill') = ? ORDER BY id DESC LIMIT 1`).get(moduleId, skill));
 }
 
-function approvedVignettes(moduleId) {
+export function approvedVignettes(moduleId) {
   return getDb().prepare("SELECT * FROM content WHERE type = 'vignette' AND status = 'approved' AND module_id = ? ORDER BY id")
     .all(moduleId).map(parse);
 }
@@ -115,13 +123,19 @@ export function rehearsalView(internId, id) {
   const score = getDb().prepare("SELECT * FROM rehearsal_scores WHERE rehearsal_id = ? ORDER BY id DESC LIMIT 1").get(r.id);
   return {
     id: r.id, status: r.status, module: r.week, skill: r.skill, skillLabel: SKILL_LABELS[r.skill], startedAt: r.started_at,
+    capstone: r.capstone_id || null,
+    back: r.capstone_id ? { href: "/learn/capstone", label: "the capstone" } : { href: `/learn/${r.week}`, label: "the module" },
     presenting: v.payload.presenting, subtype: v.payload.subtype,
     turns: turns.map(({ role, body }) => ({ role, body })),
     internTurns: internTurns(turns).length, minTurns: MIN_INTERN_TURNS, maxTurns: MAX_INTERN_TURNS,
     result: score ? scoreView(score) : null,
-    profile: r.status === "graded" ? { ...v.payload.profile, difficulty: v.payload.difficulty, accommodation: v.payload.accommodation } : null,
+    // A capstone keeps the same client for every stage, so its profile would
+    // give away the formulation. It shows once the whole capstone is passed.
+    profile: r.status === "graded" && (!r.capstone_id || capstoneStatus(r.capstone_id) === "passed") ? { ...v.payload.profile, difficulty: v.payload.difficulty, accommodation: v.payload.accommodation } : null,
   };
 }
+
+const capstoneStatus = (id) => getDb().prepare("SELECT status FROM capstones WHERE id = ?").get(id)?.status;
 
 function scoreView(s) {
   const scores = JSON.parse(s.scores_json);
@@ -175,7 +189,7 @@ export async function sendTurn(internId, id, text) {
       ...turns.filter((x) => x.role !== "system").map((x) => ({ role: x.role === "intern" ? "user" : "assistant", content: x.body })),
       { role: "user", content: t },
     ];
-    const reply = await clientReply(r, v, messages);
+    const reply = await clientReply(r, v, messages, continuity(r));
     const d = getDb();
     d.exec("BEGIN");
     try {
@@ -191,10 +205,23 @@ export async function sendTurn(internId, id, text) {
   });
 }
 
-function clientSystem(r, v, reminder) {
+// In the capstone the intern sees the same client across several sessions.
+// The client is told which sessions came before, so it can act as someone
+// partway through treatment instead of a stranger each time.
+function continuity(r) {
+  if (!r.capstone_id) return "";
+  const before = getDb().prepare(`SELECT DISTINCT skill FROM rehearsals WHERE capstone_id = ? AND id < ? AND status = 'graded' ORDER BY id`)
+    .all(r.capstone_id, r.id).map((x) => SKILL_LABELS[x.skill]);
+  return `CONTINUITY: you are partway through a course of treatment with this same therapist. ${before.length
+    ? `Earlier sessions covered: ${before.join("; ")}. Remember them in general terms and act like someone who has been coming for a while.`
+    : "This is your first session with them."} Never invent details from earlier sessions that the therapist would need to have heard.`;
+}
+
+function clientSystem(r, v, reminder, cont = "") {
   const p = v.payload;
   const profile = [
     `SCENE: a session focused on this skill: ${SKILL_LABELS[r.skill]}. ${SKILL_GUIDE[r.skill]}`,
+    cont,
     `WHAT THE THERAPIST WAS TOLD\n${p.presenting}`,
     `HIDDEN PROFILE (play from this, never recite it)`,
     `Subtype: ${p.subtype}. Severity: ${p.severity}. Insight: ${p.insight}. Difficulty: ${p.difficulty}.`,
@@ -213,11 +240,11 @@ function clientSystem(r, v, reminder) {
   ];
 }
 
-async function clientReply(r, v, messages) {
+async function clientReply(r, v, messages, cont = "") {
   for (let attempt = 0; attempt < 2; attempt++) {
     const { text } = await llm({
-      job: "roleplay", system: clientSystem(r, v, attempt > 0), messages,
-      mock: (_s, last) => (testHooks.clientReply ? testHooks.clientReply(last, attempt, messages) : mockClient(messages.length)),
+      job: "roleplay", system: clientSystem(r, v, attempt > 0, cont), messages,
+      mock: (sys, last) => (testHooks.clientReply ? testHooks.clientReply(last, attempt, messages, sys) : mockClient(messages.length)),
     });
     const reply = String(text || "").trim();
     // Screened so the stored transcript can always be graded (the grader's
@@ -347,8 +374,8 @@ export async function endRehearsal(internId, id) {
     return { graded: false, reason: `Sessions need at least ${MIN_INTERN_TURNS} of your turns to be scored. Start a new one when you're ready.` };
   }
   return once(r.id, async () => {
-    const mod = moduleRow(r.week);
-    const rubric = approvedRubric(mod.id, r.skill);
+    const mod = rubricModule(r);
+    const rubric = mod && approvedRubric(mod.id, r.skill);
     if (!rubric) return { graded: false, reason: "The rubric for this skill isn't approved right now, so this session can't be scored yet." };
     const v = parse(getDb().prepare("SELECT * FROM content WHERE id = ?").get(r.vignette_id));
     let result, model;
@@ -378,22 +405,31 @@ export async function endRehearsal(internId, id) {
         VALUES (?,?,?,?,?,?,?,?)`).run(r.id, rubric.id, JSON.stringify(result.scores), JSON.stringify(result.strengths),
         JSON.stringify(result.misses), result.tryNext, passed ? 1 : 0, model);
       d.prepare("UPDATE rehearsals SET status = 'graded' WHERE id = ?").run(r.id);
-      const row = d.prepare("SELECT * FROM module_progress WHERE intern_id = ? AND module_id = ?").get(internId, mod.id);
-      const best = Math.max(row?.rehearsal_best ?? 0, mean);
-      // A pass finishes the module only alongside a passed checkpoint, which
-      // starting a rehearsal already required.
-      if (passed && row && row.state !== "passed") {
-        d.prepare("UPDATE module_progress SET rehearsal_best = ?, state = 'passed', passed_at = ? WHERE intern_id = ? AND module_id = ?")
-          .run(best, new Date().toISOString(), internId, mod.id);
-      } else {
-        d.prepare("UPDATE module_progress SET rehearsal_best = ? WHERE intern_id = ? AND module_id = ?").run(best, internId, mod.id);
+      // A capstone session counts toward the capstone, not the module, which
+      // the intern already passed. lib/capstone.js settles it below.
+      if (!r.capstone_id) {
+        const row = d.prepare("SELECT * FROM module_progress WHERE intern_id = ? AND module_id = ?").get(internId, mod.id);
+        const best = Math.max(row?.rehearsal_best ?? 0, mean);
+        // A pass finishes the module only alongside a passed checkpoint, which
+        // starting a rehearsal already required.
+        if (passed && row && row.state !== "passed") {
+          d.prepare("UPDATE module_progress SET rehearsal_best = ?, state = 'passed', passed_at = ? WHERE intern_id = ? AND module_id = ?")
+            .run(best, new Date().toISOString(), internId, mod.id);
+        } else {
+          d.prepare("UPDATE module_progress SET rehearsal_best = ? WHERE intern_id = ? AND module_id = ?").run(best, internId, mod.id);
+        }
       }
       d.exec("COMMIT");
     } catch (e) {
       d.exec("ROLLBACK");
       throw e;
     }
-    audit(`user:${internId}`, "rehearsal_graded", { rehearsal: r.id, module: mod.number, mean, passed });
+    audit(`user:${internId}`, "rehearsal_graded", { rehearsal: r.id, module: mod.number, mean, passed, ...(r.capstone_id ? { capstone: r.capstone_id } : {}) });
+    if (r.capstone_id) {
+      // Imported here, not at the top: lib/capstone.js imports this file.
+      const { settleCapstone } = await import("./capstone.js");
+      settleCapstone(r.capstone_id);
+    }
     return { graded: true, passed, mean };
   });
 }

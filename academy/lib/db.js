@@ -228,6 +228,21 @@ export function migrate(d) {
       ended_at TEXT
     );
 
+    -- Week 11 capstone: one synthetic client carried from assessment to
+    -- relapse prevention. Its sessions are ordinary rehearsals with
+    -- capstone_id set; the written formulation lives here. formulation_json
+    -- keeps every version the intern submitted, newest last.
+    CREATE TABLE IF NOT EXISTS capstones (
+      id INTEGER PRIMARY KEY,
+      intern_id INTEGER NOT NULL REFERENCES users(id),
+      vignette_id INTEGER NOT NULL REFERENCES content(id),
+      status TEXT NOT NULL DEFAULT 'active'
+        CHECK (status IN ('active','passed','abandoned')),
+      formulation_json TEXT,
+      started_at TEXT NOT NULL DEFAULT (datetime('now')),
+      passed_at TEXT
+    );
+
     CREATE TABLE IF NOT EXISTS rehearsal_turns (
       id INTEGER PRIMARY KEY,
       rehearsal_id INTEGER NOT NULL REFERENCES rehearsals(id),
@@ -330,6 +345,7 @@ export function migrate(d) {
     );
   `);
   addColumn(d, "curriculum_sources", "export_sha256", "TEXT");
+  addColumn(d, "rehearsals", "capstone_id", "INTEGER REFERENCES capstones(id)");
   seedModules(d);
 }
 

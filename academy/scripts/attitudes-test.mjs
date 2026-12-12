@@ -142,12 +142,15 @@ check("nothing due between week 4 and completion", A.attitudesStatus(ana).due ==
 // ---------------------------------------------------------------- completion and the final signoff
 
 passModules(ana, 10);
+// A passed capstone, so the only thing holding the final signoff is this check.
+const caseId = Number(d.prepare("INSERT INTO content (type, status, payload_json) VALUES ('vignette', 'approved', '{}')").run().lastInsertRowid);
+d.prepare("INSERT INTO capstones (intern_id, vignette_id, status) VALUES (?, ?, 'passed')").run(ana, caseId);
 S.assignIntern(lukas, { internId: ana, programSupervisorId: prof, siteSupervisorIds: [lukas], requireCosign: true });
 const profUser = { id: prof, roles: rolesFor(prof) };
 check("completion is due after module 10", A.attitudesStatus(ana).due?.timepoint === "completion" && A.blocksFinalSignoff(ana));
 check("completion holds no module back", A.blocksModule(ana, 10) === null);
 check("the final signoff waits for it", /completion attitudes check/.test(S.internDetail(profUser, ana).actions.final_competency.why));
-check("signing anyway is refused", rejects(() => S.sign(profUser, ana, "final_competency"), 409));
+check("signing anyway is refused", rejects(() => S.sign(profUser, ana, "final_competency", "", { liveRoleplay: true }), 409));
 A.submitAttitudes(ana, "completion", all(2));
 check("then the final signoff opens", S.internDetail(profUser, ana).actions.final_competency.can);
 

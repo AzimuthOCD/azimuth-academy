@@ -51,6 +51,9 @@ academy/
                          revocations, intern assignment. Read only on
                          learner state. Gating numbers live at its top.
     when.js              Dates for supervisors, pinned to Central
+    capstone.js          Week 11 capstone: one case through five stages,
+                         stage order, the formulation, when it's passed.
+                         Its sessions are rehearsals with capstone_id set.
     attitudes.js         The original attitudes check standing in for the
                          TBES: loads content/attitudes/ as drafts, timing,
                          scoring, what it holds back
@@ -138,6 +141,10 @@ so if a change seems to need it, stop and ask Lukas.
   (2026-12-12: "Ann can approve too").
 - TBES: not reproduced without author permission. An original attitudes check
   stands in and is labeled as a substitute.
+- Capstone (2026-12-12): its own `capstones` table plus `rehearsals.capstone_id`.
+  Four sessions and a written formulation on one client, each session on its
+  skill's rubric with the usual pass rule; a failed stage is redone alone.
+  Final signoff needs a passed capstone and a ticked live roleplay box.
 - BTTI-derived slides (Pollard, Saxena 2024): 8, 19, 20 to 23, 28 to 31, 36 to
   39, 45. Paraphrase and cite; never reproduce verbatim.
 
