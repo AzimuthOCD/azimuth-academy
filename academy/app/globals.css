@@ -271,3 +271,10 @@ details.card summary { cursor: pointer; font-weight: 600; min-height: 44px; disp
 .assignment legend { font-weight: 600; padding: 0 4px; }
 .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .table-wrap .scores th { width: auto; }
+
+/* Attitudes check ------------------------------------------------------- */
+/* Five choices side by side at every width, so 18 statements stay a short scroll on a phone. */
+.likert-options { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.likert-options .option { margin: 0; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 10px 4px; font-size: 0.8rem; line-height: 1.25; }
+.likert-options .option input { margin: 0; }
+@media (min-width: 720px) { .likert-options .option { font-size: 0.9rem; padding: 12px 8px; } }

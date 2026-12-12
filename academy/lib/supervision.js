@@ -20,6 +20,7 @@ import { LearnError, CHECKPOINT_PASS, REHEARSAL_FROM_MODULE } from "./learn.js";
 import { PASS_MEAN, FAIL_SCORE } from "./rehearsal.js";
 import { SKILL_LABELS } from "./skills.js";
 import { userById, rolesFor } from "./users.js";
+import { attitudesHistory, blocksFinalSignoff } from "./attitudes.js";
 
 // Spec: interns may co-lead once modules 1 to 6 are passed (decision
 // 2026-12-08: clearance is a site supervisor's action, not automatic).
@@ -132,11 +133,6 @@ function rehearsals(internId) {
   });
 }
 
-function beliefs(internId) {
-  return getDb().prepare("SELECT instrument, timepoint, total, created_at FROM beliefs_responses WHERE intern_id = ? ORDER BY created_at")
-    .all(internId).map((r) => ({ instrument: r.instrument, timepoint: r.timepoint, total: r.total, at: r.created_at }));
-}
-
 function signoffs(internId) {
   return getDb().prepare(`SELECT s.*, u.display_name AS signer_name, u.email AS signer_email,
       v.display_name AS revoker_name, v.email AS revoker_email
@@ -188,6 +184,7 @@ function actionsFor(user, row, mods, list) {
   if (!isProgram) final.why = row.program_supervisor_id ? "Only this intern's program supervisor signs this." : "This intern has no program supervisor assigned yet.";
   else if (activeOf(list, "final_competency")) final.why = "Already signed.";
   else if (!passedThrough(mods, FINAL_AFTER_MODULE)) final.why = `Opens once all ${FINAL_AFTER_MODULE} modules are passed.`;
+  else if (blocksFinalSignoff(row.id)) final.why = "Opens once the intern finishes the completion attitudes check.";
   else final.can = true;
   out.final_competency = final;
 
@@ -300,7 +297,7 @@ export function internDetail(user, internId, now = new Date()) {
     retention: retention(row.id, now),
     checkpoints: checkpoints(row.id),
     rehearsals: rehearsals(row.id),
-    beliefs: beliefs(row.id),
+    beliefs: attitudesHistory(row.id),
     signoffs: list,
     clearance: clearance(row, list),
     actions: actionsFor(user, row, mods, list),

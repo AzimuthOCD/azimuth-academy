@@ -1,6 +1,6 @@
 // Runs once when the server starts.
 //
-// 1. Curriculum import.
+// 1. Curriculum import, then the attitudes check items.
 // 2. Generation jobs left running by the last process.
 //
 // Loads the committed curriculum into the database as drafts, so a fresh
@@ -17,6 +17,13 @@ export async function register() {
     else if (r.imported) console.log(`[curriculum] imported ${r.chunks} chunks as drafts`);
   } catch (e) {
     console.error(`[curriculum] import failed: ${e.message}`);
+  }
+  try {
+    const { importCommittedAttitudes } = await import("./lib/attitudes.js");
+    const r = importCommittedAttitudes();
+    if (r.imported) console.log(`[attitudes] imported ${r.items} attitudes items as drafts`);
+  } catch (e) {
+    console.error(`[attitudes] import failed: ${e.message}`);
   }
   // A generation job the previous process was running died with it. Mark it
   // so the review page doesn't show it spinning forever, then pick up any

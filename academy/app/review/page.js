@@ -40,7 +40,7 @@ export default async function ReviewQueue({ searchParams }) {
     <main className="wide">
       <h1>Review queue</h1>
       <p className="muted">Nothing here reaches an intern until you approve it. {waiting(null)} waiting.{!mod ? " Pick a module to draft content for it." : ""}</p>
-      <p className="small"><Link href="/review/eval">Score the grader eval transcripts</Link></p>
+      <p className="small"><Link href="/review/eval">Score the grader eval transcripts</Link> · <Link href={href(current, { type: "attitudes_item", module: "" })}>Attitudes check statements</Link></p>
 
       <div className="card">
         <h2>By module</h2>
@@ -92,7 +92,7 @@ export default async function ReviewQueue({ searchParams }) {
               <li key={r.id}>
                 <Link href={`/review/${r.id}`} className="queue-row">
                   <span className="queue-meta small">
-                    <span className="chip">M{r.module_number ?? "?"}</span>
+                    <span className="chip">{r.module_number ? `M${r.module_number}` : r.type === "attitudes_item" ? "Attitudes" : "No module"}</span>
                     <span className="chip">{TYPE_LABELS[r.type]}</span>
                     {r.btti_derived ? <span className="chip chip-warn">BTTI</span> : null}
                     {r.supersedes_id ? <span className="chip">Revision v{r.version}</span> : null}

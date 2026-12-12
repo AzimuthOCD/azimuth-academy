@@ -13,6 +13,7 @@ import { WORKED_SKILLS } from "./content.js";
 import { screenText } from "./phi-screen.js";
 import { gradeExplain, gradeWorked } from "./grade.js";
 import { PhiBlockedError } from "./llm.js";
+import { blocksModule } from "./attitudes.js";
 
 // Spec: "a module unlocks after 85% on its checkpoint quiz".
 export const CHECKPOINT_PASS = 0.85;
@@ -224,6 +225,11 @@ export function nextStep(internId, moduleNumber) {
   const { mod, entry } = requireOpen(internId, moduleNumber);
   const mc = moduleContent(mod.number);
   let row = progressRow(internId, mod.id);
+  // The attitudes check due now comes before this module (lib/attitudes.js
+  // says which modules it holds back). Every answer route goes through
+  // nextStep, so nothing in the module can be answered around it.
+  const check = row.state !== "passed" ? blocksModule(internId, mod.number) : null;
+  if (check) return { kind: "attitudes", module: entry, timepoint: check.timepoint, label: check.label };
 
   const pretestDone = answeredIds(internId, "pretest");
   const pretestLeft = mc.pretest.filter((q) => !touched(pretestDone, q));
