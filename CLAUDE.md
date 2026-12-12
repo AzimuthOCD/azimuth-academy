@@ -42,6 +42,9 @@ academy/
                          worked example steps. Live, so it can't be
                          pre-approved: feedback that trips the framing guard
                          is dropped and audited.
+    skills.js            Rehearsal skills and which module practices which
+    rehearsal.js         Simulated client sessions, /pause, grading against
+                         the approved rubric, pass rule, module pass
     session.js           Signed cookie. The ONLY verifier; proxy.js imports it.
     users.js             Sign-in rules, invites, magic links. No next/* imports.
     auth.js              currentUser(), requireRole() for routes and pages
@@ -56,8 +59,9 @@ academy/
   app/
     components/FreeText.js   The only place a free-text field is rendered
     review/              Review queue (site supervisors only)
-    learn/, daily/       Intern pages. Answer keys never reach the browser.
-    login, admin, api/auth/*, api/admin/*, api/review/*, api/learn/*,
+    learn/, daily/,      Intern pages. Answer keys and hidden vignette
+    rehearse/            profiles never reach the browser early.
+    login, admin, api/auth/*, api/admin/*, api/review/*, api/learn/*, api/rehearse/*,
                          api/health
   scripts/               Plain node suites, no test runner. `npm test` runs all.
 ```

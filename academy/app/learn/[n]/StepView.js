@@ -10,7 +10,7 @@ import { ExplainStep, WorkedStep } from "./FreeTextSteps.js";
 // Renders whatever step the server says is next. After each step the page
 // refreshes and the server decides again, so order and gating live in one
 // place (lib/learn.js) and a reload never skips anything.
-export default function StepView({ step }) {
+export default function StepView({ step, offer }) {
   const router = useRouter();
   const next = () => router.refresh();
 
@@ -53,13 +53,7 @@ export default function StepView({ step }) {
         </div>
       );
     case "awaiting_rehearsal":
-      return (
-        <div className="card">
-          <h2>Checkpoint passed</h2>
-          <p>Next is a rehearsal with a simulated client. Rehearsals aren&apos;t open yet, so this module stays open until they are. Your supervisor will let you know.</p>
-          <p><Link href="/learn">Back to your training</Link></p>
-        </div>
-      );
+      return <RehearsalOffer offer={offer} module={step.module.number} />;
     case "passed":
       return (
         <div className="card">
@@ -177,6 +171,54 @@ function Checkpoint({ step, onDone }) {
       <button className="btn" type="button" disabled={left > 0 || busy} onClick={submit}>
         {left > 0 ? `${left} left to answer` : "Submit checkpoint"}
       </button>
+    </div>
+  );
+}
+
+function RehearsalOffer({ offer, module }) {
+  const router = useRouter();
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState(null);
+
+  async function start() {
+    setBusy(true);
+    setError(null);
+    try {
+      const r = await post("/api/rehearse", { module });
+      router.push(`/rehearse/${r.id}`);
+    } catch (e) {
+      setError(e.message);
+      setBusy(false);
+    }
+  }
+
+  if (!offer) return null;
+  const graded = offer.past.filter((p) => p.mean != null);
+  return (
+    <div className="card">
+      <h2>Checkpoint passed. Rehearsal next</h2>
+      <p>
+        Skill: {offer.label}. Practice it with a simulated client, then get scored against the rubric. A pass finishes the module. Plan on 20 to 30 minutes.
+      </p>
+      {!offer.ready && <p className="muted">This rehearsal is still being reviewed. Your supervisor will let you know when it&apos;s ready.</p>}
+      {error && <p className="error-text" role="alert">{error}</p>}
+      {offer.ready && (
+        <button className="btn" type="button" disabled={busy} onClick={start}>
+          {offer.current ? "Continue your session" : graded.length ? "Start another session" : "Start the rehearsal"}
+        </button>
+      )}
+      {graded.length > 0 && (
+        <>
+          <h3>Your sessions</h3>
+          <ul>
+            {graded.map((p) => (
+              <li key={p.id}>
+                <Link href={`/rehearse/${p.id}`}>Average {p.mean.toFixed(1)} of 4</Link>{p.passed ? " · passed" : ""}
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
     </div>
   );
 }

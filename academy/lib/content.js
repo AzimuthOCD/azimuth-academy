@@ -19,6 +19,7 @@
 // also requires the payload to be complete for its type (validatePayload with
 // strict), which is how an unparaphrased BTTI chunk is kept out.
 
+import { REHEARSAL_SKILLS } from "./skills.js";
 import crypto from "node:crypto";
 import { getDb, audit } from "./db.js";
 import { checkFramingDeep } from "./habituation-guard.js";
@@ -53,6 +54,9 @@ export const VIGNETTE_SUBTYPES = [
   "just_right", "health", "existential", "pediatric",
 ];
 export const DIFFICULTIES = ["resists", "negotiates", "seeks_reassurance"];
+// Spec: vignettes vary in "severity, insight, and accommodation".
+export const SEVERITIES = ["mild", "moderate", "severe"];
+export const INSIGHT = ["good", "fair", "poor"];
 
 // Keys whose values are citations or provenance, not teaching text. They hold
 // author names on purpose (Pollard, Saxena), so the PHI screen skips them.
@@ -119,9 +123,14 @@ const RULES = {
     if (!isStr(pr.reassurance_style)) e.push("profile.reassurance_style is required");
     if (!isStrList(pr.avoidance, 0)) e.push("profile.avoidance must be a list");
     if (!DIFFICULTIES.includes(p.difficulty)) e.push(`difficulty must be one of ${DIFFICULTIES.join(", ")}`);
+    if (!SEVERITIES.includes(p.severity)) e.push(`severity must be one of ${SEVERITIES.join(", ")}`);
+    if (!INSIGHT.includes(p.insight)) e.push(`insight must be one of ${INSIGHT.join(", ")}`);
+    if (typeof p.accommodation !== "string") e.push("accommodation must describe how others accommodate, or say none");
   },
   rubric(p, e) {
     if (!isStr(p.title)) e.push("title is required");
+    // A rubric scores one skill's rehearsals; lib/skills.js names the skills.
+    if (!REHEARSAL_SKILLS.includes(p.skill)) e.push(`skill must be one of ${REHEARSAL_SKILLS.join(", ")}`);
     if (!Array.isArray(p.items) || !p.items.length) e.push("items is required");
     for (const [i, it] of (p.items || []).entries()) {
       const a = it?.anchors || {};

@@ -236,3 +236,23 @@ a.mod-row:hover strong { color: var(--teal-hover); }
 .steps li p { margin: 4px 0 0; }
 .step-review { margin-top: 6px; }
 .takeaway { font-weight: 600; color: var(--teal-hover); }
+
+/* Rehearsal ------------------------------------------------------------- */
+.transcript { max-height: 60vh; overflow-y: auto; }
+.turn { margin-bottom: 12px; }
+.turn p { margin: 2px 0 0; white-space: pre-wrap; }
+.turn .who { font-size: 0.75rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.turn.intern { padding-left: 24px; }
+.turn.intern p { background: #EBF1F1; padding: 10px 12px; border-radius: var(--r-md) var(--r-md) 4px var(--r-md); }
+.turn.client p { background: var(--section); padding: 10px 12px; border-radius: var(--r-md) var(--r-md) var(--r-md) 4px; margin-right: 24px; }
+.turn.system p { text-align: center; font-size: 0.82rem; color: var(--muted); }
+.typing { font-style: italic; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; }
+.scores { width: 100%; border-collapse: collapse; }
+.scores th, .scores td { text-align: left; padding: 8px 6px; border-top: 1px solid var(--line); vertical-align: top; }
+.scores th { font-weight: 600; width: 38%; }
+.scores .num { font-family: var(--display); font-size: 1.2rem; width: 2.5rem; text-align: center; }
+.scores tr.low .num { color: var(--error-ink); }
+figure { margin: 0 0 14px; }
+figcaption { font-size: 0.92rem; color: var(--ink-2); }
+details.card summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; }

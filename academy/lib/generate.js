@@ -22,7 +22,8 @@ import { getDb, audit } from "./db.js";
 import { llm } from "./llm.js";
 import { INHIBITORY_FRAME } from "./prompts/framing.js";
 import { DRAFTER_ROLE, BTTI_RULE, TASKS, WORKED_SKILL_GUIDE } from "./prompts/generate.js";
-import { insertDraft, fillDraft, validatePayload, guardPayload, WORKED_SKILLS } from "./content.js";
+import { insertDraft, fillDraft, validatePayload, guardPayload, WORKED_SKILLS, VIGNETTE_SUBTYPES, DIFFICULTIES, SEVERITIES, INSIGHT } from "./content.js";
+import { REHEARSAL_SKILLS, SKILL_BY_MODULE, SKILL_LABELS, SKILL_GUIDE } from "./skills.js";
 import { copiesSource, RUN_LIMIT } from "./overlap.js";
 
 export const TASK_LABELS = {
@@ -33,6 +34,8 @@ export const TASK_LABELS = {
   explain_why: "Explain why (3)",
   scenario: "Troubleshooting scenarios (4)",
   worked_example: "Worked and faded examples",
+  rubric: "Rehearsal rubric",
+  vignette: "Rehearsal vignettes (3)",
 };
 export const TASK_ORDER = Object.keys(TASK_LABELS);
 
@@ -53,7 +56,8 @@ export const SCENARIO_MODULES = [9];
 export function tasksFor(moduleNumber) {
   return TASK_ORDER.filter((t) =>
     (t !== "worked_example" || WORKED_BY_MODULE[moduleNumber]) &&
-    (t !== "scenario" || SCENARIO_MODULES.includes(moduleNumber)));
+    (t !== "scenario" || SCENARIO_MODULES.includes(moduleNumber)) &&
+    ((t !== "rubric" && t !== "vignette") || SKILL_BY_MODULE[moduleNumber]));
 }
 
 // ---------------------------------------------------------------- schemas
@@ -81,9 +85,22 @@ const SCHEMAS = {
   })),
 };
 
+const ANCHORS = obj({ 1: str, 2: str, 3: str, 4: str });
+SCHEMAS.rubric = items(obj({
+  title: str, skill: { type: "string", enum: REHEARSAL_SKILLS },
+  items: { type: "array", items: obj({ id: str, label: str, anchors: ANCHORS }) },
+}));
+SCHEMAS.vignette = items(obj({
+  title: str, subtype: { type: "string", enum: VIGNETTE_SUBTYPES }, presenting: str,
+  profile: obj({ obsessions: strs, overt_rituals: strs, covert_rituals: strs, reassurance_style: str, avoidance: strs, parent: str }),
+  difficulty: { type: "string", enum: DIFFICULTIES }, severity: { type: "string", enum: SEVERITIES },
+  insight: { type: "string", enum: INSIGHT }, accommodation: str,
+}));
+
 const CONTENT_TYPE = {
   retrieval: "retrieval_q", pretest: "pretest_q", checkpoint: "checkpoint_q",
   explain_why: "explain_why", scenario: "scenario_q", worked_example: "worked_example",
+  rubric: "rubric", vignette: "vignette",
 };
 
 const promptHash = (task) => crypto.createHash("sha256").update(DRAFTER_ROLE + BTTI_RULE + TASKS[task]).digest("hex").slice(0, 10);
@@ -358,6 +375,23 @@ const RUNNERS = {
       });
     }
   },
+
+  // Rehearsal material for the module's skill (lib/skills.js).
+  async rubric({ mod, entry, tokens }) {
+    const skill = SKILL_BY_MODULE[mod.number];
+    await moduleBatch({
+      task: "rubric", type: "rubric", want: 1, mod, entry, tokens, mock: mockRubric(skill),
+      user: `${TASKS.rubric}\n\nSkill: ${skill} (${SKILL_LABELS[skill]}). ${SKILL_GUIDE[skill]}`,
+    });
+  },
+
+  async vignette({ mod, entry, tokens }) {
+    const skill = SKILL_BY_MODULE[mod.number];
+    await moduleBatch({
+      task: "vignette", type: "vignette", want: 3, mod, entry, tokens, mock: mockVignettes,
+      user: `${TASKS.vignette}\n\nSkill: ${skill} (${SKILL_LABELS[skill]}). ${SKILL_GUIDE[skill]}`,
+    });
+  },
 };
 
 // Module-level items cite every slide the module drew on, and carry the BTTI
@@ -376,13 +410,13 @@ function moduleMcq(task, type, want) {
   return ({ mod, entry, tokens }) => moduleBatch({ task, type, want, mod, entry, tokens, mock: mockMcq(want) });
 }
 
-async function moduleBatch({ task, type, want, mod, entry, tokens, mock }) {
+async function moduleBatch({ task, type, want, mod, entry, tokens, mock, user = TASKS[task] }) {
   const chunks = chunksFor(mod.id);
   if (!withBody(chunks).length) return void entry.skipped.push("no chunk has text yet; draft chunk text first");
   const have = existing(type, mod.id);
   if (have) return void entry.skipped.push(`module already has ${have}; reject or retire them to draft a new set`);
   await batch({
-    task, mod, chunks, tokens, entry, want, user: TASKS[task], mock,
+    task, mod, chunks, tokens, entry, want, user, mock,
     place: () => ({ moduleNumber: mod.number, ...provenance(chunks) }),
   });
 }
@@ -435,4 +469,36 @@ function mockWorked(skill) {
     blanks: fade === 0 ? [] : fade === 1 ? [1, 3] : [1, 2, 3],
     takeaway: "Every step comes from the formulation.",
   })) });
+}
+
+function mockRubric(skill) {
+  const anchors = (what) => ({
+    1: `Doesn't ${what}, or works against it.`, 2: `Partly ${what}s.`, 3: `Adequately ${what}s for a trainee.`, 4: `Skillfully ${what}s.`,
+  });
+  return () => JSON.stringify({ items: [{
+    title: `${MOCK_NOTE} ${SKILL_LABELS[skill]}`, skill,
+    items: [
+      { id: "rationale", label: "Gives a clear rationale", anchors: anchors("explain the rationale") },
+      { id: "specific_questions", label: "Asks specific questions", anchors: anchors("ask specific question") },
+      { id: "new_learning", label: "Keeps the focus on new learning", anchors: anchors("keep the focus on new learning without reassurance") },
+      { id: "collaboration", label: "Works collaboratively", anchors: anchors("collaborate with the client") },
+    ],
+  }] });
+}
+
+function mockVignettes() {
+  const v = (subtype, difficulty, severity, insight) => ({
+    title: `${MOCK_NOTE} ${subtype} client`, subtype, difficulty, severity, insight,
+    presenting: "An adult client describes doubts that take up hours a day and get in the way at work and at home.",
+    profile: {
+      obsessions: ["Worry that touching shared surfaces will make loved ones seriously ill"],
+      overt_rituals: ["Washing hands for several minutes", "Wiping down the phone"],
+      covert_rituals: ["Mentally reviewing what was touched"],
+      reassurance_style: "Asks the therapist whether something is really safe, then asks again in a different way.",
+      avoidance: ["Shared kitchens", "Door handles"],
+      parent: "",
+    },
+    accommodation: "A partner does the grocery shopping and opens doors for them.",
+  });
+  return JSON.stringify({ items: [v("contamination", "seeks_reassurance", "moderate", "good"), v("harm", "resists", "severe", "fair"), v("just_right", "negotiates", "mild", "good")] });
 }
