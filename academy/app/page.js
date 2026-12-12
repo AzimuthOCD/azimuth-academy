@@ -4,6 +4,7 @@ import { currentUser, hasRole } from "../lib/auth.js";
 import { roleLabel } from "../lib/copy.js";
 import { queueCounts } from "../lib/content.js";
 import { dueCount, overview } from "../lib/learn.js";
+import { ownClearance } from "../lib/supervision.js";
 
 export const dynamic = "force-dynamic";
 
@@ -43,7 +44,8 @@ export default async function Home() {
       {hasRole(user, "program_supervisor", "site_supervisor", "admin") && (
         <div className="card">
           <h2>Supervision</h2>
-          <p className="muted">Intern progress, rehearsal transcripts, and signoff will appear here.</p>
+          <p className="muted">Intern progress, rehearsal transcripts and signoffs.</p>
+          <p><Link href="/supervise">Open supervision</Link></p>
         </div>
       )}
       {hasRole(user, "site_supervisor") && (
@@ -67,6 +69,7 @@ export default async function Home() {
 function InternCard({ userId }) {
   const due = dueCount(userId);
   const current = overview(userId).find((m) => m.state !== "locked" && m.state !== "passed");
+  const c = ownClearance(userId);
   return (
     <div className="card">
       <h2>Your training</h2>
@@ -75,6 +78,11 @@ function InternCard({ userId }) {
         {due ? ` ${due} question${due === 1 ? "" : "s"} due for review.` : ""}
       </p>
       <p><Link className="btn" href="/learn">Open your training</Link></p>
+      {c && (c.colead || c.final) && (
+        <p className="small">
+          {c.solo ? "You're cleared to carry ERP cases solo." : c.final ? "Your program supervisor has signed your competency; an Azimuth co-sign comes next." : "You're cleared to co-lead ERP sessions with a supervisor."}
+        </p>
+      )}
     </div>
   );
 }

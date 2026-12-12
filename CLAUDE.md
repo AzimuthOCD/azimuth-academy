@@ -46,6 +46,10 @@ academy/
     rehearsal.js         Simulated client sessions, /pause, grading against
                          the approved rubric, pass rule, module pass
     eval.js              Grader eval: loads eval/, agreement rule and target
+    supervision.js       Supervisor dashboard, who sees whom, signoffs and
+                         revocations, intern assignment. Read only on
+                         learner state. Gating numbers live at its top.
+    when.js              Dates for supervisors, pinned to Central
     session.js           Signed cookie. The ONLY verifier; proxy.js imports it.
     users.js             Sign-in rules, invites, magic links. No next/* imports.
     auth.js              currentUser(), requireRole() for routes and pages
@@ -61,9 +65,12 @@ academy/
     components/FreeText.js   The only place a free-text field is rendered
     review/              Review queue (site supervisors only); review/eval
                          is blind scoring of the grader eval transcripts
+    supervise/           Supervisor dashboard (program and site supervisors,
+                         admin); a program supervisor sees only their interns
     learn/, daily/,      Intern pages. Answer keys and hidden vignette
     rehearse/            profiles never reach the browser early.
     login, admin, api/auth/*, api/admin/*, api/review/*, api/learn/*, api/rehearse/*,
+                         api/supervise/*,
                          api/health
   eval/                  Grader eval set: rubrics, 20 transcripts, scores.
                          Outside content/ because some intern lines are bad
