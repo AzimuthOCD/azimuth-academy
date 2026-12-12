@@ -26,6 +26,15 @@ academy/
                          and nothing else.
     curriculum.js        Loads content/curriculum/curriculum.json as drafts.
                          Runs at boot from instrumentation.js.
+    generate.js          Drafting jobs: chunk text, questions, worked
+                         examples, scenarios. One job at a time, in process.
+                         Everything it writes is a draft.
+    deck.js              Deck export parser and the BTTI slide map, shared
+                         by scripts/ingest-deck.mjs and sources.js
+    sources.js           Stores the BTTI slides' text from an uploaded export,
+                         server side only, so paraphrases can be checked
+    overlap.js           Copy check: 8+ shared words with a BTTI slide drops
+                         the item
     session.js           Signed cookie. The ONLY verifier; proxy.js imports it.
     users.js             Sign-in rules, invites, magic links. No next/* imports.
     auth.js              currentUser(), requireRole() for routes and pages
@@ -95,6 +104,8 @@ so if a change seems to need it, stop and ask Lukas.
 - Co-lead clearance after module 6 is a site supervisor action.
 - Signoffs can be revoked with a reason, audited.
 - Rehearsal transcripts are kept indefinitely.
+- Any site supervisor can review and approve content, not only Lukas
+  (2026-12-12: "Ann can approve too").
 - TBES: not reproduced without author permission. An original attitudes check
   stands in and is labeled as a substitute.
 - BTTI-derived slides (Pollard, Saxena 2024): 8, 19, 20 to 23, 28 to 31, 36 to
