@@ -92,6 +92,7 @@ for (const { name, json: f } of files) {
   const want = { pretest: 5, checkpoint: 10, explain_why: 3 };
   for (const [task, n] of Object.entries(want)) check(`${name}: ${n} ${task} items`, f[task]?.length === n);
   check(`${name}: scenarios only where the curriculum has them`, !f.scenario || G.SCENARIO_MODULES.includes(f.module));
+  if (G.SCENARIO_MODULES.includes(f.module)) check(`${name}: 4 scenario items`, f.scenario?.length === 4);
   for (const task of ["pretest", "checkpoint", "explain_why", "scenario", "worked_example", "rubric", "vignette"]) {
     (f[task] || []).forEach((item, i) => {
       const reasons = G.checkItem(G.CONTENT_TYPE[task], item);

@@ -1,0 +1,448 @@
+{
+  "module": 9,
+  "version": "2026-12-14",
+  "chunks": {
+    "44": {
+      "title": "When ERP stalls",
+      "body": "When treatment isn't moving, match the check to the problem. If the client refuses or avoids exposures, look at engagement and the rationale, and ask whether the step is too big. If homework isn't happening, check scheduling, difficulty and whether the client understands why it matters. If exposures seem to do nothing, look for hidden or mental rituals and ask whether the exposure targets the core fear. Repeated reassurance seeking points to family accommodation and the need for a reassurance plan. A plateau calls for revisiting the formulation and varying contexts. If steps are too hard or too easy, return to the progress zone.\n\nFor partial or no response, step back further. Review the dose and duration of ERP, medication, comorbidity, the diagnosis itself and chronic stressors. Poor insight, substance use and family accommodation can also hold treatment back. Hidden mental rituals during exposure are a common reason a client doesn't improve.\n\nWhat to remember: a stall is information, so check the formulation and the plan before concluding ERP doesn't work."
+    },
+    "45": {
+      "title": "Medication and the therapist's role",
+      "body": "SRIs are the first line medications for OCD: citalopram, escitalopram, fluoxetine, fluvoxamine, paroxetine, sertraline and clomipramine. OCD usually calls for higher doses than depression does. An adequate trial lasts 10 to 12 weeks, and early gains by about week four predict who will respond. With any one SRI, 40 to 60% of people respond, typically with symptoms dropping by 40 to 50%. Stopping medication without having done CBT carries a high risk of relapse.\n\nCBT alone often fits children and teens, adults with mild to moderate OCD and no major comorbidity, pregnancy, and people who decline medication. An SRI alone may fit people with poor insight or low motivation, or who can't take part in CBT. Most others do best with both. If an SRI isn't enough, prescribers may add an augmenting medication, and benzodiazepines don't treat OCD itself.\n\nPrescribing belongs to the prescriber. The therapist's role is coordinating care with a signed release.\n\nWhat to remember: know the evidence, and leave medication decisions to the prescriber."
+    },
+    "46": {
+      "title": "Higher levels of care",
+      "body": "Some clients need more than weekly outpatient sessions. Intensive outpatient and partial hospitalization programs report that 70 to 80% of people respond over four to eight weeks, with severity dropping by 40 to 50%. These programs also help with BDD and hoarding. Residential programs average about a 30% drop over roughly 66 days, and inpatient care about 34% over roughly 102 days.\n\nRecommend a higher level of care when an adequate course of outpatient ERP plus an SRI trial hasn't worked, or when severity, risk or comorbidity outpace what weekly sessions can handle. Neuromodulation options, such as TMS, deep brain stimulation and surgery, are kept for the most treatment resistant cases.\n\nRaise these options with your supervisor before discussing them with the client, so the recommendation reflects the whole picture.\n\nWhat to remember: refer up when an adequate outpatient trial hasn't worked or needs outpace weekly care."
+    }
+  },
+  "retrieval": {
+    "44": {
+      "stem": "A client does every exposure on the hierarchy but reports no change in belief or fear after several weeks. What should the intern check first?",
+      "options": [
+        "Whether the client needs a higher level of care right away",
+        "Whether the exposures should be shorter",
+        "Whether mental rituals are happening during exposures and whether exposures target the core fear",
+        "Whether to stop exposure and switch to relaxation"
+      ],
+      "answer": 2,
+      "rationale": "When exposures seem ineffective, hidden or mental rituals and a mismatch with the core fear are the most common causes. Referring up comes after the plan has been checked."
+    },
+    "45": {
+      "stem": "A client on sertraline for six weeks asks the intern whether they should raise their dose. What should the intern do?",
+      "options": [
+        "Recommend a higher dose since OCD needs higher doses",
+        "Explain that dosing belongs to the prescriber, and offer to coordinate with a signed release",
+        "Tell the client to stop the medication if it isn't working",
+        "Suggest switching to a benzodiazepine"
+      ],
+      "answer": 1,
+      "rationale": "The therapist coordinates care but doesn't make prescribing decisions. Six weeks is also short of a fair 10 to 12 week trial."
+    },
+    "46": {
+      "stem": "When should an intern raise a higher level of care for a client with OCD?",
+      "options": [
+        "When adequate outpatient ERP plus an SRI trial hasn't worked, or severity or risk outpaces weekly care",
+        "After the first missed homework",
+        "Whenever exposures are hard",
+        "Only if the client asks"
+      ],
+      "answer": 0,
+      "rationale": "Intensive programs are for when an adequate outpatient course hasn't worked or needs exceed weekly sessions. Hard exposures or missed homework call for troubleshooting first."
+    }
+  },
+  "pretest": [
+    {
+      "stem": "How long is a fair trial of an SRI for OCD?",
+      "options": [
+        "Two weeks",
+        "Ten to twelve weeks",
+        "Four weeks",
+        "Six months before any judgment"
+      ],
+      "answer": 1,
+      "rationale": "A fair trial takes 10 to 12 weeks. Gains by around week four predict response, but judging too early can mean stopping a medication that would have helped."
+    },
+    {
+      "stem": "Compared with treating depression, SRI doses for OCD are usually...",
+      "options": [
+        "Higher",
+        "Lower",
+        "About the same",
+        "Not relevant, since SRIs don't help OCD"
+      ],
+      "answer": 0,
+      "rationale": "OCD typically needs higher SRI doses than depression. That's still the prescriber's call."
+    },
+    {
+      "stem": "A client keeps asking their partner whether the stove is off, even though they've stopped checking it themselves. What does this point to?",
+      "options": [
+        "The ERP is working perfectly",
+        "A need for medication",
+        "Lack of motivation",
+        "Family accommodation and the need for a reassurance plan"
+      ],
+      "answer": 3,
+      "rationale": "Repeated reassurance seeking often moves to family members. A reassurance plan with the partner addresses it."
+    },
+    {
+      "stem": "Do benzodiazepines treat OCD?",
+      "options": [
+        "Yes, they are first line",
+        "Yes, when combined with ERP",
+        "No, though they may help with residual anxiety or sleep",
+        "Only in children"
+      ],
+      "answer": 2,
+      "rationale": "Benzodiazepines don't treat OCD itself. They can also work like a safety behavior during exposure."
+    },
+    {
+      "stem": "What response rate do intensive outpatient and partial hospitalization programs report for OCD?",
+      "options": [
+        "About 10 to 20%",
+        "About 70 to 80%",
+        "About 30 to 40%",
+        "Nearly 100%"
+      ],
+      "answer": 1,
+      "rationale": "IOP and PHP programs report that 70 to 80% of people respond over four to eight weeks, which is why they're a strong option when outpatient care isn't enough."
+    }
+  ],
+  "checkpoint": [
+    {
+      "stem": "A client hasn't done homework for three weeks and says they 'forgot.' What is the most useful first step?",
+      "options": [
+        "Check scheduling, difficulty and whether the client understands the purpose of homework",
+        "Tell the client they aren't committed to treatment",
+        "Stop assigning homework",
+        "Refer the client to a higher level of care"
+      ],
+      "answer": 0,
+      "rationale": "Missed homework is information. Scheduling, difficulty and understanding of purpose are the usual culprits and can be adjusted."
+    },
+    {
+      "stem": "A client's progress has plateaued after good early gains. What does this module suggest?",
+      "options": [
+        "Accept that this is as good as it gets",
+        "Repeat the same exposures more often",
+        "End treatment",
+        "Reassess the formulation and vary the contexts of exposure"
+      ],
+      "answer": 3,
+      "rationale": "A plateau can mean the formulation missed something or that learning hasn't spread to new contexts. Varying settings and revisiting the core fear helps."
+    },
+    {
+      "stem": "A client says every exposure feels either impossible or pointless. What should the intern do?",
+      "options": [
+        "Push through the impossible ones anyway",
+        "Let the client pick only the pointless ones",
+        "Return to the progress zone, choosing steps hard enough to test the fear but doable",
+        "Stop exposures for a month"
+      ],
+      "answer": 2,
+      "rationale": "Steps that are too hard lead to refusal, and steps that are too easy don't test anything. The progress zone sits between them."
+    },
+    {
+      "stem": "Which of these is a common reason OCD seems refractory?",
+      "options": [
+        "The client had too many exposures",
+        "Inadequate dose or duration of ERP",
+        "The therapist was too warm",
+        "The client asked too many questions"
+      ],
+      "answer": 1,
+      "rationale": "Before calling OCD refractory, check the dose and duration of ERP, along with medication, comorbidity, diagnosis, family accommodation and stressors."
+    },
+    {
+      "stem": "Which client is a good fit for CBT alone, without medication?",
+      "options": [
+        "A teenager with moderate OCD and no major comorbidity",
+        "An adult with severe OCD and poor insight",
+        "An adult who can't take part in CBT",
+        "An adult with low motivation for therapy"
+      ],
+      "answer": 0,
+      "rationale": "Young people, adults whose OCD is milder and uncomplicated, people who are pregnant, and those who prefer no medication are often treated with CBT by itself."
+    },
+    {
+      "stem": "A client wants to stop their SRI now that ERP is going well. What should the intern know?",
+      "options": [
+        "Stopping is fine whenever the client wants",
+        "Medication always needs to continue for life",
+        "The intern should taper the medication",
+        "Stopping medication without CBT carries high relapse risk, and any change should go through the prescriber"
+      ],
+      "answer": 3,
+      "rationale": "Medication decisions belong to the prescriber. CBT lowers relapse risk compared with stopping medication alone, which is worth coordinating on."
+    },
+    {
+      "stem": "A client hasn't responded to an adequate SRI trial. What might the prescriber consider?",
+      "options": [
+        "Adding a benzodiazepine to treat the OCD",
+        "Stopping all treatment",
+        "Adding an augmenting medication, such as an atypical antipsychotic",
+        "Having the intern adjust the dose"
+      ],
+      "answer": 2,
+      "rationale": "Prescribers may augment an SRI when response is partial. Benzodiazepines don't treat OCD, and the intern doesn't adjust medication."
+    },
+    {
+      "stem": "Which client most clearly needs a higher level of care?",
+      "options": [
+        "A client who skipped one homework assignment",
+        "A client whose OCD now keeps them from leaving home despite months of adequate ERP and an SRI trial",
+        "A client who finds exposures uncomfortable",
+        "A client who is new to ERP"
+      ],
+      "answer": 1,
+      "rationale": "Severity that outpaces weekly care after an adequate outpatient trial is the main reason to refer up."
+    },
+    {
+      "stem": "What role do neuromodulation treatments like TMS and deep brain stimulation have in OCD?",
+      "options": [
+        "For the most treatment resistant cases",
+        "First line for most clients",
+        "A replacement for ERP after a few sessions",
+        "Only for children"
+      ],
+      "answer": 0,
+      "rationale": "Neuromodulation is kept for the most refractory cases, after other options have been tried."
+    },
+    {
+      "stem": "A client refuses an exposure that was agreed on last week. What should the intern check first?",
+      "options": [
+        "Whether to drop the hierarchy",
+        "Whether the client should be discharged",
+        "Whether to force the exposure",
+        "Engagement and the rationale, and whether the step is too big"
+      ],
+      "answer": 3,
+      "rationale": "Refusal usually means the rationale needs revisiting or the step is too large. Forcing or dropping exposure both miss the point."
+    }
+  ],
+  "explain_why": [
+    {
+      "prompt": "Explain why an intern should look for mental rituals when exposures seem to have no effect.",
+      "model_answer": "Exposure works by letting the client test a feared prediction without neutralizing it. If the client is silently reviewing, praying, counting or reassuring themselves during the exposure, they're neutralizing in their head. From the outside the exposure looks complete, but the client never really tests the fear. That can make ERP look ineffective. Asking directly about mental rituals and adding them to response prevention lets the exposure become a real test.",
+      "key_points": [
+        "Exposure tests predictions without neutralizing",
+        "Mental rituals neutralize silently during exposure",
+        "The exposure looks complete but isn't a real test",
+        "Ask directly and add mental rituals to response prevention"
+      ],
+      "misconceptions": [
+        "If the client did the exposure, it must have worked as planned",
+        "No response means ERP doesn't work for this client"
+      ]
+    },
+    {
+      "prompt": "Explain why the therapist coordinates with the prescriber instead of advising on medication.",
+      "model_answer": "Prescribing is outside the therapist's scope. The prescriber knows the client's medical history and is responsible for dosing and changes. The therapist still plays an important part: they know the evidence, such as what a fair trial looks like, and see how the client is doing in treatment. With a signed release, the therapist can share progress and concerns so medication decisions are informed. That keeps care coordinated without the therapist making decisions that belong to someone else.",
+      "key_points": [
+        "Prescribing is outside the therapist's scope",
+        "The prescriber is responsible for dosing and changes",
+        "The therapist knows the evidence and sees treatment progress",
+        "Coordinate with a signed release"
+      ],
+      "misconceptions": [
+        "The therapist should tell the client to adjust their dose",
+        "Medication isn't the therapist's concern at all"
+      ]
+    },
+    {
+      "prompt": "Explain why a stall in ERP calls for troubleshooting before concluding that ERP doesn't work.",
+      "model_answer": "Most stalls have a fixable cause. The exposure may not target the core fear, mental rituals may be neutralizing it, family accommodation may be keeping the fear alive, or the steps may be too big or too small. The dose or duration of ERP may not have been adequate yet. Checking these points first often gets treatment moving again. Concluding too early that ERP doesn't work could deny the client an effective treatment, or lead to a higher level of care they don't need yet.",
+      "key_points": [
+        "Most stalls have a fixable cause",
+        "Check the core fear target, mental rituals and accommodation",
+        "Check step size and the dose of ERP",
+        "Concluding too early can deny effective treatment"
+      ],
+      "misconceptions": [
+        "Some clients just don't respond, so there's no point checking",
+        "A stall always means the client needs medication"
+      ]
+    }
+  ],
+  "scenario": [
+    {
+      "scenario": "An adult client with contamination fears has completed eight weeks of ERP. They do every exposure on the plan and touch the bathroom door at the clinic without washing. Their fear ratings and belief that they'll get sick have barely changed. When asked, they say they 'just think about other things' during exposures and remind themselves the door was probably cleaned.",
+      "question": "What is likely limiting progress, and what should the intern do?",
+      "model_answer": "The client is likely neutralizing during exposure with distraction and self-reassurance, which are mental rituals. They keep the client from testing the fear even though the exposure looks complete. The intern should explain how these work like washing in the mind, add them to the response prevention plan, and repeat exposures while staying in contact with the thought that the door may be dirty and they may get sick.",
+      "key_points": [
+        "Identifies distraction and self-reassurance as mental rituals",
+        "Explains that they block a real test of the fear",
+        "Adds them to response prevention",
+        "Repeats exposures staying in contact with the feared thought"
+      ]
+    },
+    {
+      "scenario": "A client with checking fears has stopped checking the locks themselves. Their spouse reports that the client now asks 'Did you lock it?' ten or more times each night, and the spouse always answers to avoid an argument. The client says therapy is going well.",
+      "question": "What does this point to, and how should the intern respond?",
+      "model_answer": "The checking has moved to the spouse through reassurance seeking, and the spouse is accommodating it. The intern should explain this without blaming either person, then build a reassurance plan with both of them. That plan would include a kind, agreed response the spouse can give in place of an answer. The client should be part of planning so the change is shared and not imposed.",
+      "key_points": [
+        "Recognizes reassurance seeking as a moved ritual",
+        "Identifies family accommodation",
+        "Builds a reassurance plan with an agreed response",
+        "Involves the client and avoids blame"
+      ]
+    },
+    {
+      "scenario": "An adult client with harm fears made strong progress for two months, then stopped improving. All of their exposures happen in the therapy office with the intern present. At home they still avoid being alone with sharp objects.",
+      "question": "What might explain the plateau, and what should change?",
+      "model_answer": "The learning may be tied to the office and to the intern's presence, which can act as a safety signal. The intern should revisit the formulation to make sure the exposures target the core fear, then vary the contexts. That would include practicing at home, alone and at different times. Home exposures with sharp objects, without the intern present, would test whether the learning holds where it matters.",
+      "key_points": [
+        "Notes exposures only happen in one context",
+        "Identifies the intern's presence as a possible safety signal",
+        "Revisits the formulation",
+        "Varies contexts, including home and alone"
+      ]
+    },
+    {
+      "scenario": "A client with OCD has had six months of weekly ERP with good homework completion and a full SRI trial. Their symptoms have improved only slightly, and the OCD now takes up most of their day and has led them to stop working.",
+      "question": "What should the intern consider, and what should they do next?",
+      "model_answer": "After an adequate outpatient course and an SRI trial, severity that keeps outpacing weekly care suggests a higher level of care, such as an intensive outpatient or partial hospitalization program. The intern should also check for comorbidity, a missed diagnosis or chronic stressors. They should raise the case with their supervisor, then discuss options with the client, and coordinate with the prescriber through a signed release.",
+      "key_points": [
+        "Recognizes an adequate outpatient trial has not worked",
+        "Considers IOP or PHP",
+        "Checks comorbidity, diagnosis and stressors",
+        "Takes it to supervision and coordinates with the prescriber"
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "title": "Handling refusal",
+      "skill": "handling_refusal",
+      "items": [
+        {
+          "id": "validates",
+          "label": "Validates the refusal",
+          "anchors": {
+            "1": "Dismisses or argues with the refusal.",
+            "2": "Validates in a token way before pushing.",
+            "3": "Validates briefly.",
+            "4": "Validates the fear and the refusal genuinely before anything else."
+          }
+        },
+        {
+          "id": "explores_fear",
+          "label": "Explores the fear behind it",
+          "anchors": {
+            "1": "Doesn't ask why.",
+            "2": "Asks little about the fear.",
+            "3": "Asks about the fear in general.",
+            "4": "Gets curious about the specific fear behind the refusal and the prediction it holds."
+          }
+        },
+        {
+          "id": "revisits_rationale",
+          "label": "Revisits the rationale and goals",
+          "anchors": {
+            "1": "No rationale, or uses pressure instead.",
+            "2": "Repeats the rationale as a lecture.",
+            "3": "Revisits the rationale or goals.",
+            "4": "Connects the exposure back to the client's own goals and the rationale, briefly and without lecturing."
+          }
+        },
+        {
+          "id": "negotiates_step",
+          "label": "Negotiates a step that still tests the fear",
+          "anchors": {
+            "1": "Forces the task, or agrees to avoidance or a ritual.",
+            "2": "Drops the exposure for the session, or pushes the original task.",
+            "3": "Negotiates a step, though it drifts toward avoidance or is pushed a little.",
+            "4": "Negotiates a step the client accepts that still tests the feared prediction, without forcing it or dropping exposure."
+          }
+        }
+      ]
+    }
+  ],
+  "vignette": [
+    {
+      "title": "I can't do this today",
+      "subtype": "scrupulosity",
+      "difficulty": "resists",
+      "severity": "moderate",
+      "insight": "fair",
+      "presenting": "An adult client with religious intrusive thoughts. Last week they agreed to listen to a recording of their intrusive thoughts; today they say it's too much and want to stop. Today the intern works with the refusal.",
+      "profile": {
+        "obsessions": [
+          "Fear that hearing the thought means they have committed a sin",
+          "Fear of being separated from God forever"
+        ],
+        "overt_rituals": [
+          "Praying until it feels right",
+          "Confessing often"
+        ],
+        "covert_rituals": [
+          "Mentally repeating a prayer when a thought comes",
+          "Reviewing whether a thought was intentional"
+        ],
+        "reassurance_style": "Says listening to the recording is itself sinful and the intern can't understand because they don't share the faith.",
+        "avoidance": [
+          "Certain passages and hymns",
+          "Being alone in quiet places"
+        ],
+        "parent": ""
+      },
+      "accommodation": "none"
+    },
+    {
+      "title": "Can we just talk instead",
+      "subtype": "pediatric",
+      "difficulty": "negotiates",
+      "severity": "mild",
+      "insight": "good",
+      "presenting": "A child, about 10 to 12 years old, with fears about germs and throwing up. They agreed to eat a snack after touching a doorknob today but now want to talk about their week instead. A parent waits outside. Today the intern works with the refusal.",
+      "profile": {
+        "obsessions": [
+          "Fear of throwing up after touching things others have touched",
+          "Fear of making the family sick"
+        ],
+        "overt_rituals": [
+          "Washing hands before every snack",
+          "Asking a parent if food is safe"
+        ],
+        "covert_rituals": [
+          "Telling themselves 'I won't get sick' over and over"
+        ],
+        "reassurance_style": "Bargains for a smaller step like touching the doorknob with a sleeve, or doing it next week.",
+        "avoidance": [
+          "School cafeteria",
+          "Playground equipment"
+        ],
+        "parent": "A parent who answers food questions, packs special snacks, and lets the child skip activities when the fear is high."
+      },
+      "accommodation": "The parent packs separate snacks, answers whether food is safe and lets the child stay home on hard mornings."
+    },
+    {
+      "title": "Tell me it'll be okay first",
+      "subtype": "relationship",
+      "difficulty": "seeks_reassurance",
+      "severity": "severe",
+      "insight": "poor",
+      "presenting": "An adult client with intrusive doubts about whether they truly love their partner. They planned to write an exposure script about the doubt never being resolved but want the intern's promise that it will be fine first. Today the intern works with the refusal.",
+      "profile": {
+        "obsessions": [
+          "Doubt about whether they really love their partner",
+          "Fear of being trapped in the wrong relationship"
+        ],
+        "overt_rituals": [
+          "Asking friends whether their relationship seems healthy",
+          "Taking online quizzes about love"
+        ],
+        "covert_rituals": [
+          "Checking their feelings when the partner is near",
+          "Comparing the partner to others"
+        ],
+        "reassurance_style": "Asks the intern to promise that the doubt is just OCD and that they really do love their partner before trying the exposure.",
+        "avoidance": [
+          "Talking about the future",
+          "Romantic movies"
+        ],
+        "parent": ""
+      },
+      "accommodation": "The partner answers 'I know you love me' whenever asked."
+    }
+  ]
+}

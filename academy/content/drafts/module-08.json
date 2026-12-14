@@ -1,0 +1,374 @@
+{
+  "module": 8,
+  "version": "2026-12-14",
+  "chunks": {
+    "42": {
+      "title": "Matching the exposure to the disorder",
+      "body": "ERP principles carry over to other anxiety and related disorders. What changes is what the client faces and which safety behaviors they drop. For GAD, use imaginal exposure to worry and uncertainty, and cut reassurance seeking and overpreparing. Specific phobia calls for in vivo exposure to the feared object or situation, done gradually or intensively. In social anxiety the client enters feared social situations and drops safety behaviors like rehearsing or avoiding eye contact. Panic disorder uses interoceptive exposure, deliberately bringing on the body sensations the client fears. With agoraphobia, the client goes to places they avoid because they fear panic or not being able to get out. In BDD the work includes appearance and mirror exposures, and in hoarding it means discarding and not acquiring.\n\nHair pulling and skin picking are different. They respond to habit reversal and the ComB model, which build awareness and competing responses, because the mechanism differs from ERP.\n\nWhat to remember: match the exposure to the feared stimulus, and use habit reversal for body focused repetitive behaviors."
+    }
+  },
+  "retrieval": {
+    "42": {
+      "stem": "A client with panic disorder avoids exercise because a racing heart feels like a heart attack. Which exposure fits?",
+      "options": [
+        "Imaginal exposure to worries about the future",
+        "Interoceptive exposure, such as running in place to bring on a racing heart",
+        "Habit reversal for the urge to avoid",
+        "Breathing exercises whenever the heart speeds up"
+      ],
+      "answer": 1,
+      "rationale": "Panic exposure targets the feared body sensations directly. Breathing to stop the sensations would work as a safety behavior, and habit reversal is for body focused repetitive behaviors."
+    }
+  },
+  "pretest": [
+    {
+      "stem": "Which approach fits hair pulling best?",
+      "options": [
+        "Habit reversal or the ComB model",
+        "ERP with long exposures to the urge",
+        "Imaginal exposure scripts",
+        "Interoceptive exposure"
+      ],
+      "answer": 0,
+      "rationale": "Hair pulling and skin picking work through a different mechanism than OCD, so they call for habit reversal or ComB, which build awareness and competing responses."
+    },
+    {
+      "stem": "What does exposure usually target in generalized anxiety disorder?",
+      "options": [
+        "A single feared object",
+        "Physical sensations of panic",
+        "Contamination",
+        "Worry and uncertainty, through imaginal exposure"
+      ],
+      "answer": 3,
+      "rationale": "GAD exposure works on worry and uncertainty, usually through imaginal exposure, along with cutting reassurance seeking and overpreparing."
+    },
+    {
+      "stem": "In social anxiety, what makes a social exposure more effective?",
+      "options": [
+        "Rehearsing what to say beforehand",
+        "Choosing only situations that feel easy",
+        "Dropping safety behaviors such as avoiding eye contact",
+        "Bringing a trusted friend every time"
+      ],
+      "answer": 2,
+      "rationale": "Safety behaviors keep the client from learning what happens without them. Rehearsing or relying on a friend can work like rituals."
+    },
+    {
+      "stem": "What do hoarding exposures focus on?",
+      "options": [
+        "Organizing belongings neatly",
+        "Discarding and not acquiring",
+        "Talking about why items matter",
+        "Moving belongings into storage"
+      ],
+      "answer": 1,
+      "rationale": "Hoarding exposure means practicing discarding and resisting acquiring. Moving items to storage keeps them and avoids the test."
+    },
+    {
+      "stem": "Specific phobia exposure can be done in which ways?",
+      "options": [
+        "Gradually or intensively, in vivo",
+        "Only gradually, one tiny step at a time",
+        "Only through imagination",
+        "Only after medication"
+      ],
+      "answer": 0,
+      "rationale": "In vivo exposure to the feared object or situation can be graded or intensive. Both test the feared outcome directly."
+    }
+  ],
+  "checkpoint": [
+    {
+      "stem": "A client with agoraphobia only goes to the grocery store with a family member and sits near exits. What should an exposure plan include?",
+      "options": [
+        "Continued trips with the family member until they feel ready to go alone",
+        "Imaginal exposure only, since in vivo is too hard",
+        "Habit reversal for the urge to leave",
+        "Going to avoided places and dropping safety behaviors like staying near exits"
+      ],
+      "answer": 3,
+      "rationale": "Agoraphobia exposure means going to avoided places, with the safe person and exit seeking faded out, so the client can learn whether the feared outcome happens."
+    },
+    {
+      "stem": "A client with GAD makes long lists and rereads them before every work meeting. What is a likely response prevention target?",
+      "options": [
+        "Making the lists more organized",
+        "Avoiding meetings until worry is under control",
+        "Overpreparing, by limiting the lists and rereading",
+        "Asking a coworker to review the lists"
+      ],
+      "answer": 2,
+      "rationale": "Overpreparing works like a ritual in GAD. Asking a coworker to check would add reassurance seeking."
+    },
+    {
+      "stem": "A client with BDD checks mirrors for hours or avoids them completely. What does exposure typically include?",
+      "options": [
+        "Never looking in a mirror again",
+        "Mirror and appearance exposures, practiced without checking or fixing",
+        "Reassurance about appearance from the therapist",
+        "Cosmetic procedures to fix the concern"
+      ],
+      "answer": 1,
+      "rationale": "BDD exposures work with appearance and mirrors, without the checking, comparing or camouflage. Reassurance and cosmetic fixes keep the fear going."
+    },
+    {
+      "stem": "A client picks their skin while studying, often without noticing. Why isn't standard ERP the main approach?",
+      "options": [
+        "Because it works through a different mechanism, so habit reversal or ComB fits better",
+        "Because skin picking is not a real disorder",
+        "Because exposure would be too distressing",
+        "Because it always resolves without treatment"
+      ],
+      "answer": 0,
+      "rationale": "Body focused repetitive behaviors are often driven by habit and sensation, not a feared outcome. Habit reversal and ComB build awareness and competing responses."
+    },
+    {
+      "stem": "A client with panic disorder carries a water bottle and anxiety medication 'just in case.' How should the intern think about these?",
+      "options": [
+        "As harmless comforts to keep",
+        "As signs the client isn't ready for exposure",
+        "As the main treatment",
+        "As possible safety behaviors that may need to be faded during exposure"
+      ],
+      "answer": 3,
+      "rationale": "Items carried to prevent catastrophe can block learning. Fading them, in coordination with the prescriber for medication, lets the client test the prediction."
+    },
+    {
+      "stem": "A client is terrified of dogs. Which first exposure step fits a graded approach?",
+      "options": [
+        "Avoiding parks until the fear is gone",
+        "Talking about why dogs aren't dangerous",
+        "Watching videos of dogs, then being in the room with a calm dog on a leash",
+        "Practicing breathing whenever they see a dog"
+      ],
+      "answer": 2,
+      "rationale": "Graded in vivo exposure starts with manageable contact and moves toward the feared situation. Talking it through or breathing to escape doesn't test the fear."
+    },
+    {
+      "stem": "In social anxiety, a client agrees to speak up once in a meeting but plans to memorize every word. What should the intern suggest?",
+      "options": [
+        "Memorizing is fine because it helps the exposure go smoothly",
+        "Speaking without a script, since memorizing is a safety behavior",
+        "Skipping the meeting this week",
+        "Asking a friend to speak for them"
+      ],
+      "answer": 1,
+      "rationale": "Scripting protects against the feared outcome, so the client never learns what happens without it. Dropping it makes the exposure a real test."
+    },
+    {
+      "stem": "For panic disorder, what is the purpose of spinning in a chair or breathing through a straw?",
+      "options": [
+        "To bring on feared sensations so the client can learn they are tolerable and not dangerous",
+        "To relax the client",
+        "To distract from anxious thoughts",
+        "To measure lung capacity"
+      ],
+      "answer": 0,
+      "rationale": "Interoceptive exposure produces the sensations the client fears, such as dizziness or breathlessness, to test predictions about them."
+    },
+    {
+      "stem": "A client with hoarding wants to sort items into 'keep' piles before discarding anything. What is a concern?",
+      "options": [
+        "Sorting is always the first and only step",
+        "Sorting makes exposure unnecessary",
+        "There is no concern",
+        "Sorting may become a way to avoid discarding"
+      ],
+      "answer": 3,
+      "rationale": "The exposure is discarding and not acquiring. Endless sorting can keep the client from ever facing the fear of losing something."
+    },
+    {
+      "stem": "Which statement best describes ERP across disorders?",
+      "options": [
+        "The same exposure exercises work for every disorder",
+        "ERP only applies to OCD",
+        "Principles carry over, but the exposure focus and dropped safety behaviors depend on the disorder",
+        "Each disorder needs a completely new theory"
+      ],
+      "answer": 2,
+      "rationale": "Exposure and dropping safety behaviors carry across, while the target changes: worry in GAD, sensations in panic, situations in social anxiety."
+    }
+  ],
+  "explain_why": [
+    {
+      "prompt": "Explain why hair pulling and skin picking call for habit reversal or ComB instead of standard ERP.",
+      "model_answer": "In OCD, compulsions are driven by a feared outcome, and ERP tests that fear. Hair pulling and skin picking usually work differently: they're often driven by urges, sensations, boredom or habit, and may happen without awareness. There may be no feared outcome for exposure to test. Habit reversal and the ComB model build awareness of when the behavior happens and set up competing responses and changes to the environment. Because the mechanism is different, the treatment is too.",
+      "key_points": [
+        "OCD compulsions are driven by a feared outcome",
+        "Body focused repetitive behaviors are often driven by urges, sensations or habit",
+        "There may be no feared prediction for exposure to test",
+        "Habit reversal and ComB build awareness and competing responses"
+      ],
+      "misconceptions": [
+        "Hair pulling is a type of OCD treated the same way",
+        "Longer exposures to the urge will fix it"
+      ]
+    },
+    {
+      "prompt": "Explain why the exposure focus for panic disorder differs from that for specific phobia.",
+      "model_answer": "In specific phobia, the client fears something outside them, such as dogs, heights or needles, so in vivo exposure to that object or situation tests the fear. In panic disorder, the feared stimulus is the body's own sensations, like a racing heart or dizziness, and what the client predicts they mean. Interoceptive exposure brings those sensations on deliberately. That lets the client learn that the sensations are tolerable and not dangerous. Matching the exposure to what's actually feared is what makes it a real test.",
+      "key_points": [
+        "Specific phobia targets an external object or situation",
+        "Panic targets internal body sensations",
+        "Interoceptive exposure brings on feared sensations",
+        "The exposure has to match what the client fears to test it"
+      ],
+      "misconceptions": [
+        "Panic is treated by avoiding the situations where panic happened",
+        "Calming the body during panic is the goal"
+      ]
+    },
+    {
+      "prompt": "Explain why reassurance and overpreparing are response prevention targets in GAD.",
+      "model_answer": "In GAD the client worries about many possible problems and tries to feel certain things will be fine. Seeking reassurance and overpreparing work the same way rituals do in OCD: they bring short term relief and keep the client from learning that they can tolerate uncertainty and handle what comes. Imaginal exposure brings the worry and uncertainty on deliberately. Cutting reassurance and overpreparing lets that exposure become a real test of the client's predictions.",
+      "key_points": [
+        "Reassurance and overpreparing work like rituals",
+        "They bring short term relief",
+        "They block learning that uncertainty can be tolerated",
+        "Imaginal exposure plus cutting them makes a real test"
+      ],
+      "misconceptions": [
+        "Preparing thoroughly is always healthy coping",
+        "The goal of GAD treatment is to stop worrying entirely"
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "title": "Family accommodation",
+      "skill": "family_accommodation",
+      "items": [
+        {
+          "id": "identifies_accommodation",
+          "label": "Identifies accommodation",
+          "anchors": {
+            "1": "Doesn't identify it, or treats accommodation as good support.",
+            "2": "Identifies accommodation vaguely.",
+            "3": "Identifies the main forms of accommodation.",
+            "4": "Gets specific examples of what the family member does, such as answering questions, joining rituals or changing routines."
+          }
+        },
+        {
+          "id": "explains_maintenance",
+          "label": "Explains how accommodation maintains fear",
+          "anchors": {
+            "1": "Doesn't explain it, or endorses continuing it.",
+            "2": "Explains it in a way that blames the family member.",
+            "3": "Explains it accurately with a little blame or jargon.",
+            "4": "Explains without blame how accommodation keeps the fear going by blocking learning."
+          }
+        },
+        {
+          "id": "specific_plan",
+          "label": "Plans specific reductions",
+          "anchors": {
+            "1": "No plan.",
+            "2": "Tells the family member to stop without a plan.",
+            "3": "Plans reductions that are somewhat vague.",
+            "4": "Builds a specific, gradual plan for reducing accommodation, with supportive statements the family member can use."
+          }
+        },
+        {
+          "id": "client_involvement",
+          "label": "Involves the client",
+          "anchors": {
+            "1": "Leaves the client out entirely, or sides with one person.",
+            "2": "Talks about the client more than with them.",
+            "3": "Involves the client in part.",
+            "4": "Involves the client in the plan so it's shared and not imposed, and validates both people."
+          }
+        }
+      ]
+    }
+  ],
+  "vignette": [
+    {
+      "title": "Everyone keeps asking if I'm okay",
+      "subtype": "harm",
+      "difficulty": "resists",
+      "severity": "moderate",
+      "insight": "fair",
+      "presenting": "An adult client with intrusive thoughts about harming others, whose partner has rearranged home life around the fear. Today the client and partner attend together to look at family accommodation.",
+      "profile": {
+        "obsessions": [
+          "Fear of losing control and hurting someone in the home",
+          "Fear that they might already have done something harmful and forgotten"
+        ],
+        "overt_rituals": [
+          "Asking their partner to lock away knives each night",
+          "Asking for confirmation that nothing happened"
+        ],
+        "covert_rituals": [
+          "Replaying the day to check for harmful actions",
+          "Repeating a safe phrase in their head"
+        ],
+        "reassurance_style": "Says the partner's help is the only thing keeping everyone safe and pushes back when the intern suggests changing it.",
+        "avoidance": [
+          "Cooking",
+          "Being alone with visiting nieces and nephews"
+        ],
+        "parent": ""
+      },
+      "accommodation": "The partner locks away all knives and scissors, does all the cooking, and answers 'nothing happened' several times a night."
+    },
+    {
+      "title": "My mom checks everything for me",
+      "subtype": "contamination",
+      "difficulty": "seeks_reassurance",
+      "severity": "severe",
+      "insight": "poor",
+      "presenting": "A young adult client living at home with contamination fears around food and illness. A parent has taken over many daily tasks. Today the client and parent attend together to look at family accommodation.",
+      "profile": {
+        "obsessions": [
+          "Fear that food is spoiled and will cause serious illness",
+          "Fear of spreading germs to family members"
+        ],
+        "overt_rituals": [
+          "Checking expiration dates over and over",
+          "Asking a parent to taste or smell food first"
+        ],
+        "covert_rituals": [
+          "Mentally reviewing everything eaten that day",
+          "Counting hours since the last meal to watch for symptoms"
+        ],
+        "reassurance_style": "Turns to the parent during the session and asks whether they really think the food was safe.",
+        "avoidance": [
+          "Restaurants",
+          "Leftovers",
+          "Eating food prepared by others"
+        ],
+        "parent": "A parent who checks dates, tastes food first, washes the client's dishes separately and answers reassurance questions many times a day."
+      },
+      "accommodation": "The parent shops, cooks and checks all food, keeps separate dishes, and answers reassurance questions throughout the day."
+    },
+    {
+      "title": "I just need you to say it's right",
+      "subtype": "just_right",
+      "difficulty": "negotiates",
+      "severity": "mild",
+      "insight": "good",
+      "presenting": "An adult client whose spouse helps with arranging and redoing tasks at home. The client wants to change but hopes to keep 'a few' of the spouse's routines. Today the couple attends together to look at family accommodation.",
+      "profile": {
+        "obsessions": [
+          "A strong feeling that things aren't right until arranged exactly",
+          "Fear the feeling will ruin the whole day"
+        ],
+        "overt_rituals": [
+          "Rearranging dishes and shoes",
+          "Asking the spouse whether things look even"
+        ],
+        "covert_rituals": [
+          "Mentally evening out sounds and steps",
+          "Repeating actions in their head until they feel complete"
+        ],
+        "reassurance_style": "Offers to give up asking the spouse about evenness if the spouse can keep arranging the kitchen.",
+        "avoidance": [
+          "Hosting guests",
+          "Letting others load the dishwasher"
+        ],
+        "parent": ""
+      },
+      "accommodation": "The spouse arranges the kitchen to the client's standard, waits while the client finishes routines, and confirms things look even."
+    }
+  ]
+}
