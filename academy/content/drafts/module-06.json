@@ -1,0 +1,417 @@
+{
+  "module": 6,
+  "version": "2026-12-14",
+  "chunks": {
+    "34": {
+      "title": "What the therapist does during ERP",
+      "body": "During an exposure, most of the therapist's work is staying out of the way of the learning. Say little and let the exposure do the teaching. Model the task if the client needs to see it done, and praise even small steps. Keep watching for secondary avoidance and covert rituals. Balance validation with challenge, knowing when to push and when to slow down, and keep the alliance collaborative when the client is ambivalent.\n\nSome habits work against the exposure. Avoid becoming a source of reassurance or certainty. Avoid checking the client's anxiety level over and over. Don't let ERP itself turn into a safety behavior, and avoid exposures that miss what is keeping the OCD going. Watch, too, for accommodating the OCD to ease your own discomfort.\n\nFeeling anxious as a therapist is normal. If you notice yourself softening an exposure or answering a reassurance question, bring it to supervision.\n\nWhat to remember: say little, give no reassurance, and notice your own urge to rescue."
+    }
+  },
+  "retrieval": {
+    "34": {
+      "stem": "Midway through an exposure, an intern realizes they have asked 'What's your SUDS now?' every minute. What does this module suggest?",
+      "options": [
+        "Keep asking, so the exposure can end as soon as the number is low enough",
+        "Ask less often, because over-monitoring anxiety keeps the focus on the distress level",
+        "Switch to asking how calm the client feels",
+        "Stop the exposure and review the hierarchy"
+      ],
+      "answer": 1,
+      "rationale": "Over-monitoring anxiety is one of the habits to avoid. It pulls attention toward the number and away from what the client is learning. Ending when the number is low enough makes distress the endpoint."
+    }
+  },
+  "pretest": [
+    {
+      "stem": "During an exposure, how much should the therapist talk?",
+      "options": [
+        "Constantly, to keep the client calm",
+        "Little, letting the exposure do the teaching",
+        "Enough to explain the science the whole way through",
+        "As much as possible, to distract the client"
+      ],
+      "answer": 1,
+      "rationale": "Saying little lets the client stay in contact with the trigger. Steady talk can become reassurance or distraction, both of which get in the way of the learning."
+    },
+    {
+      "stem": "A client asks during an exposure, 'Will I be okay?' What does a skilled ERP therapist usually do?",
+      "options": [
+        "Say 'Yes, absolutely'",
+        "Explain the low odds of anything going wrong",
+        "Warmly decline to answer the doubt and encourage the client to stay with not knowing",
+        "End the exposure, since the client is scared"
+      ],
+      "answer": 2,
+      "rationale": "Answering the doubt makes the therapist a source of reassurance, which works like a ritual. Quoting odds is reassurance too, just more polished."
+    },
+    {
+      "stem": "Which therapist habit can quietly work against an exposure?",
+      "options": [
+        "Asking for a distress rating every minute",
+        "Praising small steps",
+        "Modeling the task first",
+        "Staying quiet while the client works"
+      ],
+      "answer": 0,
+      "rationale": "Over-monitoring anxiety keeps attention on the distress level. Praise, modeling and saying little are all on the list of things that help."
+    },
+    {
+      "stem": "Is it normal for a therapist to feel anxious during an exposure with a client?",
+      "options": [
+        "No, an anxious therapist shouldn't do ERP",
+        "Yes, and if it leads to softening exposures or reassuring, bring it to supervision",
+        "Yes, and the therapist should share the anxiety with the client",
+        "No, experienced therapists never feel it"
+      ],
+      "answer": 1,
+      "rationale": "Therapist anxiety is normal. The risk is that it shows up as accommodation, so noticing it and naming it in supervision keeps it from steering the session."
+    },
+    {
+      "stem": "A client finishes an exposure but silently prayed the whole time. Did the exposure work as planned?",
+      "options": [
+        "Yes, because the client stayed in the situation",
+        "Yes, because prayer is calming",
+        "Probably not fully, because the silent prayer is a covert ritual that can block the learning",
+        "It doesn't matter, since only overt rituals count"
+      ],
+      "answer": 2,
+      "rationale": "Covert rituals neutralize the trigger in the client's head. The therapist watches for them because they're easy to miss when the outward behavior looks right."
+    }
+  ],
+  "checkpoint": [
+    {
+      "stem": "Before an exposure, a client says, 'Just tell me it's safe and I'll do it.' What should the clinician do?",
+      "options": [
+        "Promise it's safe, since that gets the exposure going",
+        "Touch it first and tell the client it's completely safe",
+        "Acknowledge that it's hard, decline to promise safety, and invite the client to try it without knowing",
+        "Postpone the exposure until the client feels ready"
+      ],
+      "answer": 2,
+      "rationale": "A promise of safety turns the exposure into a test of the therapist's word instead of the client's prediction. Modeling the task can help, but adding 'it's completely safe' is reassurance."
+    },
+    {
+      "stem": "During an exposure, a client asks, 'Have any of your other clients ever gotten sick doing this?' What is going on, and what should the clinician do?",
+      "options": [
+        "It's a fair question, so answer it honestly",
+        "It's reassurance seeking in disguise, so decline gently and return to the task",
+        "It's a sign the exposure is too hard, so stop",
+        "It's a request for information, so share infection statistics"
+      ],
+      "answer": 1,
+      "rationale": "Questions about other clients, odds or facts often carry the same intent as 'Will I be okay?' Answering settles the doubt for the client. Statistics are reassurance with numbers attached."
+    },
+    {
+      "stem": "During an exposure, a client goes quiet and their lips are moving slightly. What should the clinician do?",
+      "options": [
+        "Leave it, since the client is coping",
+        "Praise the client for staying calm",
+        "Gently ask what's going on in their head, since it may be a mental ritual",
+        "End the exposure, since the client seems overwhelmed"
+      ],
+      "answer": 2,
+      "rationale": "Silent counting, praying or repeating phrases are covert rituals. The therapist watches for them and asks about them kindly, so the client can choose to drop them."
+    },
+    {
+      "stem": "A client agrees to touch the bathroom floor, but only with one fingertip, and keeps that hand held away from their body afterward. What should the clinician notice?",
+      "options": [
+        "This is a full exposure",
+        "This is partial contact plus a safety behavior, so coach toward fuller contact as the client is willing",
+        "This is fine, because any contact counts",
+        "The client should wash right away to finish"
+      ],
+      "answer": 1,
+      "rationale": "The fingertip and the held-away hand are secondary avoidance. Any good outcome will be credited to them. The clinician names it and coaches toward fuller contact, collaboratively."
+    },
+    {
+      "stem": "A client is tearful and says they want to stop, but they're still in contact with the trigger and still engaged. What is the best response?",
+      "options": [
+        "End right away to protect the alliance",
+        "Add a harder item now while the client is already upset",
+        "Validate how hard this is and encourage the client to stay with it a little longer",
+        "Reassure the client that the feeling will be gone soon"
+      ],
+      "answer": 2,
+      "rationale": "Validation and challenge go together. Ending at the peak can teach that distress has to be escaped. Promising the feeling will go away puts the focus back on relief."
+    },
+    {
+      "stem": "A client has turned down three exposures in a row and says they're losing faith in therapy. What is the best response?",
+      "options": [
+        "Insist on the planned exposure, since avoidance is the problem",
+        "Drop ERP and switch to supportive therapy",
+        "Slow down, revisit the rationale and the client's goals, and agree on a step they're willing to try",
+        "Reassure the client that everything will be fine"
+      ],
+      "answer": 2,
+      "rationale": "Knowing when to slow down is part of balancing validation with challenge. Keeping the alliance collaborative through ambivalence gets the client back to exposure. Pushing harder risks losing them."
+    },
+    {
+      "stem": "An intern feels guilty watching a client struggle and wants to say, 'You're safe, I promise.' What should the intern do?",
+      "options": [
+        "Say it, because the client needs comfort",
+        "Notice the urge, hold back the reassurance, and bring it up in supervision",
+        "Suggest stopping early so the client feels better",
+        "Hide the feeling and never mention it"
+      ],
+      "answer": 1,
+      "rationale": "Accommodating OCD to ease your own discomfort is on the list of things to avoid. The feeling is normal. Naming it in supervision is how it gets handled."
+    },
+    {
+      "stem": "A client will do exposures only when the therapist is in the room, and never at home. What might be happening?",
+      "options": [
+        "The client is doing well and needs no changes",
+        "ERP itself may be working as a safety behavior, with the therapist's presence as the safety signal",
+        "The client should only do exposures in session",
+        "The home is the wrong place for exposure"
+      ],
+      "answer": 1,
+      "rationale": "ERP can turn into a safety behavior when the therapist's presence is what makes it feel possible. Homework without the therapist tests the prediction without that safety signal."
+    },
+    {
+      "stem": "A client's core fear is harming others, and their exposures so far have all been touching dirty surfaces. What is the problem?",
+      "options": [
+        "There is no problem, since all exposure helps",
+        "The exposures are too hard",
+        "The exposures miss what keeps the OCD going, so they need to target the harm fear",
+        "The client needs more relaxation first"
+      ],
+      "answer": 2,
+      "rationale": "Exposures have to reach the maintaining mechanism in the formulation. Practicing with the wrong trigger can feel productive while leaving the real fear untested."
+    },
+    {
+      "stem": "A client takes a small step they had refused last week. What should the therapist do?",
+      "options": [
+        "Wait to comment until they do something bigger",
+        "Praise the step, then keep the exposure going",
+        "Point out that the step was still very small",
+        "End the session early as a reward"
+      ],
+      "answer": 1,
+      "rationale": "Praising even small steps builds the alliance and motivation. Withholding praise, or ending early as a reward, makes the next step harder."
+    }
+  ],
+  "explain_why": [
+    {
+      "prompt": "Explain why the therapist avoids becoming a source of reassurance or certainty during exposures.",
+      "model_answer": "Reassurance from the therapist works like any other compulsion. It settles the doubt for the client, brings quick relief, and teaches the client that they need someone else's certainty to get through. The exposure then tests the therapist's word instead of the client's prediction, so the client doesn't learn that they can tolerate not knowing. Over time the client may start needing the therapist present to face anything. Declining warmly keeps the learning with the client.",
+      "key_points": [
+        "Therapist reassurance works like a compulsion",
+        "It settles the doubt and blocks the test of the prediction",
+        "The client doesn't learn to tolerate uncertainty",
+        "It can turn the therapist into a safety signal"
+      ],
+      "misconceptions": [
+        "A little reassurance helps the client get started",
+        "Reassurance is fine if the therapist knows the answer is true"
+      ]
+    },
+    {
+      "prompt": "Explain why asking for SUDS ratings over and over during an exposure works against it.",
+      "model_answer": "Frequent ratings keep the client's attention on how distressed they are rather than on the trigger and what they are learning. They also send the message that the number is what matters, which pulls the exposure toward waiting for distress to go down. Under inhibitory learning, distress doesn't have to drop for the exposure to work. A few ratings can be useful for tracking, but the debrief should focus on the prediction and what the client learned.",
+      "key_points": [
+        "Ratings pull attention toward the distress level",
+        "They signal that the number is what matters",
+        "Distress doesn't have to drop for the exposure to work",
+        "The debrief focuses on the prediction and the learning"
+      ],
+      "misconceptions": [
+        "More ratings mean better monitoring",
+        "The exposure should end once the rating is low"
+      ]
+    },
+    {
+      "prompt": "Explain why a therapist's own discomfort during exposures matters, and what the therapist should do about it.",
+      "model_answer": "Watching a client struggle is hard, and therapist anxiety is normal. The risk is that the therapist eases their own discomfort by accommodating the OCD: softening the exposure, ending it early, or answering a reassurance question. Each of those moves works against the learning the exposure is for. Noticing the urge is the first step. Naming it in supervision helps the therapist understand it and choose a response that keeps the exposure working.",
+      "key_points": [
+        "Therapist anxiety is normal",
+        "It can lead the therapist to accommodate the OCD",
+        "Softening, ending early or reassuring works against learning",
+        "Notice the urge and bring it to supervision"
+      ],
+      "misconceptions": [
+        "A good therapist doesn't feel anxious during exposures",
+        "Easing up when the client struggles is always the kind choice"
+      ]
+    }
+  ],
+  "worked_example": [
+    {
+      "title": "Hidden rituals after a bus exposure",
+      "skill": "covert_rituals",
+      "case": "A woman in her twenties reports on her homework: 'It went fine. I held the bus pole the whole ride and didn't wash when I got home. I just reminded myself that they clean the buses every night. Later I asked my sister if she'd ever gotten sick from the bus. And I looked up how long germs live on metal, but only out of curiosity.'",
+      "steps": [
+        { "label": "Read the report", "text": "On the surface she did the exposure and skipped washing. The details she adds in passing are where hidden rituals tend to show up." },
+        { "label": "Spot mental rituals", "text": "Reminding herself that the buses are cleaned every night is mental reassurance. It neutralizes the trigger in her head, even though her hands stayed unwashed." },
+        { "label": "Spot reassurance seeking and checking in disguise", "text": "Asking her sister whether she'd gotten sick is reassurance seeking. Looking up how long germs survive is checking, even framed as curiosity." },
+        { "label": "Add them to the plan", "text": "All three go on the response prevention list. Next time she holds the pole without telling herself it's clean, doesn't ask her sister and doesn't search, and the debrief asks what she learned." }
+      ],
+      "fade": 0,
+      "blanks": [],
+      "takeaway": "Listen for the 'just' and 'only' in a report: that's often where a covert ritual is hiding."
+    },
+    {
+      "title": "Hidden rituals around a knife exposure",
+      "skill": "covert_rituals",
+      "case": "A man in his thirties reports: 'I held the kitchen knife while my partner cooked. No problem. I kept a picture in my head of us laughing so the bad image wouldn't come. Afterward I asked her if I'd seemed normal, but just casually.' He adds that he double checked that the knife was back in the drawer before bed.",
+      "steps": [
+        { "label": "Read the report", "text": "He held the knife, which was the exposure. The rest of the report describes what he did around it to feel safe." },
+        { "label": "Spot mental rituals", "text": "Holding a happy image in mind to keep the harm image away is a mental ritual. It means he never tested whether he could have the feared image near a knife." },
+        { "label": "Spot reassurance seeking and checking in disguise", "text": "Asking whether he seemed normal is reassurance seeking, however casual. Checking that the knife was back in the drawer is checking." },
+        { "label": "Add them to the plan", "text": "Next time he holds the knife and lets the harm image come without replacing it, doesn't ask his partner how he seemed, and leaves the knife where it is. All three go on the response prevention list." }
+      ],
+      "fade": 1,
+      "blanks": [1, 3],
+      "takeaway": "An exposure done with a mental ritual running tests the ritual, not the prediction."
+    },
+    {
+      "title": "Hidden rituals after a date",
+      "skill": "covert_rituals",
+      "case": "A woman in her twenties with relationship doubts reports: 'I went on the date and didn't check my feelings. Well, I compared him to my ex a few times, but that's normal. I told my friend every detail afterward to see what she thought. And I took one online quiz about whether I'm really in love, but only one.'",
+      "steps": [
+        { "label": "Read the report", "text": "She did go on the date. Each 'well' and 'but' introduces something she did to settle the doubt." },
+        { "label": "Spot mental rituals", "text": "Comparing him with her ex is mental checking of her feelings, the exact ritual she meant to drop." },
+        { "label": "Spot reassurance seeking and checking in disguise", "text": "Telling her friend every detail to hear what she thought is reassurance seeking. The online quiz is checking in disguise, even if it was only one." },
+        { "label": "Add them to the plan", "text": "Comparing, debriefing the date with friends, and quizzes all go on the response prevention list. The next exposure is a date followed by no review, with the debrief focused on what she learned about living with the doubt." }
+      ],
+      "fade": 2,
+      "blanks": [1, 2, 3],
+      "takeaway": "When a client says a behavior is normal or happened only once, check what it was for."
+    }
+  ],
+  "rubric": [
+    {
+      "title": "Declining reassurance therapeutically",
+      "skill": "declining_reassurance",
+      "items": [
+        {
+          "id": "notices_seeking",
+          "label": "Notices reassurance seeking",
+          "anchors": {
+            "1": "Doesn't notice the client seeking reassurance.",
+            "2": "Spots only blunt, direct requests.",
+            "3": "Spots direct requests and some indirect ones.",
+            "4": "Spots direct and indirect reassurance seeking, including disguised questions and requests for information."
+          }
+        },
+        {
+          "id": "withholds_reassurance",
+          "label": "Doesn't give reassurance",
+          "anchors": {
+            "1": "Reassures freely whenever asked.",
+            "2": "Gives reassurance more than once, or a clear direct reassurance.",
+            "3": "Gives no direct reassurance, with one subtle slip.",
+            "4": "Gives no reassurance, including subtle forms such as facts, odds or comments on the client's character."
+          }
+        },
+        {
+          "id": "warm_rationale",
+          "label": "Explains why with warmth",
+          "anchors": {
+            "1": "Refuses coldly or punitively, or gives no rationale.",
+            "2": "Refuses without explaining, or explains in a lecturing way.",
+            "3": "Explains why, though it's a little cold or wordy.",
+            "4": "Explains why reassurance keeps the fear going in plain, warm terms the client can use, validating how hard it is."
+          }
+        },
+        {
+          "id": "turns_to_practice",
+          "label": "Turns the moment toward practice",
+          "anchors": {
+            "1": "Uses the moment to settle the doubt instead.",
+            "2": "Moves on without using the moment.",
+            "3": "Points toward practice without making it concrete.",
+            "4": "Turns the request into practice with uncertainty, such as a scripted response or sitting with not knowing."
+          }
+        }
+      ]
+    }
+  ],
+  "vignette": [
+    {
+      "title": "Did I bump into someone",
+      "subtype": "harm",
+      "difficulty": "seeks_reassurance",
+      "severity": "severe",
+      "insight": "fair",
+      "presenting": "An adult client with harm fears who has just come back from an in-session exposure walking through a crowded hallway. They are asking a lot of questions. Today the intern practices declining reassurance.",
+      "profile": {
+        "obsessions": [
+          "Fear of having pushed or hurt someone in a crowd without noticing",
+          "Fear of being a careless, dangerous person"
+        ],
+        "overt_rituals": [
+          "Walking back through crowds to look for anyone hurt",
+          "Asking companions whether they bumped into anyone"
+        ],
+        "covert_rituals": [
+          "Replaying every step of the walk in their mind",
+          "Checking their own memory for any contact with a stranger"
+        ],
+        "reassurance_style": "Asks directly at first ('I didn't hit anyone, right?'), then switches to indirect questions such as 'Would someone yell if they got hurt?' and 'You were watching, weren't you?'",
+        "avoidance": [
+          "Crowded stores and concerts",
+          "Walking near strollers or older adults"
+        ],
+        "parent": ""
+      },
+      "accommodation": "A roommate walks beside them in crowds and answers 'no, you didn't touch anyone' when asked."
+    },
+    {
+      "title": "Goodnight has to sound right",
+      "subtype": "just_right",
+      "difficulty": "negotiates",
+      "severity": "moderate",
+      "insight": "good",
+      "presenting": "An adult client who repeats phrases until they sound right, and asks others whether they said them correctly. Today the intern practices declining reassurance when the client asks whether the session's practice was done right.",
+      "profile": {
+        "obsessions": [
+          "A strong feeling that words must sound exactly right or the day will feel 'off'",
+          "A vague worry that a wrong-sounding goodnight could mean something bad for their partner"
+        ],
+        "overt_rituals": [
+          "Repeating 'goodnight' and 'see you later' until they sound right",
+          "Rewriting texts several times before sending"
+        ],
+        "covert_rituals": [
+          "Replaying conversations to check that each phrase sounded right",
+          "Saying phrases silently to themselves until they feel finished"
+        ],
+        "reassurance_style": "Asks, 'Did that sound okay?' and offers to stop asking after 'just one more' answer.",
+        "avoidance": [
+          "Phone calls",
+          "Leaving voicemails"
+        ],
+        "parent": ""
+      },
+      "accommodation": "A partner repeats 'goodnight' back until the client feels it was right, and answers 'that sounded fine.'"
+    },
+    {
+      "title": "Am I sick, are you sure",
+      "subtype": "pediatric",
+      "difficulty": "resists",
+      "severity": "mild",
+      "insight": "poor",
+      "presenting": "An elementary school student with fears about being sick, with a parent present. The student is reluctant to be there. Today the intern practices declining reassurance with the student and coaching the parent.",
+      "profile": {
+        "obsessions": [
+          "Fear that a stomachache or headache means a serious illness",
+          "Fear of throwing up at school"
+        ],
+        "overt_rituals": [
+          "Asking a parent to feel their forehead several times a day",
+          "Asking to see the nurse at school"
+        ],
+        "covert_rituals": [
+          "Checking their own body for aches",
+          "Telling themselves 'I'm not sick' over and over"
+        ],
+        "reassurance_style": "Insists 'I'm really sick this time' and gets upset when the intern doesn't agree or disagree.",
+        "avoidance": [
+          "Eating breakfast before school",
+          "Sleepovers"
+        ],
+        "parent": "A warm parent who answers 'you're fine, sweetie' many times a day and finds it hard to watch the child get upset."
+      },
+      "accommodation": "The parent checks the child's temperature on request and lets them stay home when they feel unwell."
+    }
+  ]
+}

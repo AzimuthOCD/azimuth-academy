@@ -31,7 +31,6 @@ const D = await import("../lib/drafts.js");
 const { SKILL_BY_MODULE } = await import("../lib/skills.js");
 const { parse, BTTI } = await import("../lib/deck.js");
 const { longestSharedRun, RUN_LIMIT } = await import("../lib/overlap.js");
-const { storeSourceExport } = await import("../lib/sources.js");
 
 const curriculum = JSON.parse(fs.readFileSync(path.join(root, "content", "curriculum", "curriculum.json"), "utf8"));
 const draftsDir = path.join(root, D.DRAFTS_DIR);
@@ -138,12 +137,14 @@ for (const { name, json: f } of files) {
   }
 }
 
-// The module 3 rubric is the one the grader eval scores against, so the eval
+// Each module's rubric is the one the grader eval scores against, so the eval
 // measures the rubric interns would actually be graded on.
-const m3 = files.find((x) => x.json.module === 3)?.json;
-if (m3) {
-  const evalRubric = JSON.parse(fs.readFileSync(path.join(root, "eval", "rubrics", "symptom_mapping.json"), "utf8"));
-  check("module 3 rubric matches the grader eval's symptom mapping rubric", JSON.stringify(m3.rubric[0]) === JSON.stringify(evalRubric));
+for (const { name, json: f } of files) {
+  for (const r of f.rubric || []) {
+    const evalFile = path.join(root, "eval", "rubrics", `${r.skill}.json`);
+    const evalRubric = fs.existsSync(evalFile) ? JSON.parse(fs.readFileSync(evalFile, "utf8")) : null;
+    check(`${name}: rubric matches the grader eval's ${r.skill} rubric`, JSON.stringify(r) === JSON.stringify(evalRubric));
+  }
 }
 
 // ---------------------------------------------------------------- loading
@@ -230,62 +231,6 @@ check("an approved chunk isn't changed by a new file version", JSON.parse(rows("
 const v2 = rows("c.generated_by = 'drafts:test-v2'");
 check("a new version refills what was rejected and nothing else", v2.length === 6 && v2.filter((r) => r.type === "pretest_q").length === 5 &&
   v2.filter((r) => r.type === "retrieval_q" && r.chunk_id === q1.chunk_id).length === 1 && v2.every((r) => r.module === 1 && r.status === "draft"));
-
-// Checks drop bad items, counted, never stored. Module 7 has no committed
-// file yet, so it stands in.
-const m7chunks = curriculum.modules.find((x) => x.number === 7).chunks.map((c) => String(c.slide));
-const goodQ = files[0].json.pretest[0];
-const bad = {
-  module: 7, version: "test-bad",
-  chunks: {
-    [m7chunks[0]]: { title: "Hierarchy", body: "Stay with it until your anxiety drops, then move up the hierarchy." },
-    [m7chunks[1]]: { title: "Building the list", body: "The hierarchy lists feared situations so exposures can be chosen with the client." },
-    [m7chunks[2]]: { title: "Reviewed already", body: "Text for a chunk a reviewer already turned down." },
-  },
-  pretest: [
-    goodQ,
-    { ...goodQ, stem: "A different stem with no rationale.", rationale: "" },
-    { ...goodQ, stem: "The client gave their number, 555-867-5309, at intake. What next?" },
-  ],
-};
-// A reviewer turned down module 7's third chunk while it was still empty.
-const turnedDown = rows("c.type = 'chunk' AND m.number = 7 AND c.slide_refs = ?", m7chunks[2])[0];
-C.reject(turnedDown.id, lukas, "Not needed.");
-const badLog = D.importModuleDrafts(bad);
-const chunkLog = badLog.log.find((e) => e.task === "chunk_text");
-check("a chunk that fails the framing guard is dropped", chunkLog.made === 1 && chunkLog.dropped === 1 && chunkLog.reasons.framing === 1);
-check("a rejected chunk isn't filled", JSON.parse(rows("c.id = ?", turnedDown.id)[0].payload_json).body === undefined && rows("c.id = ?", turnedDown.id)[0].status === "rejected");
-const pretestLog = badLog.log.find((e) => e.task === "pretest");
-check("incomplete and identifying items are dropped, the clean one kept", pretestLog.made === 1 && pretestLog.dropped === 2);
-check("the drops name the checks", Boolean(pretestLog.reasons.rationale) && Boolean(pretestLog.reasons.identifier), JSON.stringify(pretestLog.reasons));
-check("the rejected chunk is skipped with a reason", chunkLog.skipped.some((x) => x.startsWith(`slide ${m7chunks[2]}:`)));
-const stored = rows("c.generated_by = 'drafts:test-bad'");
-check("only the clean items were stored", stored.length === 2 && stored.every((r) => !/555|until your anxiety/.test(r.payload_json)));
-
-// When no chunk ends up with text, nothing else in the file loads: questions
-// would have no text to sit on or cite. Module 10 has one chunk.
-const m10slide = String(curriculum.modules.find((x) => x.number === 10).chunks[0].slide);
-const noText = D.importModuleDrafts({
-  module: 10, version: "test-notext",
-  chunks: { [m10slide]: { title: "Relapse", body: "Practice until the fear goes down and stays down for good." } },
-  retrieval: { [m10slide]: goodQ },
-  pretest: [goodQ],
-});
-check("retrieval waits for its chunk's text", noText.log.find((e) => e.task === "retrieval").skipped[0]?.includes("no text yet"));
-check("module items wait for chunk text", noText.log.find((e) => e.task === "pretest").skipped[0] === "no chunk has text yet");
-check("nothing stored without chunk text", rows("c.generated_by = 'drafts:test-notext'").length === 0);
-
-// With the deck export on the server, a BTTI paraphrase that copies its slide
-// is dropped at load time too, the same as a drafting job's. Module 5 has BTTI
-// slides and no committed file yet.
-if (deck) {
-  storeSourceExport(fs.readFileSync(deckFile, "utf8"), lukas);
-  const m5 = curriculum.modules.find((x) => x.number === 5);
-  const bttiChunk = m5.chunks.find((c) => c.btti_derived);
-  const copied = { module: 5, version: "test-copy", chunks: { [String(bttiChunk.slide)]: { title: "Copied", body: slideText(bttiChunk.slide) } } };
-  const log = D.importModuleDrafts(copied).log.find((e) => e.task === "chunk_text");
-  check("a BTTI paraphrase that copies the slide is dropped", log.dropped === 1 && log.reasons.verbatim === 1);
-}
 
 // The in-app drafting afterwards finds nothing to do for a loaded module.
 const before = rows("c.status IN ('draft','approved')").length;

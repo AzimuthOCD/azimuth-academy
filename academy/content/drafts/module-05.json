@@ -1,0 +1,523 @@
+{
+  "module": 5,
+  "version": "2026-12-14",
+  "chunks": {
+    "28": {
+      "title": "Five steps of treatment",
+      "body": "A course of ERP moves through five broad steps. It opens with engagement: agreeing on goals, building motivation, and teaching the client how OCD works and how the CBT model fits their own symptoms. Some clients also need cognitive work here on misappraisals or core beliefs. Next comes planning, where clinician and client decide what the exposures will target and put the response prevention guidelines in writing.\n\nThe third step changes the client's surroundings. People at home, school, work or a place of worship are helped to pull back from accommodating the OCD. Then the plan is carried out through exposures, both in session and as homework. The last step protects the gains with a schedule of follow up visits, a list of warning signs and booster sessions.\n\nWhat to remember: engage, plan, change the environment, carry out exposures, and guard against relapse."
+    },
+    "29": {
+      "title": "Before, during, and after the exposure",
+      "body": "Every exposure session has three phases. Before the exposure, get the client ready by going back over why ERP works the way it does. Pick the exposure together. Ask the client to say exactly what they expect to happen, and agree on which rituals they will hold back, mental ones included.\n\nDuring the exposure, the client does the task while the clinician coaches. Coaching means encouraging and staying present while offering no reassurance. Keep an eye out for rituals the client may be doing out of sight or in their head.\n\nAfter the exposure, set the prediction next to what actually happened and compare the two. Ask the client what they learned. Then set homework that builds on the session, and record the client's progress.\n\nWhat to remember: a prediction before, coaching with no reassurance during, and a comparison with what happened after."
+    },
+    "30": {
+      "title": "Write response prevention guidelines",
+      "body": "Response prevention takes more than telling a client to stop. Good guidelines are new rules that spell out what the client will do instead, when, and how much.\n\nHow the rules are written depends on the compulsion. Some compulsions are an excess of something everyone does, such as washing, checking or praying. For these, the guideline sets a normal amount. Others serve no normal purpose, such as tapping or stereotyped movements. These simply stop, and no norm is needed.\n\nA normal washing guideline for a contamination client might allow up to 15 handwashes a day, about 30 seconds each with ordinary soap, and only at set times: after the toilet, around meals, when hands are visibly dirty or after an unplanned trigger. Showering becomes a single morning shower of up to 15 minutes, with each part of the body washed once. After every allowed wash, the client touches a contaminated item again.\n\nWhat to remember: define the normal amount, or stop the ritual entirely when it has no normal form."
+    },
+    "31": {
+      "title": "Coping during exposure serves learning",
+      "body": "Coping tools have two different jobs depending on when they're used. Outside of exposures, tools like meditation, exercise, relaxation and music support general wellbeing and help the client settle at the end of a hard day.\n\nDuring an exposure, the job changes. A coping tool is useful only if it helps the client learn what this exposure was set up to test. Look at what each strategy is doing in the moment, since any of them can slide into avoidance. Options include coping statements or scripts, diaphragmatic breathing, mindfulness, and ways of boosting motivation. Breathing that helps a client stay in contact with the trigger serves learning. Breathing used to escape the feeling has become a ritual.\n\nPollard (2012) argued that coping strategies help during exposure mainly by limiting the harm done by secondary avoidance, more than by aiding learning directly.\n\nWhat to remember: during exposure, a coping tool earns its place only if it keeps the client in contact with what's being tested."
+    },
+    "32": {
+      "title": "Homework and monitoring",
+      "body": "Most ERP happens between sessions, so homework is planned as carefully as the session itself. Aim for the progress zone: hard enough that the client can learn from it, doable enough that they can succeed. Schedule it, and adjust the difficulty up or down based on how the last round went. When a client doesn't do the homework, respond with empathy and problem solving. On telehealth, the client's home is the exposure site, so use it.\n\nMonitoring keeps the work on track. Have the client record whether they did the exposures and kept to response prevention, their distress, what happened, and what they learned. Forms or portal messages between sessions work well, and tracking raises accountability. Document progress against the baseline measures from intake.\n\nWhat to remember: schedule homework in the progress zone, track it, and meet missed homework with problem solving."
+    }
+  },
+  "retrieval": {
+    "28": {
+      "stem": "A client's mother still checks the locks for them every night, and exposures have started. Which step of treatment has been skipped?",
+      "options": [
+        "Engagement",
+        "Modifying the environment, where accommodation is withdrawn",
+        "Relapse prevention",
+        "Planning the exposure targets"
+      ],
+      "answer": 1,
+      "rationale": "Changing the environment means helping family, school, work or a faith community pull back from accommodation. If the mother keeps checking, the client's exposures are undercut at home. Moving ahead without this step is a common gap."
+    },
+    "29": {
+      "stem": "An intern starts an exposure right away: 'Okay, touch the trash can.' Which part of the before phase was skipped that matters most for the debrief?",
+      "options": [
+        "Asking the client to state the feared prediction",
+        "Teaching a relaxation exercise",
+        "Asking how the client's week went",
+        "Checking that the trash can is clean"
+      ],
+      "answer": 0,
+      "rationale": "Without a stated prediction, there is nothing to compare with what happened afterward, so the debrief has no anchor. Relaxation and checking the trash can would work against the exposure."
+    },
+    "30": {
+      "stem": "A client taps the doorframe three times before entering any room. How should the response prevention guideline handle this?",
+      "options": [
+        "Allow one tap, since that's a normal amount",
+        "Allow tapping only on the front door",
+        "Stop it entirely, because tapping has no normal function",
+        "Leave it alone until the washing is under control"
+      ],
+      "answer": 2,
+      "rationale": "Rituals with no normal form simply stop; there is no norm to set. Allowing one tap treats it like washing or checking, which do have normal versions."
+    },
+    "31": {
+      "stem": "During an exposure, a client starts slow breathing and says, 'I'm doing this so I don't have to feel it.' What should the clinician notice?",
+      "options": [
+        "The breathing is a good relaxation skill to encourage",
+        "The breathing is being used to escape the feeling, so it now works like avoidance",
+        "The exposure is finished, since the client is coping",
+        "Breathing is never allowed in ERP"
+      ],
+      "answer": 1,
+      "rationale": "Coping tools are judged by function. Here the breathing is a way out of the feeling, so it blocks the learning. The same breathing could be fine if it helped the client stay in contact with the trigger."
+    },
+    "32": {
+      "stem": "A client didn't do any of the week's homework. What is the best first response?",
+      "options": [
+        "Point out that ERP won't work without homework",
+        "Drop homework, since it isn't working",
+        "Ask with empathy what got in the way, and problem solve the plan together",
+        "Double the homework for next week"
+      ],
+      "answer": 2,
+      "rationale": "Non-adherence is met with empathy and problem solving. Often the homework sat outside the progress zone, or the plan wasn't specific enough. Criticism or doubling the load makes the next week less likely to go well."
+    }
+  },
+  "pretest": [
+    {
+      "stem": "What should a client say out loud right before an exposure starts?",
+      "options": [
+        "How relaxed they feel",
+        "What they predict will happen",
+        "Why the fear makes no sense",
+        "A promise that they won't feel anxious"
+      ],
+      "answer": 1,
+      "rationale": "The feared prediction is stated before the exposure, so afterward the client can compare it with what happened. That comparison is where much of the learning comes from."
+    },
+    {
+      "stem": "A client washes their hands 60 times a day. What does a response prevention guideline for washing usually look like?",
+      "options": [
+        "No handwashing at all, ever",
+        "A defined normal amount of washing, at set times",
+        "Washing whenever the client feels it's necessary",
+        "Washing only after the anxiety reaches a 9"
+      ],
+      "answer": 1,
+      "rationale": "Washing is a normal behavior done to excess, so the guideline defines the normal amount. Banning it forever isn't realistic, and washing whenever it feels necessary leaves the ritual in charge."
+    },
+    {
+      "stem": "Where does most ERP happen?",
+      "options": [
+        "In the therapist's office",
+        "In the client's imagination only",
+        "Between sessions, as homework",
+        "In group sessions"
+      ],
+      "answer": 2,
+      "rationale": "Most ERP happens between sessions, which is why homework is planned and scheduled as carefully as the session. In session work sets it up."
+    },
+    {
+      "stem": "Is diaphragmatic breathing allowed during an exposure?",
+      "options": [
+        "Never, because all coping is avoidance",
+        "Always, because it lowers distress",
+        "It depends on its function: it's fine if it helps the client stay in contact with what's being tested",
+        "Only for children"
+      ],
+      "answer": 2,
+      "rationale": "Coping strategies are judged by what they do. Breathing that keeps a client engaged can serve learning, and the same breathing used to escape the feeling has become avoidance."
+    },
+    {
+      "stem": "After an exposure, what is the most useful question to ask the client?",
+      "options": [
+        "'How much did your anxiety come down?'",
+        "'What did you learn?'",
+        "'Do you feel better now?'",
+        "'Was that as bad as you thought?'"
+      ],
+      "answer": 1,
+      "rationale": "The debrief compares what happened with the prediction and asks what the client learned. Questions about feeling better put the focus on distress relief, which isn't what the exposure was for."
+    }
+  ],
+  "checkpoint": [
+    {
+      "stem": "Put these session steps in order: (a) compare what happened with the prediction, (b) state the feared prediction, (c) coach without reassurance, (d) choose the exposure together.",
+      "options": [
+        "b, d, c, a",
+        "d, b, c, a",
+        "d, c, b, a",
+        "c, d, b, a"
+      ],
+      "answer": 1,
+      "rationale": "Before: choose the exposure together, then state the prediction. During: coach without reassurance. After: compare what happened with the prediction. Stating the prediction after the exposure starts loses the clean comparison."
+    },
+    {
+      "stem": "Before an exposure, a client says, 'Something bad will happen if I touch it.' What should the intern do?",
+      "options": [
+        "Start the exposure, since the client has named a fear",
+        "Help the client make the prediction specific, such as what will happen, to whom and by when",
+        "Reassure the client that nothing bad will happen",
+        "Skip the prediction, since it upsets the client"
+      ],
+      "answer": 1,
+      "rationale": "A vague prediction is hard to compare with what happened. Making it specific gives the debrief something to test. Reassurance would settle the doubt before the exposure has a chance to."
+    },
+    {
+      "stem": "After an exposure, the client says, 'I was sure I'd throw up, and I didn't. But I'm still really anxious.' What should the intern do next?",
+      "options": [
+        "Plan to repeat the exposure until the client is no longer anxious",
+        "Ask what the client makes of the prediction not coming true, and what they learned",
+        "Apologize for making the client anxious",
+        "Suggest an easier exposure next time"
+      ],
+      "answer": 1,
+      "rationale": "The client has just compared the prediction with what happened, which is the heart of the debrief. Ongoing anxiety doesn't undo that learning. Making calm the target would pull the session back toward the habit of judging exposures by distress."
+    },
+    {
+      "stem": "A client checks the stove before leaving the house. Which guideline fits the format in this module?",
+      "options": [
+        "Never look at the stove again",
+        "Check the stove as many times as needed to feel sure",
+        "One look at the knobs when leaving, without touching them or going back",
+        "Ask a family member to check instead"
+      ],
+      "answer": 2,
+      "rationale": "Checking is a normal behavior done in excess, so the guideline defines a normal amount: one look, no touching, no returning. Handing the check to a family member is still the ritual, just done by someone else."
+    },
+    {
+      "stem": "A client's washing guideline allows washing after using the toilet. After washing, what does the guideline in this module ask the client to do?",
+      "options": [
+        "Avoid touching anything for an hour",
+        "Touch a contaminated item again",
+        "Use hand sanitizer as a backup",
+        "Rate their anxiety until it settles"
+      ],
+      "answer": 1,
+      "rationale": "Re-contaminating after an allowed wash keeps the wash from undoing the exposure. Avoiding touch or adding sanitizer turns the allowed wash back into a ritual."
+    },
+    {
+      "stem": "A client says listening to music helps them get through exposures because 'I can just tune out.' How should the clinician judge this?",
+      "options": [
+        "As distraction that keeps the client out of contact with the trigger, so it works against the exposure",
+        "As a healthy coping tool for exposures",
+        "As fine, because any coping is better than stopping",
+        "As a sign the exposure is too easy"
+      ],
+      "answer": 0,
+      "rationale": "Coping during exposure is judged by function. Tuning out keeps the client from learning what the exposure tests. Music is a fine wellbeing tool outside of exposures."
+    },
+    {
+      "stem": "Which of these is a good goal for coping tools used outside of exposures?",
+      "options": [
+        "Supporting general wellbeing, such as with exercise or music",
+        "Getting through exposures without feeling anything",
+        "Replacing exposure practice",
+        "Preventing every intrusive thought"
+      ],
+      "answer": 0,
+      "rationale": "Outside exposure, tools like meditation, exercise, relaxation and music support wellbeing. During exposure their only job is to support the learning that exposure is set up for."
+    },
+    {
+      "stem": "A client keeps doing homework at a level they rate as 1 out of 10. What should the intern do?",
+      "options": [
+        "Keep it there so the client stays motivated",
+        "Raise the difficulty toward the progress zone, where it's hard enough to learn from but doable",
+        "Stop assigning homework",
+        "Jump to the hardest item on the hierarchy"
+      ],
+      "answer": 1,
+      "rationale": "The progress zone is hard enough to learn from and doable enough to succeed. Homework that's too easy teaches little, and jumping to the top risks failure. Adjust based on performance."
+    },
+    {
+      "stem": "A telehealth client says they can't do exposures because they aren't in the office. What should the intern do?",
+      "options": [
+        "Wait until the client can come in person",
+        "Use the client's home as the exposure site",
+        "Switch to talk therapy until then",
+        "Do imaginal exposure only"
+      ],
+      "answer": 1,
+      "rationale": "On telehealth, the home is the exposure site, and many triggers live there. Waiting or switching to talk therapy delays the work."
+    },
+    {
+      "stem": "In the five steps of treatment, when are written response prevention guidelines made?",
+      "options": [
+        "During engagement, before the client understands the model",
+        "During planning, along with the exposure targets",
+        "Only after relapse",
+        "Never, since response prevention is just stopping rituals"
+      ],
+      "answer": 1,
+      "rationale": "Planning sets the exposure targets and the written response prevention guidelines. The guidelines are new rules, so they need to be written before exposures start."
+    }
+  ],
+  "explain_why": [
+    {
+      "prompt": "Explain why the clinician has the client state a feared prediction before every exposure.",
+      "model_answer": "The prediction is what the exposure tests. When the client says beforehand exactly what they expect, such as getting sick by tonight or being unable to stand the uncertainty, the clinician and client can compare it with what happened afterward. That comparison is a key source of new learning. Without a prediction, the debrief tends to drift toward how distressed the client felt, which isn't what the exposure is for. A specific prediction also helps choose an exposure that actually tests the fear.",
+      "key_points": [
+        "The prediction is what the exposure tests",
+        "Afterward, it is compared with what happened",
+        "That comparison drives new learning",
+        "Without it, the debrief drifts toward distress levels"
+      ],
+      "misconceptions": [
+        "The prediction is only there to rate anxiety",
+        "Stating the fear makes the exposure harder, so it's best skipped"
+      ]
+    },
+    {
+      "prompt": "Explain why response prevention guidelines set a normal amount for washing but stop tapping entirely.",
+      "model_answer": "Washing is a normal behavior that OCD has pushed to excess. Everyone needs to wash, so the guideline defines what normal washing looks like: how often, how long and when. Tapping a doorframe serves no normal purpose, so there is no healthy version to keep. Those rituals simply stop. Either way, the guideline is a concrete rule about what to do instead, so the client isn't left with a vague instruction to stop.",
+      "key_points": [
+        "Washing is a normal behavior done to excess",
+        "So the guideline defines a normal amount and timing",
+        "Tapping has no normal function, so it stops entirely",
+        "Guidelines are specific rules, not just 'stop it'"
+      ],
+      "misconceptions": [
+        "All compulsions should be stopped completely",
+        "Clients can decide for themselves how much washing is normal"
+      ]
+    },
+    {
+      "prompt": "Explain why a coping strategy that's fine outside of exposure can become a problem during one.",
+      "model_answer": "Outside of exposure, tools like relaxation, exercise and music support general wellbeing. During an exposure, the only reason to use a tool is to support the learning the exposure is set up for. If a client uses breathing or music to escape the feeling or tune out the trigger, the tool is working as avoidance and blocks that learning. The same tool can be fine if it helps the client stay in contact with the trigger. That's why each strategy is judged by its function in the moment.",
+      "key_points": [
+        "Outside exposure, coping tools support wellbeing",
+        "During exposure, a tool must serve the learning",
+        "Any tool used to escape works as avoidance",
+        "Strategies are judged by function, not by name"
+      ],
+      "misconceptions": [
+        "Relaxation always helps exposures go better",
+        "Coping tools are banned during ERP"
+      ]
+    }
+  ],
+  "worked_example": [
+    {
+      "title": "Designing exposures for fear of infection",
+      "skill": "exposure_design",
+      "case": "A woman in her forties fears that touching anything in a hospital or clinic will give her a serious infection that she'll pass to her family. She avoids medical buildings, has cancelled her own checkups, and showers after driving past a hospital. She tells the intern she is ready to start exposures.",
+      "steps": [
+        { "label": "Start from the formulation", "text": "If I touch surfaces in a medical building and don't neutralize it by avoiding, showering or cleaning, then I will catch a serious infection and pass it to my family. The fear is specific and near term, so exposures can test whether it happens." },
+        { "label": "Pick exposures that test the feared outcome", "text": "Touching the door handle and waiting room chairs at a clinic, then going home and hugging her family without showering. Sitting in the parking lot would not test the fear, because it never involves touching anything." },
+        { "label": "Vary context and stimuli", "text": "A pharmacy, a clinic lobby and a hospital cafeteria, at different times of day, with different objects such as pens, chairs and elevator buttons, so the learning doesn't stay tied to one place." },
+        { "label": "State the prediction each exposure tests", "text": "Before each, she writes the prediction and how strongly she believes it, such as 'I'll be sick within three days and my son will catch it, 80 percent.' Afterward they compare it with what happened." }
+      ],
+      "fade": 0,
+      "blanks": [],
+      "takeaway": "A good exposure tests the feared prediction from the formulation, in more than one context."
+    },
+    {
+      "title": "Designing exposures for fear of causing a fire",
+      "skill": "exposure_design",
+      "case": "A man in his thirties fears that leaving appliances plugged in will start a fire while he's out. He unplugs everything before leaving, photographs the outlets, and goes back home if he isn't sure. He says the worst part is not knowing all day.",
+      "steps": [
+        { "label": "Start from the formulation", "text": "If I leave appliances plugged in and don't neutralize it by unplugging, photographing or going home, then a fire will start and it will be my fault, and I won't be able to stand not knowing. Exposures can test both the event and his tolerance of uncertainty." },
+        { "label": "Pick exposures that test the feared outcome", "text": "Leaving the toaster plugged in and going out for an hour, then for a full workday, with no photographs and no going back." },
+        { "label": "Vary context and stimuli", "text": "Different appliances (toaster, lamp, phone charger), different lengths of time, and different days, including rushed mornings as well as calm ones." },
+        { "label": "State the prediction each exposure tests", "text": "Before each: 'The apartment will catch fire, and I won't get through the day not knowing, 70 percent.' Afterward they compare it with what happened and with how he got through the uncertainty." }
+      ],
+      "fade": 1,
+      "blanks": [1, 3],
+      "takeaway": "When uncertainty is part of the fear, the prediction names it, so the exposure can test it."
+    },
+    {
+      "title": "Designing exposures for rereading",
+      "skill": "exposure_design",
+      "case": "A college student rereads every paragraph of their textbooks until it feels completely understood. A chapter takes an entire evening. They say that if they read a paragraph only once, they'd feel wrong all day and couldn't get anything else done. They have started avoiding assigned readings.",
+      "steps": [
+        { "label": "Start from the formulation", "text": "If I read a paragraph once and don't neutralize it by rereading, then the not right feeling will last all day and I won't be able to function. The threat is mostly the feeling, so exposures test whether the student can tolerate it." },
+        { "label": "Pick exposures that test the feared outcome", "text": "Reading a page once through without rereading, then a whole chapter, then a reading done in class with a time limit." },
+        { "label": "Vary context and stimuli", "text": "Different material (a textbook, a news article, an email), different places (library, bus, home) and different times of day." },
+        { "label": "State the prediction each exposure tests", "text": "Before each: 'I'll feel wrong all day and won't finish my other work, 90 percent.' Afterward they compare this with how the day went and what the student got done." }
+      ],
+      "fade": 2,
+      "blanks": [1, 2, 3],
+      "takeaway": "When the feeling is the threat, design exposures that bring the feeling on and test whether the client can carry on with it."
+    },
+    {
+      "title": "Response prevention rules for checking",
+      "skill": "rp_plan",
+      "case": "A woman in her fifties spends up to an hour checking the stove, locks and windows before bed and before leaving the house. She asks her husband to confirm everything is off, and lies awake replaying whether she turned the knobs.",
+      "steps": [
+        { "label": "Name every compulsion", "text": "Stove checking, lock checking, window checking, asking her husband to confirm, and mentally replaying the knobs at night." },
+        { "label": "Decide on a normal amount or a full stop", "text": "Checking the stove and locks is something everyone does, done to excess, so it gets a normal amount. Asking for confirmation and mental replaying serve no normal purpose here, so they stop." },
+        { "label": "Write specific rules", "text": "One look at the stove knobs and one turn of each lock, once, when leaving or going to bed, with no touching and no going back. Windows are not checked except when she opens or closes them." },
+        { "label": "Cover reassurance and mental rituals", "text": "She doesn't ask her husband whether things are off, and he agrees to say a kind, scripted line instead of answering. When she notices replaying, she names it as a ritual and goes back to what she was doing." }
+      ],
+      "fade": 0,
+      "blanks": [],
+      "takeaway": "Good rules are concrete about the behavior, its timing and its amount, and they cover reassurance and mental rituals too."
+    },
+    {
+      "title": "Response prevention rules for washing",
+      "skill": "rp_plan",
+      "case": "A man in his twenties washes his hands about 60 times a day for a minute or more, showers for an hour, and uses each towel only once. He wipes his phone after every use and asks his roommate whether the bathroom has been cleaned.",
+      "steps": [
+        { "label": "Name every compulsion", "text": "Handwashing, long showers, single use towels, wiping his phone, and asking his roommate about the bathroom." },
+        { "label": "Decide on a normal amount or a full stop", "text": "Washing and showering are normal behaviors done to excess, so they get norms. Single use towels, phone wiping and asking his roommate have no normal role, so they stop." },
+        { "label": "Write specific rules", "text": "Handwashing only at set times, such as after the toilet and before meals, about half a minute each with regular soap, capped for the day. One short shower each morning, each part of the body washed once. Towels are reused for a week, and after each allowed wash he touches something contaminated again." },
+        { "label": "Cover reassurance and mental rituals", "text": "He doesn't ask his roommate about the bathroom. If he does, the roommate answers with an agreed line, such as 'That sounds like an OCD question,' and moves on." }
+      ],
+      "fade": 1,
+      "blanks": [1, 3],
+      "takeaway": "Normal behaviors get a normal amount; rituals with no normal form stop."
+    },
+    {
+      "title": "Response prevention rules for praying and tapping",
+      "skill": "rp_plan",
+      "case": "A teenager prays for an hour each night, starting over whenever a word feels wrong, and taps the bedpost in sets of four before sleep. Every night they ask a parent whether God is angry with them.",
+      "steps": [
+        { "label": "Name every compulsion", "text": "Repeating prayers, starting over, tapping the bedpost, and asking a parent whether God is angry." },
+        { "label": "Decide on a normal amount or a full stop", "text": "Praying is part of the family's normal practice, so it gets a norm. Tapping has no normal function, so it stops entirely. Asking for reassurance stops too." },
+        { "label": "Write specific rules", "text": "Nightly prayer as long as the family's own practice calls for, said once through, with no starting over even if a word feels wrong. No tapping. Lights out at the agreed time." },
+        { "label": "Cover reassurance and mental rituals", "text": "When the teen asks whether God is angry, the parent replies with an agreed, kind line that doesn't answer the question, and the teen goes back to bed. Silently re-saying a prayer counts as starting over." }
+      ],
+      "fade": 2,
+      "blanks": [1, 2, 3],
+      "takeaway": "Base the norm on the client's own normal practice, and make sure the rules reach the mental and family parts of the ritual."
+    }
+  ],
+  "rubric": [
+    {
+      "title": "Running an exposure",
+      "skill": "running_exposure",
+      "items": [
+        {
+          "id": "prediction_setup",
+          "label": "Sets up with the client's prediction",
+          "anchors": {
+            "1": "Starts with no prediction and no rationale.",
+            "2": "Starts without a prediction but explains the purpose.",
+            "3": "Gets a prediction, though it's vague.",
+            "4": "Gets a specific feared prediction before starting and checks how strongly the client believes it."
+          }
+        },
+        {
+          "id": "blocks_rituals",
+          "label": "Blocks rituals and safety behaviors",
+          "anchors": {
+            "1": "Allows or suggests rituals or safety behaviors.",
+            "2": "Misses obvious rituals or safety behaviors.",
+            "3": "Blocks overt rituals and some subtle ones.",
+            "4": "Notices rituals and safety behaviors during the exposure, including mental ones, and helps the client drop them."
+          }
+        },
+        {
+          "id": "stays_with_uncertainty",
+          "label": "Stays with uncertainty and distress",
+          "anchors": {
+            "1": "Ends the task because distress is high, or sets a goal of feeling calm.",
+            "2": "Rescues the client, reassures, or ends the task early.",
+            "3": "Mostly stays with it, with a small rescue or reassurance.",
+            "4": "Keeps the client in contact with the fear with warmth, says little, and doesn't rescue, reassure, over-monitor anxiety or end early."
+          }
+        },
+        {
+          "id": "debrief_learning",
+          "label": "Debriefs on what was learned",
+          "anchors": {
+            "1": "No debrief, or frames success as distress dropping.",
+            "2": "Debriefs mostly on whether distress went down.",
+            "3": "Debriefs on learning with some focus on how distress changed.",
+            "4": "Debriefs by comparing what happened with the prediction and on what the client learned about tolerating uncertainty and distress."
+          }
+        }
+      ]
+    }
+  ],
+  "vignette": [
+    {
+      "title": "The confession that never feels finished",
+      "subtype": "scrupulosity",
+      "difficulty": "resists",
+      "severity": "moderate",
+      "insight": "good",
+      "presenting": "An adult client with fears about having sinned. The hierarchy is built, and today's exposure is writing and reading aloud a sentence that they might have sinned and will never know for sure. They have doubts about doing it.",
+      "profile": {
+        "obsessions": [
+          "Fear that small actions, like a white lie or an unkind thought, are serious sins",
+          "Fear of not knowing whether they've been forgiven"
+        ],
+        "overt_rituals": [
+          "Confessing small things repeatedly to a religious leader",
+          "Rereading religious texts to check whether something counts as a sin"
+        ],
+        "covert_rituals": [
+          "Silently asking for forgiveness until it feels sincere",
+          "Reviewing the day at bedtime for possible sins"
+        ],
+        "reassurance_style": "Argues that the exposure itself might be a sin, and asks the intern to confirm it isn't.",
+        "avoidance": [
+          "Religious services, because thoughts might come up there",
+          "Movies with swearing"
+        ],
+        "parent": ""
+      },
+      "accommodation": "A spouse listens to nightly confessions and tells them they're a good person."
+    },
+    {
+      "title": "Thoughts they're ashamed to say",
+      "subtype": "sexual",
+      "difficulty": "seeks_reassurance",
+      "severity": "severe",
+      "insight": "fair",
+      "presenting": "An adult client with unwanted sexual intrusive thoughts. Their hierarchy is built, and today's exposure is reading a short script about the feared thought without neutralizing it. They want to get it right.",
+      "profile": {
+        "obsessions": [
+          "Unwanted sexual thoughts about people it would be wrong to be attracted to",
+          "Fear that the thoughts reveal their true desires"
+        ],
+        "overt_rituals": [
+          "Asking a partner whether they seem like a good person",
+          "Searching online for whether people with these thoughts act on them"
+        ],
+        "covert_rituals": [
+          "Checking their body for any sign of arousal",
+          "Replacing an unwanted thought with an image of their partner",
+          "Arguing with the thought to prove it's not true"
+        ],
+        "reassurance_style": "Asks the intern, 'You don't think I'm like that, right?' and asks whether the intern has seen clients like them who were dangerous.",
+        "avoidance": [
+          "Being alone with friends' families",
+          "News stories about abuse",
+          "Romantic scenes in shows"
+        ],
+        "parent": ""
+      },
+      "accommodation": "A partner reassures them several times a week and has stopped inviting friends with families over."
+    },
+    {
+      "title": "Germs on the lunch table",
+      "subtype": "pediatric",
+      "difficulty": "negotiates",
+      "severity": "mild",
+      "insight": "good",
+      "presenting": "A middle school student with germ fears, with a parent present. The hierarchy is built, and today's exposure is eating a snack after touching the cafeteria table, without washing.",
+      "profile": {
+        "obsessions": [
+          "Fear of getting a stomach bug from germs on shared surfaces",
+          "Fear of throwing up in front of classmates"
+        ],
+        "overt_rituals": [
+          "Wiping the lunch table with a wipe before eating",
+          "Washing hands after touching door handles",
+          "Smelling food to check it's safe"
+        ],
+        "covert_rituals": [
+          "Counting to ten before taking a bite",
+          "Telling themselves 'it's clean' silently"
+        ],
+        "reassurance_style": "Asks the parent whether the snack is clean, and bargains to wipe 'just the corner' of the table.",
+        "avoidance": [
+          "Eating in the cafeteria",
+          "Sharing snacks",
+          "School field trips"
+        ],
+        "parent": "A supportive parent who wants to help, but jumps in to answer the student's questions and offers wipes when the student gets upset."
+      },
+      "accommodation": "The parent packs wipes, lets the student eat lunch in the nurse's office, and answers questions about whether food is clean."
+    }
+  ]
+}
