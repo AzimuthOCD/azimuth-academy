@@ -97,7 +97,7 @@ SCHEMAS.vignette = items(obj({
   insight: { type: "string", enum: INSIGHT }, accommodation: str,
 }));
 
-const CONTENT_TYPE = {
+export const CONTENT_TYPE = {
   retrieval: "retrieval_q", pretest: "pretest_q", checkpoint: "checkpoint_q",
   explain_why: "explain_why", scenario: "scenario_q", worked_example: "worked_example",
   rubric: "rubric", vignette: "vignette",
@@ -115,7 +115,7 @@ function moduleRow(number) {
  * The module's current chunks: the newest live row per slide (an approved
  * row, or a draft that isn't a pending revision of an approved one).
  */
-function chunksFor(moduleId) {
+export function chunksFor(moduleId) {
   const rows = getDb().prepare(`SELECT * FROM content WHERE type = 'chunk' AND module_id = ?
     AND status IN ('draft','approved') ORDER BY ord, id`).all(moduleId);
   const pendingOf = new Set(rows.filter((r) => r.status === "draft" && r.supersedes_id).map((r) => r.supersedes_id));
@@ -124,7 +124,7 @@ function chunksFor(moduleId) {
     .map((r) => ({ ...r, payload: JSON.parse(r.payload_json), hasRevision: pendingOf.has(r.id) }));
 }
 
-function sourceSlide(slide) {
+export function sourceSlide(slide) {
   return getDb().prepare("SELECT text FROM source_slides WHERE slide = ?").get(Number(slide))?.text || null;
 }
 
@@ -301,7 +301,7 @@ function existing(type, moduleId, chunkId) {
     ${chunkId ? "AND chunk_id = ?" : ""}`).get(...[type, moduleId, chunkId].filter((x) => x != null)).n;
 }
 
-const withBody = (chunks) => chunks.filter((c) => c.payload.body);
+export const withBody = (chunks) => chunks.filter((c) => c.payload.body);
 
 const RUNNERS = {
   async chunk_text({ mod, entry, tokens }) {
@@ -396,7 +396,7 @@ const RUNNERS = {
 
 // Module-level items cite every slide the module drew on, and carry the BTTI
 // flag and citations if any section they could draw from is BTTI-derived.
-function provenance(chunks) {
+export function provenance(chunks) {
   const used = withBody(chunks);
   const btti = used.filter((c) => c.btti_derived);
   return {

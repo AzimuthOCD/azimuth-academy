@@ -1,0 +1,311 @@
+{
+  "module": 2,
+  "version": "2026-12-14",
+  "chunks": {
+    "10": {
+      "title": "Obsessions raise distress. Compulsions lower it.",
+      "body": "Every obsession has two parts. The trigger is the real stimulus that sets it off. It can be external, like a dirty chair or a task that carries responsibility, or internal, like an intrusive image of violence or blasphemy. The core fear is the imagined consequence, such as 'I'll get sick and die.'\n\nEvery compulsion also has two parts. The form is what it looks like. Some forms are behavioral, like washing, checking, repeating or asking for reassurance. Others are mental, like counting, praying, replacing a thought or trying to figure it out. The intent is what the compulsion is for: preventing the bad thing, or getting reassurance that it didn't or won't happen.\n\nWhat to remember: an obsession is a trigger plus a core fear, and a compulsion is a form plus an intent."
+    },
+    "11": {
+      "title": "The cycle that maintains OCD",
+      "body": "OCD keeps itself going through a loop. A trigger sets off the obsession. The client misappraises the threat, and anxiety follows. They avoid or do a compulsion, and because that brings quick relief, there is no corrective experience. The next trigger starts the loop again.\n\nTwo things feed the loop. Pre-existing beliefs and the environment, including family accommodation, shape how the trigger is appraised. Negative reinforcement keeps it running: the compulsion brings relief fast, so it gets repeated, the misappraisal is never tested, and danger learning grows.\n\nERP breaks the loop at two points. Exposure meets the trigger, and response prevention removes the avoidant coping so a corrective experience can happen.\n\nWhat to remember: the quick relief a compulsion brings is what keeps OCD going."
+    },
+    "12": {
+      "title": "How clients meet a trigger decides what they learn",
+      "body": "How a client meets a trigger decides what they learn from it. There are four ways it can go.\n\nExposure means approaching the trigger, and it builds safety learning. Primary avoidance means staying away altogether ('don't go there'), so the trigger is never faced. Secondary avoidance means going but protecting yourself ('if you go, be sure to...'), through compulsions, rituals or pulling other people in. Both kinds of avoidance block safety learning and feed danger learning. Distraction sits in between: the client is present with the trigger, but their attention is somewhere else. It blocks safety learning without feeding danger learning.\n\nWhat to remember: only exposure builds safety learning. Avoidance of either kind strengthens the fear, and distraction keeps the client from learning anything new."
+    },
+    "13": {
+      "title": "Beliefs that drive misappraisal",
+      "body": "Certain beliefs make a trigger feel dangerous. Some clients overestimate threat and their duty to prevent it, which is called inflated responsibility. Some need to know for sure, or need things to feel just right, which reflects intolerance of uncertainty and perfectionism. Others treat thoughts as powerful. In thought action fusion, thinking something seems to make it more likely, or seems as bad as doing it.\n\nReassurance seeking deserves special attention because it is easy to miss. Reassurance works like any other compulsion. It brings brief relief, teaches nothing new, and leaves the client needing more next time. When family members are the ones asked, they become part of the ritual.\n\nWhat to remember: asking for reassurance is a compulsion, and giving it keeps OCD going."
+    },
+    "14": {
+      "title": "Danger learning and safety learning behave differently",
+      "body": "Danger learning and safety learning don't behave the same way. Danger associations generalize quickly across settings, persist without reinforcement, and take over whenever safety learning is weak. Safety associations generalize slowly, stay tied to the setting where they were learned, and fade without practice. Safety learning has to become strong enough to inhibit the danger learning, which never fully goes away.\n\nThis changes how exposure is done. Habituation models expected fear to fall within and across sessions. Inhibitory learning research (Craske and colleagues) shows that the original fear memory remains, and treatment builds a competing safety memory. So anxiety doesn't have to drop during an exposure for it to work, and exposures don't have to be strictly sequential or graduated. Varying contexts helps safety learning generalize, and continued practice makes it last.\n\nWhat to remember: after an exposure, the question is what the client learned."
+    },
+    "15": {
+      "title": "Recovery means learning safety strong enough to outweigh the old danger.",
+      "body": "This one idea sums up the module. Recovery from OCD means building safety learning strong enough to outweigh the old danger learning, which never fully disappears.\n\nRelapse happens when that safety learning weakens. Because safety learning fades without practice and stays tied to the setting where it was learned, a client who stops practicing, or who only practiced in one place, is more open to the old fear returning.\n\nThat is why ERP asks clients to repeat exposures, and to repeat them in varied settings, with different triggers and at different times. Each new context makes the safety learning more general and harder to lose.\n\nWhat to remember: repeated exposure in varied settings keeps safety learning strong."
+    }
+  },
+  "retrieval": {
+    "10": {
+      "stem": "A client checks the front door lock five times on some days, and on other days asks their partner, 'Did you see me lock it?' How should the clinician understand these two behaviors?",
+      "options": [
+        "As two unrelated problems that need separate treatment plans",
+        "As one compulsion in two forms, because both are meant to make sure nothing bad happens",
+        "As checking that needs treatment, while asking the partner is ordinary conversation",
+        "As a sign of good insight, because the client is asking for a second opinion"
+      ],
+      "answer": 1,
+      "rationale": "A compulsion has a form and an intent. Checking the lock and asking the partner look different but share an intent, so both belong in response prevention. Treating the question as ordinary conversation is how reassurance seeking gets missed."
+    },
+    "11": {
+      "stem": "A client says their washing 'works,' because they feel better right after. What part of the OCD cycle does this describe?",
+      "options": [
+        "A corrective experience that weakens the fear",
+        "Healthy coping that can stay in place during ERP",
+        "Negative reinforcement: the quick relief keeps the washing going and the fear untested",
+        "Safety learning from facing the trigger"
+      ],
+      "answer": 2,
+      "rationale": "The relief rewards the washing, so it repeats, and the client never tests what would happen without it. That is negative reinforcement. Calling it coping is the tempting mistake, because the relief is real, but it is exactly what maintains the cycle."
+    },
+    "12": {
+      "stem": "A client with harm fears agrees to cook with a sharp knife, but only while listening to a podcast so they 'don't have to think about it.' How should the clinician view this?",
+      "options": [
+        "As a full exposure, since the client is holding the knife",
+        "As distraction, which blocks safety learning, so coach the client to keep their attention on the trigger",
+        "As primary avoidance, the same as refusing to cook",
+        "As a coping tool worth keeping for harder exposures"
+      ],
+      "answer": 1,
+      "rationale": "The client is present with the trigger but their attention is elsewhere, which is distraction. It doesn't feed danger learning, but it blocks safety learning, so the exposure teaches little. Treating it as a full exposure is the common mistake."
+    },
+    "13": {
+      "stem": "A parent answers the same question, 'Are you sure the food isn't spoiled?', many times a day for their teenager. What is the most accurate view?",
+      "options": [
+        "It is harmless support that helps the teen get through meals",
+        "The parent should give more detailed answers so the teen is fully satisfied",
+        "The reassurance works like a compulsion, and the parent has become part of the ritual",
+        "It shows thought action fusion, so reassurance is the right response"
+      ],
+      "answer": 2,
+      "rationale": "Reassurance brings brief relief, teaches nothing new and leaves the teen needing more. Family members who answer become part of the ritual. Giving more detailed answers feels kind, but it feeds the same cycle."
+    },
+    "14": {
+      "stem": "A client's exposures go well in the clinic office, but they still avoid the same trigger at home. What does this module suggest?",
+      "options": [
+        "Safety learning is tied to the context where it was learned, so plan exposures in varied settings, including home",
+        "The exposures failed, so treatment should start over",
+        "The client needs a lower step on the hierarchy",
+        "Wait, because the learning from the office will spread on its own"
+      ],
+      "answer": 0,
+      "rationale": "Safety associations generalize slowly and stay tied to context, while danger associations generalize fast. Varying the setting helps the learning carry over. Waiting for it to spread on its own underestimates how context bound safety learning is."
+    },
+    "15": {
+      "stem": "Months after a good course of ERP, a client has stopped all practice and notices old rituals creeping back. What best explains this?",
+      "options": [
+        "ERP doesn't produce lasting change",
+        "The client was never really improved",
+        "The original fear memory was erased during treatment and has formed again",
+        "Safety learning fades without practice, so the old danger learning has gained ground again"
+      ],
+      "answer": 3,
+      "rationale": "Under inhibitory learning, the original fear memory remains and safety learning competes with it. Safety learning fades without practice, so relapse is a sign to restart practice. It doesn't mean the earlier gains weren't real."
+    }
+  },
+  "pretest": [
+    {
+      "stem": "A client hits a bump while driving, thinks 'I might have hit someone,' and drives back to check. Which part of this is the trigger?",
+      "options": [
+        "Driving back to check",
+        "The fear of having hurt someone",
+        "The bump in the road",
+        "The relief after checking"
+      ],
+      "answer": 2,
+      "rationale": "The trigger is the real stimulus, here the bump. The fear of having hurt someone is the core fear, and driving back is the compulsion's form. Separating these tells the clinician what to expose and what to block."
+    },
+    {
+      "stem": "Why do compulsions tend to grow over time, even when clients know they are excessive?",
+      "options": [
+        "Clients lack the willpower to stop them",
+        "The quick relief they bring rewards them, and the feared outcome never gets tested",
+        "Compulsions are habits with no connection to fear",
+        "Clients slowly stop believing the compulsions help"
+      ],
+      "answer": 1,
+      "rationale": "Negative reinforcement drives the cycle: relief follows the compulsion, so it repeats. Because the client always does it, they never find out what would happen without it. Willpower explanations miss this mechanism and tend to leave clients feeling blamed."
+    },
+    {
+      "stem": "Which of these does the most to keep a fear alive?",
+      "options": [
+        "Going to a feared place with attention on something else",
+        "Going to a feared place and noticing what happens",
+        "Going to a feared place for a short visit without any rituals",
+        "Bringing hand wipes 'just in case' when going to a feared place"
+      ],
+      "answer": 3,
+      "rationale": "Bringing wipes just in case is secondary avoidance. It blocks safety learning and feeds danger learning, because any good outcome gets credited to the wipes. Distraction blocks safety learning without feeding danger, and the other two are exposures."
+    },
+    {
+      "stem": "A client asks their therapist once per session, 'Is this thought normal?' How should the therapist think about answering?",
+      "options": [
+        "Answering once a session is fine because it is limited",
+        "Answering in detail will help the client stop needing to ask",
+        "Answering works like a compulsion and keeps the doubt going, even once a session",
+        "Answering builds the trust needed before ERP can start"
+      ],
+      "answer": 2,
+      "rationale": "Reassurance works like any compulsion: brief relief, no new learning, a growing need for more. A therapist can become part of the ritual just as family members can. Detailed answers usually lead to more questions."
+    },
+    {
+      "stem": "Under the inhibitory learning model, what happens to the original fear memory during successful ERP?",
+      "options": [
+        "It is erased",
+        "It remains, and a competing safety memory is built",
+        "It is replaced by a calm memory that lasts forever",
+        "It weakens because the client stays calm during exposures"
+      ],
+      "answer": 1,
+      "rationale": "The original fear memory remains, and treatment builds safety learning strong enough to inhibit it. That is why practice matters after treatment ends. Calm during exposures isn't required for the safety learning to form."
+    }
+  ],
+  "checkpoint": [
+    {
+      "stem": "A client with scrupulosity silently repeats a prayer whenever a blasphemous image comes to mind. What are the compulsion's form and intent?",
+      "options": [
+        "Form: mental praying. Intent: to prevent or undo the feared consequence of the image",
+        "Form: the blasphemous image. Intent: to feel closer to their faith",
+        "Form: behavioral checking. Intent: to get attention from others",
+        "There is no compulsion, because nothing can be seen"
+      ],
+      "answer": 0,
+      "rationale": "Mental acts like praying, counting or replacing a thought are compulsions when they are done to prevent or undo a feared outcome. The image is the trigger. Missing a ritual because it is silent is one of the most common errors in assessment."
+    },
+    {
+      "stem": "A client says, 'When I see a kitchen knife, I picture stabbing my partner, and then I'm sure I'm a dangerous person.' What are the trigger and the core fear?",
+      "options": [
+        "Trigger: the partner. Core fear: knives",
+        "Trigger: the knife and the intrusive image. Core fear: that they are dangerous and might act on it",
+        "Trigger: feeling sure. Core fear: picturing things",
+        "Trigger: being a dangerous person. Core fear: the kitchen"
+      ],
+      "answer": 1,
+      "rationale": "Triggers can be external, like the knife, or internal, like the intrusive image. The core fear is the imagined consequence, here being dangerous. Getting these right tells the clinician what to expose the client to and what the exposure tests."
+    },
+    {
+      "stem": "A client's spouse checks the locks every night so the client can sleep. Where does this fit in the OCD cycle?",
+      "options": [
+        "It is a corrective experience",
+        "It is exposure by proxy",
+        "It is family accommodation, which keeps the misappraisal from being tested",
+        "It is healthy support to keep in place during ERP"
+      ],
+      "answer": 2,
+      "rationale": "Family accommodation is one of the environmental factors that feed the cycle. When the spouse checks, the client never tests what happens without checking. Calling it support is understandable, but it works as part of the ritual."
+    },
+    {
+      "stem": "A client rereads an email ten times before sending it and feels relieved. The next week they reread it twelve times. Which explanation fits the cycle?",
+      "options": [
+        "Relief rewards the rereading, so the fear of a mistake is never tested and danger learning grows",
+        "The client is getting more careful, which will help them at work",
+        "Rereading is giving the client a corrective experience",
+        "The fear is resolving, because each email turned out fine"
+      ],
+      "answer": 0,
+      "rationale": "Negative reinforcement explains why the ritual grows: relief follows rereading, so it repeats and expands. Each good outcome is credited to the rereading, so the fear stays untested. That is why the emails turning out fine hasn't helped."
+    },
+    {
+      "stem": "During an exposure, a client touches a toilet seat and then starts counting ceiling tiles 'to get through it.' What should the clinician do?",
+      "options": [
+        "Let the counting continue, since it is a healthy coping skill",
+        "Consider the exposure complete, since the seat was touched",
+        "End the exposure, because the client is struggling",
+        "Ask what the counting is for, since it may be distraction or a mental ritual, and coach the client to stay with the trigger"
+      ],
+      "answer": 3,
+      "rationale": "Counting could be distraction, which blocks safety learning, or a mental ritual, which also feeds danger learning. Either way it keeps the exposure from doing its job. Ending the exposure because the client is struggling would teach that distress has to be escaped."
+    },
+    {
+      "stem": "A client agrees to ride an elevator only if they keep their sister on the phone the whole time. What is this?",
+      "options": [
+        "Exposure",
+        "Secondary avoidance, which blocks safety learning and feeds danger learning",
+        "Primary avoidance",
+        "Distraction, which has no effect on learning"
+      ],
+      "answer": 1,
+      "rationale": "The client goes, but with a protective condition attached. That is secondary avoidance. If nothing bad happens, the client credits the phone call, so the fear is strengthened rather than tested."
+    },
+    {
+      "stem": "Which statement about distraction during exposure is accurate?",
+      "options": [
+        "It is the ideal way to do exposure",
+        "It feeds danger learning as much as avoidance does",
+        "It is needed for difficult exposures",
+        "It blocks safety learning, though it doesn't feed danger learning"
+      ],
+      "answer": 3,
+      "rationale": "Distraction sits in the middle of the four ways of meeting a trigger. The client is present but not fully engaged, so little safety learning happens. It is less harmful than avoidance and still keeps the exposure from working."
+    },
+    {
+      "stem": "Midway through an exposure, a client asks, 'Just tell me honestly, is there any chance I caught something from that?' What should the clinician do?",
+      "options": [
+        "Explain how low the actual risk is so the client can relax",
+        "Say 'No chance at all' this one time to keep the exposure going",
+        "Decline to answer the doubt, name the question as reassurance seeking, and encourage the client to stay with not knowing",
+        "Suggest a medical test afterward to settle the question"
+      ],
+      "answer": 2,
+      "rationale": "The question asks the clinician to settle the doubt, which is reassurance. Quoting the risk, answering once or arranging a test all do the ritual's work for the client. Declining kindly lets the client learn they can live with not knowing."
+    },
+    {
+      "stem": "A client's distress rating stayed at 8 for a whole exposure, and the intern worries the session failed. What is the best supervisory response?",
+      "options": [
+        "Agree, and repeat the same exposure until the rating is under 4",
+        "Ask what the client learned, because distress doesn't have to drop for an exposure to work",
+        "Switch to an easier exposure so the client can feel successful",
+        "Teach relaxation before the next exposure"
+      ],
+      "answer": 1,
+      "rationale": "Under inhibitory learning, success is measured by what the client learned. A client who stayed with high distress without a ritual may have learned that it was bearable or that the feared outcome didn't happen. Using a rating as the endpoint judges exposures by a number instead of by learning."
+    },
+    {
+      "stem": "Why does this program vary the settings where exposures happen?",
+      "options": [
+        "Safety learning stays tied to the context where it is learned, so variety helps it generalize",
+        "To keep sessions interesting for the client",
+        "Because danger learning only happens in one setting",
+        "To make each exposure easier"
+      ],
+      "answer": 0,
+      "rationale": "Safety associations generalize slowly and are context bound, while danger associations generalize fast. Varying settings, triggers and times helps the safety learning hold up wherever the client goes."
+    }
+  ],
+  "explain_why": [
+    {
+      "prompt": "Explain why reassurance seeking is treated as a compulsion in ERP, even when it looks like an ordinary question.",
+      "model_answer": "Reassurance has the same intent as other compulsions: to settle the doubt, or to make sure the bad thing didn't or won't happen. It brings brief relief, so asking gets reinforced and the client asks again. Because someone else settles the doubt, the client never learns that they can live with not knowing, and the need for reassurance grows. When family members or the therapist answer, they become part of the ritual. That is why ERP includes reassurance seeking in response prevention.",
+      "key_points": [
+        "Its intent is to settle the doubt or prevent the feared outcome",
+        "Brief relief reinforces asking again",
+        "It blocks learning that uncertainty can be lived with",
+        "People who answer become part of the ritual"
+      ],
+      "misconceptions": [
+        "Reassurance is fine as long as the answer is true",
+        "Only visible, behavioral rituals count as compulsions"
+      ]
+    },
+    {
+      "prompt": "Explain why distraction during an exposure is a problem, even though it doesn't feed danger learning the way avoidance does.",
+      "model_answer": "When a client is present with the trigger but their attention is somewhere else, they aren't really meeting the trigger. Safety learning needs the client to experience the trigger and notice what actually happens, or that they can stand the distress. Distraction blocks that learning, so the exposure teaches little even if the client stayed in the situation. It does less harm than avoidance because it doesn't strengthen danger learning, but it wastes the exposure. The clinician coaches the client to keep their attention on the trigger.",
+      "key_points": [
+        "Distraction keeps the client from fully experiencing the trigger",
+        "It blocks safety learning",
+        "Unlike avoidance, it doesn't feed danger learning",
+        "The clinician coaches attention back to the trigger"
+      ],
+      "misconceptions": [
+        "Distraction is a good way to get through hard exposures",
+        "If the client stayed in the situation, the exposure worked"
+      ]
+    },
+    {
+      "prompt": "Explain why, under the inhibitory learning model, relapse can happen even after a client has done well in ERP.",
+      "model_answer": "Inhibitory learning holds that the original fear memory isn't erased. Treatment builds a competing safety memory that has to be strong enough to inhibit the danger learning. Danger associations generalize fast and persist without reinforcement, while safety associations stay tied to the context where they were learned and fade without practice. If practice stops, or the client only practiced in a few settings, the safety learning weakens and the old danger learning can take over again. Repeated exposure in varied settings keeps the safety learning strong.",
+      "key_points": [
+        "The original fear memory remains",
+        "Safety learning competes with danger learning",
+        "Safety learning fades without practice and is tied to context",
+        "Continued practice in varied settings protects against relapse"
+      ],
+      "misconceptions": [
+        "Successful ERP erases the fear for good",
+        "Relapse means the treatment didn't work"
+      ]
+    }
+  ]
+}

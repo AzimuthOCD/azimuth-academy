@@ -1,0 +1,557 @@
+{
+  "module": 3,
+  "version": "2026-12-14",
+  "chunks": {
+    "17": {
+      "title": "Rule out what only looks like OCD",
+      "body": "Before planning ERP, make sure the problem is OCD. Several things can look like obsessions without being them: worry about real life problems, depressive rumination, preoccupation with a person or stalking, and beliefs held so firmly that the question becomes poor insight or psychosis. Several behaviors can look like compulsions too: tics, addictive or impulsive behavior, and OCPD traits that the person values.\n\nAlso keep in mind the OCD and related disorders as DSM-5 groups them: OCD, body dysmorphic disorder, hoarding disorder, trichotillomania and excoriation, along with presentations that are substance or medically induced. Under DSM-5 a client no longer has to recognize the obsessions or compulsions as excessive. Insight is specified as good or fair, poor, or absent with delusional beliefs.\n\nWhat to remember: rule out the lookalikes before calling something OCD, and note the client's level of insight."
+    },
+    "18": {
+      "title": "Measure at intake and through treatment",
+      "body": "Measure at intake and keep measuring through treatment. The Y-BOCS (the CY-BOCS for children, and their second editions) is clinician rated and gives a severity score and a symptom checklist. The OCI-R and the DOCS are self report measures that look at OCD symptoms by dimension. The PHQ-9 and GAD-7 screen for depression and anxiety alongside the OCD. SUDS ratings, on a 0 to 10 or 0 to 100 scale, track moment to moment distress. Pick one name and one scale and keep them consistent.\n\nTo judge progress on the Y-BOCS, use these benchmarks. A drop of 35 percent or more from baseline is a response. A drop of 25 to 35 percent is a partial response. Under 25 percent is nonresponse. A response also needs a clinical global impression of much or very much improved.\n\nWhat to remember: response means a Y-BOCS drop of at least 35 percent plus a global impression of much improved."
+    },
+    "19": {
+      "title": "Check for other conditions and suicide risk at intake",
+      "body": "Most clients with OCD have more going on than OCD, so every intake screens for other conditions. Over a lifetime, major depression shows up in 60 percent or more. Social anxiety and specific phobia each affect roughly 35 to 45 percent, alcohol use disorder about 25 to 35 percent, PTSD and panic disorder about 15 to 25 percent, and ADHD about 15 to 20 percent. Watch as well for tics, eating disorders, body dysmorphic disorder and psychosis.\n\nSuicide risk in OCD is real and easy to overlook. About 36 percent of people with OCD have had suicidal thoughts at some point, and 10 to 16 percent have them now. Between 11 and 15 percent have made an attempt. Even after accounting for other conditions, people with OCD die by suicide at three to four times the expected rate.\n\nWhat to remember: ask every client about suicide directly, and write down what you asked and what they said."
+    },
+    "20": {
+      "title": "Four questions drive the assessment",
+      "body": "A cognitive behavioral assessment of OCD is organized around four questions. First, what sets off the obsession? Look for outside triggers, like objects or tasks, and inner ones, like thoughts or images. Second, what is the core fear? Get it stated as a feared consequence that ERP can test. Third, how does the client neutralize it? Ask about rituals the client does openly and ones they hide, including mental rituals, along with reassurance seeking and avoidance. Fourth, what could get in the way of treatment? Consider how much insight the client has, their motivation and readiness, other conditions, and accommodation by family.\n\nAfter the four questions, do a functional analysis. For each behavior, ask what it does for the client, whatever form it takes. Two behaviors that look nothing alike can serve the same purpose.\n\nWhat to remember: triggers, core fear, neutralizing and obstacles, then the job each behavior does."
+    },
+    "21": {
+      "title": "The case formulation template",
+      "body": "The case formulation puts the assessment into one sentence that tells you how to run ERP. It has three parts. The first names the obsessional trigger, which tells you what the client will be exposed to. The second names the compulsion that neutralizes it, which tells you what to block during exposure. The third names the catastrophe the client expects. That is the core fear, which ERP will put to the test.\n\nWritten out, the template reads: If I am exposed to [trigger] and do not neutralize it by [compulsion], then [catastrophe]. For a client with contamination fears, that might be: if I touch a public door handle and do not wash, I will get seriously ill.\n\nWhat to remember: trigger, compulsion and catastrophe tell you what to expose, what to block and what belief you are testing."
+    },
+    "22": {
+      "title": "Shaping a core fear you can work with",
+      "body": "A core fear is usable when it does real work in treatment. It should account for what the client does and avoids, give the exposures one theme, and make clear what the client needs to learn. Experience should be able to prove it wrong, and it should show both client and therapist what to do in ERP.\n\nFirst answers often need more work. Some name no fear ('it just feels off'). Some sound like an ordinary wish ('I don't want to hurt anyone'). Some are too far off ('I'll be like this forever'), too vague ('something terrible will happen') or impossible to check ('I'll be damned'). Some don't fit the behavior, like a client who fears getting sick but won't see a doctor.\n\nA client's own explanation may not be what drives their avoidance. The therapist helps put the fear into words that explain the avoidance and name what needs to be learned.\n\nWhat to remember: keep working until the core fear explains the behavior and can be tested."
+    },
+    "23": {
+      "title": "Three categories of core fear",
+      "body": "Core fears fall into three categories, and the category tells you what an exposure is really testing.\n\nIn the first, the client fears a specific catastrophe in the near term, and ERP can clearly show whether it happens. Contamination fears are the usual example: 'I'll get sick.' Here the exposure tests the event itself.\n\nIn the second, the feared outcome is something ERP can't clearly prove wrong, so what the client really fears is being unable to bear the uncertainty. This is common with harm, checking and scrupulosity fears. The exposure tests whether the client can tolerate the uncertainty.\n\nIn the third, the client reports no feared outcome. The threat is the feeling itself, such as disgust or a sense that things aren't just right, common with symmetry concerns. The exposure tests whether the client can tolerate the feeling.\n\nWhat to remember: name the category so you know whether you're testing the event, tolerance of uncertainty or tolerance of the feeling."
+    }
+  },
+  "retrieval": {
+    "17": {
+      "stem": "A client spends hours each night going over a real disagreement with a coworker and what they should have said. What should the intern consider first?",
+      "options": [
+        "Start ERP for mental checking",
+        "Whether this is worry or rumination about a real problem rather than an obsession",
+        "Diagnose OCPD, since the client is focused on doing things right",
+        "Treat it as a covert ritual and add it to response prevention"
+      ],
+      "answer": 1,
+      "rationale": "Worry about real life problems and depressive rumination can look like obsessions. Jumping straight to ERP is the tempting mistake, but the intern first rules out the lookalikes. OCPD traits are valued by the person, which doesn't fit this picture."
+    },
+    "18": {
+      "stem": "A client's Y-BOCS went from 28 at intake to 20 after twelve sessions, and they describe themselves as somewhat better. How should the intern describe this?",
+      "options": [
+        "Response",
+        "Partial response, because the drop is between 25 and 35 percent",
+        "Nonresponse",
+        "Remission"
+      ],
+      "answer": 1,
+      "rationale": "A drop from 28 to 20 is about 29 percent, which falls in the partial response band of 25 to 35 percent. A response needs 35 percent or more plus a global impression of much or very much improved. Calling any improvement a response overstates progress."
+    },
+    "19": {
+      "stem": "At intake, a client with OCD mentions feeling 'pretty hopeless lately.' What should the intern do?",
+      "options": [
+        "Avoid asking about suicide so as not to put the idea in their head",
+        "Make a note and wait to see whether it comes up again",
+        "Reassure the client that ERP will take care of the hopelessness",
+        "Ask directly about suicidal thoughts and past attempts, and document it"
+      ],
+      "answer": 3,
+      "rationale": "Suicidal thoughts and attempts are common in OCD, and the risk of death by suicide is several times higher than expected. Asking directly and documenting it is the standard at every intake. Waiting or avoiding the question leaves real risk unassessed."
+    },
+    "20": {
+      "stem": "During assessment, a client describes washing after touching anything that came in the mail. What should the intern ask about next to complete the picture?",
+      "options": [
+        "Only how long each washing episode takes",
+        "Where the fear first began in childhood",
+        "How else the client neutralizes the fear, including mental rituals, reassurance seeking and avoidance",
+        "Whether the client has tried relaxation"
+      ],
+      "answer": 2,
+      "rationale": "The assessment asks how the client neutralizes the fear in every form, open or hidden. Stopping at the visible ritual is the common mistake, and it leaves mental rituals, reassurance and avoidance out of the plan."
+    },
+    "21": {
+      "stem": "A client fears that if they don't check the stove repeatedly, the house will burn down. In the formulation, what does 'checking the stove' tell the clinician?",
+      "options": [
+        "What to block during exposure",
+        "What to expose the client to",
+        "The belief ERP will test",
+        "How severe the OCD is"
+      ],
+      "answer": 0,
+      "rationale": "The compulsion part of the formulation tells the clinician what to block. The trigger names the exposure target, and the catastrophe (the house burning down) is the belief being tested."
+    },
+    "22": {
+      "stem": "Asked what they fear, a client with washing rituals says, 'Something bad will happen.' What should the intern do?",
+      "options": [
+        "Write that down as the core fear and move on",
+        "Tell the client that nothing bad will happen",
+        "Skip the core fear and go straight to exposures",
+        "Keep exploring until the fear is specific enough to explain the washing and be tested"
+      ],
+      "answer": 3,
+      "rationale": "A vague fear can't give ERP a theme or say what the client needs to learn. The therapist helps shape it into a fear that explains the behavior and can be tested. Telling the client nothing bad will happen is reassurance."
+    },
+    "23": {
+      "stem": "A client arranges items on their desk until it feels 'just right' and reports no feared outcome. What is an exposure for this client mainly testing?",
+      "options": [
+        "Whether a catastrophe will happen",
+        "Whether the client can tolerate the not just right feeling",
+        "Whether the client's memory can be trusted",
+        "Whether the client can get rid of the feeling"
+      ],
+      "answer": 1,
+      "rationale": "When no feared outcome is reported and the feeling is the threat, the exposure tests tolerance of the feeling. Looking for a hidden catastrophe, or aiming to make the feeling go away, misreads what this client needs to learn."
+    }
+  },
+  "pretest": [
+    {
+      "stem": "Which of these is least likely to be an OCD compulsion?",
+      "options": [
+        "Rechecking a door lock",
+        "A sudden, repetitive movement the person doesn't do to prevent anything, like a tic",
+        "Silently repeating a phrase",
+        "Asking a partner the same question many times"
+      ],
+      "answer": 1,
+      "rationale": "Tics can look like compulsions but aren't done to prevent a feared outcome or get reassurance. Silent phrases and repeated questions are easy to overlook, but they often are compulsions."
+    },
+    {
+      "stem": "By how much does a client's Y-BOCS score need to fall to count as a treatment response?",
+      "options": [
+        "About 10 percent",
+        "35 percent or more, with a global impression of much improved",
+        "50 percent or more",
+        "All the way to zero"
+      ],
+      "answer": 1,
+      "rationale": "A 35 percent or greater drop, plus a clinical global impression of much or very much improved, is a response. A drop of 25 to 35 percent is a partial response."
+    },
+    {
+      "stem": "How should an intern handle suicide risk with a new OCD client?",
+      "options": [
+        "Ask only if the client brings it up",
+        "Skip it, since suicide risk in OCD is low",
+        "Ask directly at intake and document it",
+        "Leave it for the prescriber"
+      ],
+      "answer": 2,
+      "rationale": "People with OCD die by suicide at three to four times the expected rate, even after adjusting for other conditions. Many people assume the risk is low, which is why this is screened at every intake."
+    },
+    {
+      "stem": "In the case formulation, what does the 'catastrophe' tell the clinician?",
+      "options": [
+        "What to expose the client to",
+        "What to block during exposure",
+        "How severe the OCD is",
+        "The belief ERP will test"
+      ],
+      "answer": 3,
+      "rationale": "The catastrophe is the core fear, which ERP puts to the test. The trigger says what to expose, and the compulsion says what to block."
+    },
+    {
+      "stem": "A client with harm fears can never be shown for certain that they won't hurt anyone. What is an exposure for them mainly testing?",
+      "options": [
+        "Whether they will hurt someone",
+        "Whether their thoughts are true",
+        "Whether they can tolerate not knowing for sure",
+        "Whether they can stop the thoughts"
+      ],
+      "answer": 2,
+      "rationale": "Some fears can't be clearly disproved. For those, what the client really fears is being unable to stand the uncertainty, so the exposure tests tolerance of uncertainty. Trying to prove the client safe turns into reassurance."
+    }
+  ],
+  "checkpoint": [
+    {
+      "stem": "A client keeps their desk perfectly organized, says it makes them efficient, and is proud of it. They feel no distress about it. What does this most suggest?",
+      "options": [
+        "An ordering compulsion that needs ERP",
+        "An OCPD trait the person values, one of the lookalikes for compulsions",
+        "Hoarding disorder",
+        "A tic"
+      ],
+      "answer": 1,
+      "rationale": "OCPD traits the person values can look like compulsions. Here there is no feared outcome and no distress driving the behavior. Planning ERP for it would treat a lookalike as OCD."
+    },
+    {
+      "stem": "A client is completely certain their intrusive thoughts are being sent by a neighbor's radio. What should the intern consider before planning ERP?",
+      "options": [
+        "Whether this reflects poor insight or psychosis, and consult before going further",
+        "Start ERP right away, because the thoughts are intrusive",
+        "Treat the belief as a tic",
+        "Reassure the client that the radio can't send thoughts"
+      ],
+      "answer": 0,
+      "rationale": "Distinguishing poor insight from psychosis is part of differential diagnosis. A belief held with full certainty about an outside source needs careful assessment before ERP. Reassuring the client doesn't assess anything."
+    },
+    {
+      "stem": "A client's Y-BOCS was 30 at intake and is 18 now, and the clinician rates them much improved. How is this classified?",
+      "options": [
+        "Partial response",
+        "Nonresponse",
+        "Response",
+        "It can't be classified without the OCI-R"
+      ],
+      "answer": 2,
+      "rationale": "A drop from 30 to 18 is 40 percent, above the 35 percent mark, and the global impression is much improved, so this is a response. The OCI-R is a useful self report but isn't required for the benchmark."
+    },
+    {
+      "stem": "An intern uses a 0 to 10 SUDS scale in one session, a 0 to 100 scale in the next, and calls it 'fear level' the week after. What is the problem?",
+      "options": [
+        "There is no problem, since any distress scale works",
+        "SUDS should only be used at intake",
+        "SUDS should keep one name and one scale so ratings stay comparable",
+        "The Y-BOCS should replace SUDS in every session"
+      ],
+      "answer": 2,
+      "rationale": "SUDS tracks moment to moment distress and only means something if the name and scale stay the same. Switching scales makes ratings impossible to compare across sessions."
+    },
+    {
+      "stem": "Which statement about comorbidity in OCD fits this module?",
+      "options": [
+        "Comorbidity is rare in OCD",
+        "Only other anxiety disorders need screening",
+        "Comorbidity only matters if the client brings it up",
+        "Lifetime major depression is present in most clients, so screening for it at intake is standard"
+      ],
+      "answer": 3,
+      "rationale": "Major depression appears in 60 percent or more of people with OCD over a lifetime, and many other conditions are common. Screening at every intake catches what the client may not mention."
+    },
+    {
+      "stem": "A client with harm OCD mentions sometimes thinking they'd be 'better off dead.' The intern wonders whether this is just another obsession. What should the intern do?",
+      "options": [
+        "Assess suicide risk directly and document it, rather than assuming it is an obsession",
+        "Treat it as a harm obsession and include it in exposures",
+        "Reassure the client that they would never act on it",
+        "Leave it alone so as not to feed the obsession"
+      ],
+      "answer": 0,
+      "rationale": "Suicide risk in OCD is elevated and has to be assessed directly. Assuming a statement like this is an obsession, or reassuring the client, can miss real risk."
+    },
+    {
+      "stem": "A client says, 'When I leave the house, I check every outlet. If I didn't, a fire would start and it would be my fault.' Which formulation fits?",
+      "options": [
+        "If I check the outlets, then I feel better",
+        "If I leave the house and do not neutralize it by checking the outlets, then a fire will start and it will be my fault",
+        "If a fire starts, then I will check the outlets",
+        "If I feel anxious, then I leave the house"
+      ],
+      "answer": 1,
+      "rationale": "The template names the trigger (leaving the house), the compulsion (checking the outlets) and the catastrophe (a fire that is the client's fault). The other options either leave out the feared outcome or mix up the parts."
+    },
+    {
+      "stem": "A formulation reads: 'If I hear a news story about a crime and do not mentally review my day, then I will find out I did something terrible.' What should response prevention target?",
+      "options": [
+        "Hearing news stories",
+        "The belief about having done something terrible",
+        "Watching the news less often",
+        "The mental reviewing of the day"
+      ],
+      "answer": 3,
+      "rationale": "The compulsion part of the formulation says what to block, and here it is a mental ritual. News stories are the trigger, so cutting back on the news would be avoidance. The belief is what the exposure tests."
+    },
+    {
+      "stem": "A client says their core fear is, 'I'll go to hell if I have a blasphemous thought.' Why is this hard to use as stated?",
+      "options": [
+        "It is too specific",
+        "It sounds like an ordinary wish",
+        "Experience can't test it, so the intern helps the client find a fear ERP can address, such as being unable to bear not knowing",
+        "It doesn't explain any avoidance"
+      ],
+      "answer": 2,
+      "rationale": "A usable core fear is one experience could prove wrong. Fears like this fall in the uncertainty category, where the exposure tests whether the client can tolerate not knowing."
+    },
+    {
+      "stem": "A client says, 'If I handle raw chicken without washing my hands, I'll have food poisoning by tonight.' Which core fear category is this, and what does the exposure test?",
+      "options": [
+        "A specific, near term catastrophe; the exposure tests whether the event happens",
+        "The distress of uncertainty; the exposure tests tolerance of not knowing",
+        "A repellent feeling; the exposure tests tolerance of disgust",
+        "None of the categories applies"
+      ],
+      "answer": 0,
+      "rationale": "This fear is specific and near term, so ERP can clearly show whether it happens. The client compares what happened with what they predicted. Treating it as an uncertainty fear would miss a clear test."
+    }
+  ],
+  "explain_why": [
+    {
+      "prompt": "Explain why the clinician writes out a full case formulation before designing exposures.",
+      "model_answer": "The formulation turns the assessment into a plan. The trigger tells the clinician what the client should be exposed to, the compulsion tells them what to block during exposure, and the catastrophe names the core fear that ERP is there to test. Without it, exposures can miss the point: the client might face a trigger that doesn't touch the feared outcome, or keep doing a ritual nobody named. A clear formulation also lets client and therapist agree on what each exposure is meant to teach.",
+      "key_points": [
+        "The trigger shows what to expose the client to",
+        "The compulsion shows what to block",
+        "The catastrophe names the belief being tested",
+        "Without it, exposures can miss the feared outcome or leave rituals in place"
+      ],
+      "misconceptions": [
+        "The formulation is paperwork for the chart",
+        "Any exposure to something scary will work"
+      ]
+    },
+    {
+      "prompt": "Explain why the clinician needs to know which of the three core fear categories a client's fear falls in.",
+      "model_answer": "The category tells the clinician what an exposure is actually testing. If the fear is a specific, near term catastrophe, like getting sick, the exposure tests whether the event happens. If the fear can't be clearly disproved, as with many harm, checking and scrupulosity fears, the exposure tests whether the client can tolerate not knowing. If the client reports no feared outcome and the threat is a feeling, like disgust or things not feeling just right, the exposure tests whether they can tolerate the feeling. Knowing the category keeps the clinician from trying to prove what can't be proved, which turns into reassurance.",
+      "key_points": [
+        "The category says what the exposure is testing",
+        "Near term catastrophe: test whether the event happens",
+        "Can't be disproved: test tolerance of uncertainty",
+        "Feeling as the threat: test tolerance of the feeling"
+      ],
+      "misconceptions": [
+        "Every core fear can be disproved with enough evidence",
+        "The category only matters for diagnosis"
+      ]
+    },
+    {
+      "prompt": "Explain why an intern screens every OCD client for suicide risk at intake, even when the presenting problem seems mild.",
+      "model_answer": "Suicide risk in OCD is higher than many clinicians expect. About a third of people with OCD have had suicidal thoughts at some point, a smaller share have them now, and a meaningful minority have made an attempt. People with OCD die by suicide at three to four times the expected rate, even after accounting for other conditions. Depression is also very common alongside OCD. So the intern asks directly at every intake and documents it, instead of waiting for the client to raise it.",
+      "key_points": [
+        "Suicidal thoughts and attempts are common in OCD",
+        "The risk of death by suicide is elevated even after adjusting for comorbidity",
+        "Depression frequently occurs alongside OCD",
+        "Ask directly and document it"
+      ],
+      "misconceptions": [
+        "Asking about suicide puts the idea in the client's head",
+        "Suicide risk only matters if the client seems depressed"
+      ]
+    }
+  ],
+  "worked_example": [
+    {
+      "title": "Formulating contamination fears",
+      "skill": "formulation",
+      "case": "A woman in her thirties washes her hands for several minutes after touching anything in public, such as door handles, shopping carts or bus railings. She carries sanitizer and often asks her partner whether she 'got it all off.' She says that if she skipped washing, she would catch a serious illness and end up in the hospital within days. She avoids public restrooms completely.",
+      "steps": [
+        { "label": "Name the trigger", "text": "Public surfaces other people have touched: door handles, carts, railings and restrooms. These are what she will be exposed to." },
+        { "label": "Name the compulsion", "text": "Long hand washing, sanitizing, asking her partner whether she got it all off, and avoiding restrooms. The question to her partner counts, because its intent is the same as the washing: making sure she won't get sick." },
+        { "label": "Name the catastrophe", "text": "She will catch a serious illness and end up in the hospital within days. This is specific and near term, so experience can test it." },
+        { "label": "Write the formulation", "text": "If I touch a public surface and do not neutralize it by washing, sanitizing or asking my partner, then I will catch a serious illness and end up in the hospital within days." },
+        { "label": "Name the core fear category", "text": "A specific, near term catastrophe. Her exposures test whether the event happens, so she can compare what happens with what she predicted." }
+      ],
+      "fade": 0,
+      "blanks": [],
+      "takeaway": "The formulation tells you what to expose, what to block and what belief each exposure tests."
+    },
+    {
+      "title": "Formulating a checking fear that can't be disproved",
+      "skill": "formulation",
+      "case": "A man in his forties drives back along his route whenever he feels a bump, to check that he didn't hit a pedestrian. Afterward he replays the drive in his head for hours and searches the news for accidents. He says he can never be sure he didn't hurt someone, and that not knowing feels unbearable. He has started avoiding driving at night.",
+      "steps": [
+        { "label": "Name the trigger", "text": "Bumps or unexpected sounds while driving, especially at night. These are what he will be exposed to." },
+        { "label": "Name the compulsion", "text": "Driving back to check, mentally replaying the drive, searching the news for accidents, and avoiding night driving. The replaying is a mental ritual and is easy to miss." },
+        { "label": "Name the catastrophe", "text": "That he hit someone without knowing it. ERP can't clearly prove this never happened, and he says the not knowing itself feels unbearable." },
+        { "label": "Write the formulation", "text": "If I feel a bump while driving and do not neutralize it by checking, replaying the drive or searching the news, then I will have hurt someone without knowing, and the uncertainty will be unbearable." },
+        { "label": "Name the core fear category", "text": "The distress of uncertainty. His exposures test whether he can tolerate not knowing for sure, instead of trying to prove he didn't hit anyone." }
+      ],
+      "fade": 1,
+      "blanks": [1, 3],
+      "takeaway": "When a fear can't be disproved, the formulation points the exposure at tolerating uncertainty."
+    },
+    {
+      "title": "Formulating a just right presentation",
+      "skill": "formulation",
+      "case": "A high school student rewrites class notes until the letters look even and rereads each line until it feels right. Homework that should take an hour takes four. Asked what would happen if they stopped, the student says nothing bad would happen, it would just feel wrong and they couldn't stand it. They avoid writing by hand whenever they can.",
+      "steps": [
+        { "label": "Name the trigger", "text": "Handwriting that looks uneven, and lines that don't feel right when read. These are what the student will be exposed to." },
+        { "label": "Name the compulsion", "text": "Rewriting, rereading until it feels right, and avoiding handwriting. Avoidance belongs here too, because it keeps the trigger from ever being faced." },
+        { "label": "Name the catastrophe", "text": "There is no feared event. The threat is the not just right feeling itself, and the belief that it would be unbearable." },
+        { "label": "Write the formulation", "text": "If I see uneven writing and do not neutralize it by rewriting or rereading, then the wrong feeling will be unbearable." },
+        { "label": "Name the core fear category", "text": "A repellent feeling. The student's exposures test whether they can tolerate the not just right feeling without fixing it." }
+      ],
+      "fade": 2,
+      "blanks": [1, 2, 3, 4],
+      "takeaway": "When there is no feared event, the formulation names the feeling as the threat, and exposure tests tolerance of it."
+    },
+    {
+      "title": "Functional analysis of a mental ritual",
+      "skill": "functional_analysis",
+      "case": "A man in his twenties has sudden blasphemous images during worship. Each time, he silently repeats a specific prayer until it feels said correctly, and afterward he asks a religious leader whether he has sinned. Lately he has started skipping services.",
+      "steps": [
+        { "label": "What triggers it", "text": "A blasphemous image during worship, and sometimes simply entering the building. The trigger is both internal (the image) and external (the setting)." },
+        { "label": "What he fears would happen without it", "text": "That the image means he has sinned and will be punished. He can't be sure either way, and the doubt feels unbearable." },
+        { "label": "What the ritual does in the moment", "text": "Repeating the prayer, and asking whether he sinned, bring quick relief and a sense that the sin is undone. Skipping services keeps the image from coming up at all." },
+        { "label": "How it keeps the fear going", "text": "Because relief follows the prayer, he prays again next time. He never learns that he can have the image, not pray, and live with the uncertainty. Each ritual confirms that the image was dangerous, and the need for rituals grows." }
+      ],
+      "fade": 0,
+      "blanks": [],
+      "takeaway": "A functional analysis looks past the form of a behavior to the job it does."
+    },
+    {
+      "title": "Functional analysis of relationship checking",
+      "skill": "functional_analysis",
+      "case": "A woman in her thirties doubts whether she truly loves her partner. Several times a day she compares her feelings with how she felt early in the relationship, searches online for signs of real love, and asks friends whether her relationship seems right. She avoids romantic movies because they set off the doubt.",
+      "steps": [
+        { "label": "What triggers it", "text": "Moments of feeling neutral toward her partner, romantic scenes, and seeing other couples." },
+        { "label": "What she fears would happen without it", "text": "That she doesn't really love her partner and is living a lie, and that she will never be sure." },
+        { "label": "What the ritual does in the moment", "text": "Comparing feelings, searching online and asking friends each give a brief sense of having settled the question. Avoiding movies keeps the doubt from showing up." },
+        { "label": "How it keeps the fear going", "text": "The relief is short, and each check makes the question seem more important to answer. She never learns she can feel uncertain about the relationship and still live her life. Friends who answer become part of the ritual." }
+      ],
+      "fade": 1,
+      "blanks": [1, 3],
+      "takeaway": "Checking feelings and asking others are rituals when their job is to settle the doubt."
+    },
+    {
+      "title": "Functional analysis of health checking",
+      "skill": "functional_analysis",
+      "case": "A man in his fifties examines his skin for new spots every morning and evening, photographs any he finds, and compares the photos for changes. After seeing a story about cancer, he books a doctor's appointment, is told the spot is harmless, and feels relieved for a day. Then the checking starts again.",
+      "steps": [
+        { "label": "What triggers it", "text": "Noticing a spot on his skin, health stories in the news, and unfamiliar body sensations." },
+        { "label": "What he fears would happen without it", "text": "That he has a cancer nobody caught, and that it will kill him because he missed the signs." },
+        { "label": "What the ritual does in the moment", "text": "Checking, photographing and getting the doctor's opinion bring short relief and a sense that he has caught it in time." },
+        { "label": "How it keeps the fear going", "text": "Relief rewards the checking, so it repeats and spreads. He never tests what happens if he doesn't check, and each reassurance wears off faster, so the need for more grows." }
+      ],
+      "fade": 2,
+      "blanks": [1, 2, 3],
+      "takeaway": "When relief wears off faster each time, the behavior is feeding the fear it was meant to settle."
+    }
+  ],
+  "rubric": [
+    {
+      "title": "Y-BOCS style symptom mapping",
+      "skill": "symptom_mapping",
+      "items": [
+        {
+          "id": "obsession_detail",
+          "label": "Elicits obsessions specifically",
+          "anchors": {
+            "1": "Doesn't ask about obsessions, or steers the client away from describing them.",
+            "2": "Names the theme only, with vague or leading questions.",
+            "3": "Gets the main obsession and its feared outcome, with some detail missing.",
+            "4": "Gets the content of the obsessions and the feared outcome in concrete terms, including ones the client is embarrassed to say."
+          }
+        },
+        {
+          "id": "compulsions_covert",
+          "label": "Maps overt and covert compulsions",
+          "anchors": {
+            "1": "Doesn't ask what the client does in response to the obsessions.",
+            "2": "Asks about overt rituals only.",
+            "3": "Gets overt rituals and at least one of mental rituals, reassurance or avoidance.",
+            "4": "Asks about overt rituals, mental rituals, reassurance seeking and avoidance, and gets examples of each."
+          }
+        },
+        {
+          "id": "severity_dimensions",
+          "label": "Covers severity dimensions",
+          "anchors": {
+            "1": "Gets no sense of severity at all.",
+            "2": "Covers one or two dimensions.",
+            "3": "Covers most of the dimensions, missing one or two.",
+            "4": "Asks about time, interference, distress, resistance and control, so a Y-BOCS style severity picture is possible."
+          }
+        },
+        {
+          "id": "normalizing_summary",
+          "label": "Normalizes and summarizes back",
+          "anchors": {
+            "1": "Neither, or responds to disclosures with judgment or alarm.",
+            "2": "Normalizes by reassuring about the content, or summarizes inaccurately.",
+            "3": "Normalizes or summarizes, with minor slips.",
+            "4": "Normalizes intrusive thoughts without reassuring about their content, and summarizes the cycle back accurately for the client to correct."
+          }
+        }
+      ]
+    }
+  ],
+  "vignette": [
+    {
+      "title": "Germs and the family kitchen",
+      "subtype": "contamination",
+      "difficulty": "seeks_reassurance",
+      "severity": "moderate",
+      "insight": "good",
+      "presenting": "An adult client referred for cleaning that is taking over their evenings. They know it's more than it should be and want help. This is the mapping session.",
+      "profile": {
+        "obsessions": [
+          "Fear that raw meat juices or cleaning chemicals left on surfaces will make their children seriously ill",
+          "Intrusive images of a child in the hospital because of something the client missed"
+        ],
+        "overt_rituals": [
+          "Wiping counters several times in a set order after cooking",
+          "Washing hands until they feel clean, often ten minutes or more",
+          "Rewashing dishes the partner already washed"
+        ],
+        "covert_rituals": [
+          "Mentally retracing what each hand touched while cooking",
+          "Saying 'it's clean, it's clean' silently while wiping"
+        ],
+        "reassurance_style": "Asks the therapist whether the cleaning they do is normal for a parent, then asks again in a slightly different way when the answer doesn't settle it.",
+        "avoidance": [
+          "Cooking raw chicken",
+          "Letting the children help in the kitchen",
+          "Eating at friends' homes"
+        ],
+        "parent": ""
+      },
+      "accommodation": "The partner does all the cooking with raw meat and answers 'yes, it's clean' several times a night."
+    },
+    {
+      "title": "The intrusive thought they won't say",
+      "subtype": "harm",
+      "difficulty": "resists",
+      "severity": "severe",
+      "insight": "fair",
+      "presenting": "An adult client referred by their primary care provider for 'anxiety and bad thoughts.' They are guarded and say they aren't sure therapy can help. This is the mapping session.",
+      "profile": {
+        "obsessions": [
+          "Unwanted images of pushing someone in front of a train or into traffic",
+          "Fear that having these thoughts means they secretly want to hurt people and could snap"
+        ],
+        "overt_rituals": [
+          "Standing far back from platform edges and curbs, gripping a railing or their bag strap",
+          "Asking a sibling whether they seem like a violent person"
+        ],
+        "covert_rituals": [
+          "Replaying the day at night to confirm they didn't push anyone",
+          "Replacing a harm image with a 'safe' image of the person smiling",
+          "Checking their own feelings for signs of anger"
+        ],
+        "reassurance_style": "Rarely asks directly. Instead mentions how gentle they've always been and watches whether the therapist agrees.",
+        "avoidance": [
+          "Public transit at busy times",
+          "Holding a baby relative",
+          "Crime shows and news about attacks"
+        ],
+        "parent": ""
+      },
+      "accommodation": "A sibling drives them everywhere so they don't have to take the train, and tells them they could never hurt anyone."
+    },
+    {
+      "title": "Starting over until it's even",
+      "subtype": "pediatric",
+      "difficulty": "negotiates",
+      "severity": "mild",
+      "insight": "poor",
+      "presenting": "A middle school student brought in by a parent because homework and getting dressed are taking much longer than they should. The parent is in the room. This is the mapping session.",
+      "profile": {
+        "obsessions": [
+          "A strong feeling that things are uneven or 'not right' when one side of the body is touched or one shoe is tied tighter than the other",
+          "A vague sense that something bad might happen to the family if things stay uneven, which the student brushes off"
+        ],
+        "overt_rituals": [
+          "Touching the other side of the body to even it out",
+          "Retying shoes until both feel the same",
+          "Erasing and rewriting homework letters until they look right"
+        ],
+        "covert_rituals": [
+          "Counting to an even number before moving on",
+          "Picturing things in pairs"
+        ],
+        "reassurance_style": "Says it isn't a big deal and offers to cut back on their own if the therapist will skip the questions.",
+        "avoidance": [
+          "Wearing shoes with laces",
+          "Handwritten assignments when typing is allowed"
+        ],
+        "parent": "A caring, tired parent who wants to help, sometimes answers for the student, and admits to retying the shoes themself to get out the door on time."
+      },
+      "accommodation": "The parent reties shoes on school mornings, lets the student type every assignment, and waits while rituals finish."
+    }
+  ]
+}
