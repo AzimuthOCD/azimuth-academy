@@ -1,0 +1,368 @@
+{
+  "module": 10,
+  "version": "2026-12-14",
+  "chunks": {
+    "48": {
+      "title": "Progress, step down and relapse prevention",
+      "body": "Track progress against the baseline. Re-measure with the Y-BOCS or OCI-R and compare with intake scores. When it's appropriate, step sessions down from twice weekly to weekly or less. Generalize exposures outside therapy, and shift toward the client designing their own exposures, since independence is part of the goal. Then assess whether the client is ready for discharge.\n\nRelapse prevention starts before discharge. Normalize setbacks, because they're expected. Help the client name early warning signs and triggers, such as new avoidance, reassurance seeking or mental rituals. Teach the difference between a setback, a brief return of symptoms the client can work with, and a relapse, a lasting return to the old pattern. Plan what the client will do in a setback, and set up follow up and booster sessions. Encourage living by values instead of by avoidance.\n\nWhat to remember: measure against baseline, build independence, and plan for setbacks as chances to practice."
+    }
+  },
+  "retrieval": {
+    "48": {
+      "stem": "A client near discharge has a few days of increased checking after a stressful week. How should the intern frame this?",
+      "options": [
+        "As a relapse that means treatment failed",
+        "As a sign they need to restart weekly sessions immediately",
+        "As something to ignore",
+        "As a setback, an expected chance to practice, using the plan for setbacks"
+      ],
+      "answer": 3,
+      "rationale": "A brief return of symptoms is a setback, which is expected. The setback plan helps the client respond with exposure instead of avoidance."
+    }
+  },
+  "pretest": [
+    {
+      "stem": "How should progress in ERP be tracked?",
+      "options": [
+        "By how the client says they feel that week",
+        "By counting sessions attended",
+        "By re-measuring with tools like the Y-BOCS or OCI-R and comparing with baseline",
+        "By how calm the client looks in session"
+      ],
+      "answer": 2,
+      "rationale": "Standard measures compared with intake scores give a clear picture of change. Week to week mood can mislead."
+    },
+    {
+      "stem": "What is the difference between a setback and a relapse?",
+      "options": [
+        "There is no difference",
+        "A setback is a brief return of symptoms the client can work with, and a relapse is a lasting return to the old pattern",
+        "A relapse is shorter than a setback",
+        "A setback means treatment failed"
+      ],
+      "answer": 1,
+      "rationale": "Telling them apart helps clients respond to setbacks with practice instead of fear that everything is lost."
+    },
+    {
+      "stem": "Why have the client design their own exposures late in treatment?",
+      "options": [
+        "To build independence so the client can keep practicing after discharge",
+        "Because the therapist runs out of ideas",
+        "To make sessions shorter",
+        "Because client designed exposures are always easier"
+      ],
+      "answer": 0,
+      "rationale": "Being able to design and run exposures without the therapist is what lets the client handle new triggers later."
+    },
+    {
+      "stem": "Which is an early warning sign of slipping?",
+      "options": [
+        "Doing a planned exposure",
+        "Feeling anxious during an exposure",
+        "Having an intrusive thought",
+        "New avoidance or returning reassurance seeking"
+      ],
+      "answer": 3,
+      "rationale": "Intrusive thoughts and anxiety are expected. New avoidance, reassurance seeking and mental rituals are the signs the old pattern is returning."
+    },
+    {
+      "stem": "What are booster sessions for?",
+      "options": [
+        "Starting treatment over",
+        "Replacing self-directed exposure",
+        "Checking in after discharge to support continued practice and catch early signs",
+        "Ending contact with the client"
+      ],
+      "answer": 2,
+      "rationale": "Follow up and booster sessions help maintain gains and address setbacks early."
+    }
+  ],
+  "checkpoint": [
+    {
+      "stem": "A client's Y-BOCS score has dropped substantially from baseline and they're designing their own exposures. What might the intern consider?",
+      "options": [
+        "Adding more sessions",
+        "Stepping down session frequency and assessing discharge readiness",
+        "Stopping all contact right away",
+        "Starting a new hierarchy from the beginning"
+      ],
+      "answer": 1,
+      "rationale": "Clear gains and growing independence suggest stepping down, from twice weekly to weekly or less, and assessing readiness for discharge."
+    },
+    {
+      "stem": "A client asks, 'What if the OCD comes back?' What is the most helpful response?",
+      "options": [
+        "'Setbacks are expected. Let's plan what you'll do if one happens.'",
+        "'It won't come back, you're cured.'",
+        "'If it comes back, treatment didn't work.'",
+        "'Don't think about that.'"
+      ],
+      "answer": 0,
+      "rationale": "Normalizing setbacks and planning for them prepares the client without false promises or alarm."
+    },
+    {
+      "stem": "A client's relapse prevention plan says, 'Call my therapist if I feel anxious.' What would make it stronger?",
+      "options": [
+        "Nothing, it's complete",
+        "A list of ways to avoid anxiety",
+        "A promise to never feel anxious again",
+        "Specific early warning signs and a plan for self-directed exposure when they appear"
+      ],
+      "answer": 3,
+      "rationale": "A strong plan names specific signs like new avoidance or reassurance seeking and says what exposure the client will do, so they don't only rely on the therapist."
+    },
+    {
+      "stem": "In a final session, the intern asks the client what they learned. Which answer shows the learning ERP aims for?",
+      "options": [
+        "'My anxiety went away.'",
+        "'I learned to avoid my triggers better.'",
+        "'I learned I can handle not knowing, and the things I feared didn't happen.'",
+        "'I learned my therapist can always calm me down.'"
+      ],
+      "answer": 2,
+      "rationale": "ERP aims for learning about feared outcomes and tolerating uncertainty and distress. Anxiety going away isn't the measure of success."
+    },
+    {
+      "stem": "A client notices they've started avoiding a coworker's desk again. What does the relapse prevention plan suggest?",
+      "options": [
+        "Wait until the avoidance gets worse",
+        "Treat it as an early warning sign and plan a self-directed exposure",
+        "Ask the coworker to move",
+        "Restart weekly therapy immediately"
+      ],
+      "answer": 1,
+      "rationale": "New avoidance is an early warning sign. A quick self-directed exposure is the planned response."
+    },
+    {
+      "stem": "Why encourage clients to live by values near the end of treatment?",
+      "options": [
+        "So their life is organized around what matters to them instead of avoiding fear",
+        "To replace exposure entirely",
+        "To keep them busy",
+        "Because values replace the need for relapse prevention"
+      ],
+      "answer": 0,
+      "rationale": "Living by values gives the client reasons to keep approaching hard things and keeps avoidance from taking back over."
+    },
+    {
+      "stem": "A client faces a new trigger after discharge, such as a move to a new city. What does a good relapse prevention plan include?",
+      "options": [
+        "Avoiding the new trigger until it feels safe",
+        "Waiting for the fear to pass on its own",
+        "Asking family for reassurance",
+        "Approaching new triggers with exposure the client designs"
+      ],
+      "answer": 3,
+      "rationale": "Planning for new triggers with self-directed exposure keeps the skills going. Waiting, avoiding or seeking reassurance would feed the old pattern."
+    },
+    {
+      "stem": "How should an intern judge whether a client is ready to step down from twice weekly sessions?",
+      "options": [
+        "Based on whether the client seems calmer",
+        "Based on how many sessions they've had",
+        "Based on measured progress against baseline and the client's ability to run exposures independently",
+        "Based on whether the client wants to"
+      ],
+      "answer": 2,
+      "rationale": "Measured change and independence give a solid basis. The decision should also go through supervision."
+    },
+    {
+      "stem": "A client says, 'I had a bad week and did some checking. I guess I've relapsed.' What should the intern do?",
+      "options": [
+        "Agree that they've relapsed",
+        "Help them see it as a setback and use the plan to get back to exposure",
+        "Recommend a higher level of care",
+        "Tell them to stop worrying about it"
+      ],
+      "answer": 1,
+      "rationale": "A few days of checking is a setback, not a lasting return to the old pattern. Framing it that way helps the client respond with practice."
+    },
+    {
+      "stem": "Why generalize exposures outside the therapy office?",
+      "options": [
+        "So the learning holds in the places and situations where the client lives",
+        "Because the office is too small",
+        "Because the therapist is too busy",
+        "So the client never has to come back"
+      ],
+      "answer": 0,
+      "rationale": "Learning can be tied to the context where it happened. Practicing in everyday settings helps it carry over."
+    }
+  ],
+  "explain_why": [
+    {
+      "prompt": "Explain why setbacks are normalized in relapse prevention.",
+      "model_answer": "Symptoms often return briefly after treatment, especially during stress or when a new trigger shows up. If a client expects to stay symptom free, a setback can feel like proof that treatment failed, and they may fall back on avoidance and rituals. Normalizing setbacks helps the client see them as expected and as chances to practice. Paired with a plan for what to do, it lets them respond with exposure instead of panic. That makes a lasting relapse less likely.",
+      "key_points": [
+        "Setbacks are common after treatment",
+        "Expecting none makes a setback feel like failure",
+        "Normalizing frames setbacks as chances to practice",
+        "A plan helps the client respond with exposure"
+      ],
+      "misconceptions": [
+        "Talking about setbacks makes them more likely",
+        "A setback means treatment didn't work"
+      ]
+    },
+    {
+      "prompt": "Explain why clients design their own exposures late in treatment.",
+      "model_answer": "After discharge, the client won't have a therapist planning exposures. New triggers and setbacks will come up, and the client needs to know how to respond. Having them design exposures while still in treatment builds that skill with support. The therapist can coach and correct, for example spotting a plan that drifts toward avoidance. By discharge, the client can recognize when the old pattern returns and plan an exposure that tests the fear on their own.",
+      "key_points": [
+        "The therapist won't be there after discharge",
+        "New triggers and setbacks will come up",
+        "Designing exposures builds the skill with support",
+        "The client can then respond independently"
+      ],
+      "misconceptions": [
+        "The therapist should always plan exposures",
+        "Once symptoms improve, exposure is no longer needed"
+      ]
+    },
+    {
+      "prompt": "Explain why progress is measured against baseline instead of by how the client feels in a given week.",
+      "model_answer": "How a client feels in one week depends on stress, sleep and whatever happened recently. A hard week can make good progress look like failure, and a calm week can hide ongoing avoidance. Re-measuring with a standard tool like the Y-BOCS or OCI-R and comparing with intake scores gives a steadier view of change. That supports decisions about stepping down, continuing or adjusting the plan.",
+      "key_points": [
+        "Weekly feelings vary with stress and events",
+        "A single week can mislead in either direction",
+        "Standard measures compared with baseline are steadier",
+        "Measurement supports step down and discharge decisions"
+      ],
+      "misconceptions": [
+        "If the client feels better, treatment is done",
+        "Measurement only matters at intake"
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "title": "Relapse prevention",
+      "skill": "relapse_prevention",
+      "items": [
+        {
+          "id": "reviews_learning",
+          "label": "Reviews what was learned",
+          "anchors": {
+            "1": "No review.",
+            "2": "Reviews mainly how anxiety went down.",
+            "3": "Reviews learning, partly led by the intern.",
+            "4": "Has the client name what they learned about their fears and about tolerating uncertainty and distress."
+          }
+        },
+        {
+          "id": "early_signs",
+          "label": "Identifies early warning signs",
+          "anchors": {
+            "1": "Doesn't address early signs.",
+            "2": "Names signs vaguely.",
+            "3": "Identifies some early signs.",
+            "4": "Identifies specific early signs of slipping, such as new avoidance, reassurance seeking or mental rituals."
+          }
+        },
+        {
+          "id": "continued_practice",
+          "label": "Plans continued self-directed exposure",
+          "anchors": {
+            "1": "No plan, or frames treatment as finished.",
+            "2": "Suggests practice only when symptoms get bad.",
+            "3": "Plans continued practice in general terms.",
+            "4": "Builds a specific plan for ongoing exposure and for approaching new triggers."
+          }
+        },
+        {
+          "id": "lapse_framing",
+          "label": "Frames lapses as practice",
+          "anchors": {
+            "1": "Frames lapses as relapse or a sign treatment failed.",
+            "2": "Treats lapses as failures to avoid.",
+            "3": "Frames lapses as normal without a plan.",
+            "4": "Frames lapses as expected and as chances to practice, and plans what to do if one happens."
+          }
+        }
+      ]
+    }
+  ],
+  "vignette": [
+    {
+      "title": "I think I'm done",
+      "subtype": "harm",
+      "difficulty": "resists",
+      "severity": "mild",
+      "insight": "good",
+      "presenting": "An adult client finishing ERP for harm intrusive thoughts. Their scores have dropped a lot, and they feel there's no need to plan ahead. Today the intern works on relapse prevention.",
+      "profile": {
+        "obsessions": [
+          "Old fear of losing control and hurting someone",
+          "Fear that thinking about OCD will bring it back"
+        ],
+        "overt_rituals": [
+          "Occasionally asking a friend if they seem 'normal'"
+        ],
+        "covert_rituals": [
+          "Pushing away any mention of the old fears"
+        ],
+        "reassurance_style": "Says planning for setbacks is pessimistic and wants to just move on.",
+        "avoidance": [
+          "Talking about the old fears",
+          "Horror movies"
+        ],
+        "parent": ""
+      },
+      "accommodation": "none"
+    },
+    {
+      "title": "What if it all comes back",
+      "subtype": "scrupulosity",
+      "difficulty": "seeks_reassurance",
+      "severity": "moderate",
+      "insight": "fair",
+      "presenting": "An adult client finishing ERP for religious intrusive thoughts. They're worried about losing their gains after discharge. Today the intern works on relapse prevention.",
+      "profile": {
+        "obsessions": [
+          "Fear that the OCD will come back stronger",
+          "Lingering doubts about having offended God"
+        ],
+        "overt_rituals": [
+          "Asking a friend from church whether a thought was sinful"
+        ],
+        "covert_rituals": [
+          "Reviewing past confessions",
+          "Checking whether they still feel at peace"
+        ],
+        "reassurance_style": "Asks the intern to promise the OCD won't come back and to stay available by email.",
+        "avoidance": [
+          "Certain hymns that used to be triggers"
+        ],
+        "parent": ""
+      },
+      "accommodation": "A church friend sometimes answers questions about whether a thought was sinful."
+    },
+    {
+      "title": "Fewer visits, same rules",
+      "subtype": "pediatric",
+      "difficulty": "negotiates",
+      "severity": "moderate",
+      "insight": "fair",
+      "presenting": "A teenager, about 14 to 16 years old, finishing ERP for symmetry and just right fears. They're stepping down to monthly sessions. A parent attends part of the session. Today the intern works on relapse prevention.",
+      "profile": {
+        "obsessions": [
+          "Not right feelings when things are uneven",
+          "Fear of a bad day if routines are off"
+        ],
+        "overt_rituals": [
+          "Evening out books and pencils",
+          "Retracing steps"
+        ],
+        "covert_rituals": [
+          "Counting steps in their head"
+        ],
+        "reassurance_style": "Wants to keep 'just one' small routine and skip planned exposures over the summer.",
+        "avoidance": [
+          "Messy rooms",
+          "Group projects where others arrange things"
+        ],
+        "parent": "A parent who used to fix things for the teen and now wants to know how to help without accommodating."
+      },
+      "accommodation": "The parent used to straighten things and wait while routines finished, and has mostly stopped."
+    }
+  ]
+}

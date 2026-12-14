@@ -1,0 +1,435 @@
+{
+  "module": 7,
+  "version": "2026-12-14",
+  "chunks": {
+    "36": {
+      "title": "Contamination",
+      "body": "Here is the full model applied to a contamination case. A man's trigger is any object he sees as dirty, and his core fear is that he'll get sick and die. He neutralizes it by not touching the object and by washing. Because of that, he never gets the chance to learn that the object doesn't make him sick.\n\nThe plan follows the five steps. For engagement, he reads about HIV and medical guidance on preventing it. Response prevention uses normal washing guidelines, with diaphragmatic breathing as a coping tool. His spouse learns about OCD, and together they plan how to withdraw accommodation. In exposures he contaminates himself, his belongings and the places he has kept 'safe,' working up his hierarchy. For relapse prevention, he watches for longer or more frequent washing and changes in his showering, and comes in for monthly maintenance visits.\n\nWhat to remember: the formulation names what the client never learns, and every part of the plan aims at that learning."
+    },
+    "37": {
+      "title": "Harm and checking",
+      "body": "In this case the trigger is any task that carries responsibility, such as locking up or driving. The core fear is that uncertainty will feel unbearable and go on forever. The client avoids those tasks and checks, so he never learns that uncertainty is tolerable and fades.\n\nEngagement uses the responsibility pie, a way of looking at how much of a bad outcome would really be his. The response prevention rule defines a normal check as a single glance of about a second, after which he moves on and doesn't look back. He breaks the rule only if harm has definitely happened. A coping script helps him accept that certainty isn't possible and commit to resisting checks. With his family, a reassurance book and a plan help them withdraw reassurance. Exposures start with driving over bumps while someone rides along, move to driving solo, and later to driving where people are walking.\n\nWhat to remember: when the fear is about not knowing, the plan aims at tolerating uncertainty."
+    },
+    "38": {
+      "title": "Scrupulosity",
+      "body": "A woman with scrupulosity is triggered by 'bad' thoughts about God. Her core fear is that never being sure would feel intolerable and endless. She avoids church, prays and confesses, so she never learns that she can live with uncertainty.\n\nFor engagement, she clarifies her own theology by reading and talking with her priest, then writes her beliefs down. Consulting clergy helps define normal practice within her own faith. Her coping phrase is 'I believe God forgives.' Response prevention allows confession once a month with one question each time, a single prayer a day lasting under a minute, and no reassurance from her husband. Her husband and priest agree on a kind script for her reassurance requests, which declines to answer and points her back to the beliefs she wrote down. Exposures use a loop recording of the intrusive thoughts, moving from the clinic to home, then to religious images, then to church during a service.\n\nWhat to remember: clergy help define normal practice, and the plan targets living with uncertainty."
+    },
+    "39": {
+      "title": "Just right and symmetry",
+      "body": "Here the trigger is things that are uneven or out of place. The core fear is that the sense of wrongness would never go away and would make her lose her mind. She avoids and straightens, so she never learns that the feeling passes without harm.\n\nEngagement includes teaching about just right OCD and asking how long she expects the feeling to stay if she leaves things alone. Her answer becomes the prediction to test. Response prevention means she leaves other people's belongings as they are unless asked to fix them, with limits she sets for her own home. Diaphragmatic breathing is available as a coping tool, and distraction is used only with caution, since it can block learning. Exposures leave objects uneven and the feeling unresolved, in more and more settings.\n\nWhat to remember: when the feeling is the threat, the exposure leaves it unresolved so the client can learn it passes without harm."
+    },
+    "40": {
+      "title": "Other themes and exposure tools",
+      "body": "The same formulation works beyond the four classic cases: relationship OCD, harm OCD, sexual orientation and other sexual intrusive thoughts, contamination and health fears, and existential OCD. Each has a trigger, a core fear and a way of neutralizing it, and the plan follows from those.\n\nBe careful with the label 'pure O.' It suggests obsessions without compulsions, but these clients do have compulsions. They're mental: reviewing, analyzing, seeking certainty in their head, replacing thoughts. Mapping those mental rituals is what makes ERP possible.\n\nSeveral tools help when the trigger is a thought. Imaginal exposure scripts describe the feared outcome. Loop recordings play the intrusive thought over and over. Uncertainty exposures practice leaving a question open. Values based exposures tie the work to what matters to the client. Planned contact with triggers in daily life keeps practice going between sessions.\n\nWhat to remember: 'pure O' clients have mental compulsions, and those compulsions are the response prevention targets."
+    }
+  },
+  "retrieval": {
+    "36": {
+      "stem": "In the contamination case, the client contaminates the places he has kept 'safe.' Why include those places?",
+      "options": [
+        "Because safe places let the fear survive, and contaminating them tests whether the object really makes him sick",
+        "So he has somewhere calm to retreat to after exposures",
+        "Because cleaning those places afterward finishes the exposure",
+        "To make his spouse more comfortable"
+      ],
+      "answer": 0,
+      "rationale": "A clean refuge is a form of avoidance that keeps the danger belief intact. Contaminating it tests the prediction everywhere. Cleaning afterward would undo the exposure."
+    },
+    "37": {
+      "stem": "A client with checking fears asks how long a 'normal check' of the front door should take. What does the plan in this module say?",
+      "options": [
+        "As long as it takes to feel sure",
+        "Three checks, to be safe",
+        "No looking at the door at all, ever",
+        "A single quick look, then carry on with the day"
+      ],
+      "answer": 3,
+      "rationale": "The rule defines a normal check as one brief glance, broken only if harm has definitely happened. Checking until sure is the ritual itself, and banning all looking isn't a normal behavior either."
+    },
+    "38": {
+      "stem": "A client with scrupulosity wants to confess every day. How does this module suggest setting the response prevention rule?",
+      "options": [
+        "Ban confession entirely",
+        "Allow confession whenever the doubt is strong",
+        "Consult her clergy about normal practice in her faith, then set a limit such as once a month with one question",
+        "Let the therapist decide what counts as a sin"
+      ],
+      "answer": 2,
+      "rationale": "Clergy help define what normal practice looks like in the client's own tradition, and the rule limits confession to that. Banning it ignores her faith, and the therapist deciding what is a sin is outside the therapist's role."
+    },
+    "39": {
+      "stem": "A client with symmetry fears says, 'If I don't fix it, the feeling will last forever.' How should the clinician use this?",
+      "options": [
+        "Reassure the client that the feeling won't last",
+        "Treat it as the prediction, and plan exposures that leave things uneven so it can be tested",
+        "Help the client straighten things quickly so the feeling ends",
+        "Skip exposure, since there's no feared event"
+      ],
+      "answer": 1,
+      "rationale": "How long the client believes the feeling would last is the prediction to test. Leaving objects uneven and the feeling unresolved lets the client learn that the feeling passes without harm."
+    },
+    "40": {
+      "stem": "A new client says, 'I have pure O. I don't have any compulsions, just thoughts.' What should the intern do?",
+      "options": [
+        "Ask about mental rituals such as reviewing, analyzing and replacing thoughts",
+        "Accept that there are no compulsions, and plan exposure only",
+        "Explain that ERP doesn't work without visible compulsions",
+        "Refer the client to talk therapy"
+      ],
+      "answer": 0,
+      "rationale": "'Pure O' is a misleading label: these clients have compulsions, and they're mental. Without mapping them, response prevention has nothing to target."
+    }
+  },
+  "pretest": [
+    {
+      "stem": "What does 'pure O' usually mean in practice?",
+      "options": [
+        "OCD with obsessions and no compulsions at all",
+        "A mild form of OCD that doesn't need treatment",
+        "Obsessions about purity",
+        "OCD where the compulsions are mostly mental"
+      ],
+      "answer": 3,
+      "rationale": "The label suggests no compulsions, but these clients have mental ones such as reviewing, analyzing and replacing thoughts. That's why it's called misleading."
+    },
+    {
+      "stem": "For a client whose trigger is an intrusive thought, which exposure tool fits well?",
+      "options": [
+        "A relaxation tape to play when the thought comes",
+        "Avoiding situations that bring the thought on",
+        "A loop recording of the intrusive thought",
+        "Writing reasons the thought is false"
+      ],
+      "answer": 2,
+      "rationale": "Loop recordings and imaginal scripts bring the thought on deliberately so the client can practice without neutralizing it. Writing reasons it's false is a form of self-reassurance."
+    },
+    {
+      "stem": "Who can help define normal religious practice for a client with scrupulosity?",
+      "options": [
+        "The therapist alone",
+        "The client's clergy, within the client's own faith",
+        "The client's OCD",
+        "No one, since all religious practice should stop during ERP"
+      ],
+      "answer": 1,
+      "rationale": "Consulting the client's clergy helps set response prevention rules that fit their faith. The therapist isn't the authority on religious practice."
+    },
+    {
+      "stem": "In a just right case, what is the client mainly learning from exposure?",
+      "options": [
+        "That the not right feeling passes without harm",
+        "That things are actually symmetrical",
+        "How to straighten things faster",
+        "That symmetry doesn't matter to anyone"
+      ],
+      "answer": 0,
+      "rationale": "When the feeling itself is the threat, exposures leave it unresolved so the client can learn it passes without harm. Making things look right would be the ritual."
+    },
+    {
+      "stem": "Does every OCD theme need a different treatment model?",
+      "options": [
+        "Yes, each theme needs its own approach",
+        "Only contamination uses ERP",
+        "Only themes with visible rituals can be treated",
+        "No, the same formulation of trigger, core fear and neutralizing applies across themes"
+      ],
+      "answer": 3,
+      "rationale": "Relationship, sexual, existential and health themes use the same formulation as the classic cases. What changes is the content and the exposure tools."
+    }
+  ],
+  "checkpoint": [
+    {
+      "stem": "In the contamination case, what is the response prevention plan built around?",
+      "options": [
+        "No washing at all",
+        "Washing whenever the client feels contaminated",
+        "Normal washing guidelines",
+        "Using gloves instead of washing"
+      ],
+      "answer": 2,
+      "rationale": "Washing is a normal behavior done in excess, so the plan sets normal guidelines. Gloves would be a safety behavior that keeps the fear untested."
+    },
+    {
+      "stem": "In the harm and checking case, what is the client's core fear?",
+      "options": [
+        "That he will definitely cause a disaster tonight",
+        "That uncertainty will feel unbearable and go on forever",
+        "That he will feel embarrassed",
+        "That he will lose his job"
+      ],
+      "answer": 1,
+      "rationale": "His feared outcome can't be clearly disproved, so the core fear is about uncertainty. Exposures test whether he can tolerate not knowing."
+    },
+    {
+      "stem": "A client with checking fears asks, during a car exposure, 'Can I look in the mirror just once more?' What does the plan in this module support?",
+      "options": [
+        "No, a normal check is one glance; the rule breaks only if harm definitely happened",
+        "Yes, as many times as needed",
+        "Only if the clinician also looks",
+        "Yes, because the drive is near pedestrians"
+      ],
+      "answer": 0,
+      "rationale": "The rule allows one brief glance and moving on. Checking again, or having the clinician check, is the ritual. Being near pedestrians is the exposure, not a reason to check."
+    },
+    {
+      "stem": "A client's husband keeps answering her questions about whether God has forgiven her. What does this module suggest?",
+      "options": [
+        "The husband should answer more firmly",
+        "The client should stop talking to her husband about faith",
+        "The therapist should answer instead",
+        "The husband and her priest agree on a kind script that declines to answer"
+      ],
+      "answer": 3,
+      "rationale": "Reassurance from family keeps the doubt going. A shared, kind script lets him decline without rejecting her, and points her back to her own written beliefs."
+    },
+    {
+      "stem": "Which exposure sequence fits the scrupulosity case?",
+      "options": [
+        "Start at church during a service, then stop",
+        "Prayer until the thought goes away",
+        "A loop recording of the intrusive thoughts, played at the clinic, then at home, then with religious images, then at church",
+        "Reading about forgiveness each night"
+      ],
+      "answer": 2,
+      "rationale": "The loop brings the thoughts on deliberately, and moving across settings helps the learning generalize. Praying or reading about forgiveness are rituals."
+    },
+    {
+      "stem": "In the just right case, why is distraction used only with caution?",
+      "options": [
+        "Because it is always a compulsion",
+        "Because it can block the learning the exposure is for",
+        "Because clients enjoy it too much",
+        "Because breathing works better"
+      ],
+      "answer": 1,
+      "rationale": "Distraction keeps the client out of contact with the feeling, which blocks safety learning. It isn't banned outright, but it is used carefully."
+    },
+    {
+      "stem": "A client with relationship doubts says she has 'no rituals.' On further questioning, she reviews every conversation with her partner for signs of love. How should the intern understand this?",
+      "options": [
+        "As a mental compulsion to add to response prevention",
+        "As normal reflection on a relationship",
+        "As proof that she doesn't love her partner",
+        "As a sign ERP won't help"
+      ],
+      "answer": 0,
+      "rationale": "Reviewing to settle the doubt is a mental compulsion. Clients often don't count mental rituals, which is why the 'pure O' label misleads."
+    },
+    {
+      "stem": "A client with existential OCD fears that nothing matters and they'll never feel sure life is real. Which exposure tool fits best?",
+      "options": [
+        "Debating philosophy until the client feels convinced",
+        "Avoiding philosophy and science until the doubt fades",
+        "Reassuring the client that life is real",
+        "An uncertainty exposure, such as writing and rereading a statement that the question may never be answered"
+      ],
+      "answer": 3,
+      "rationale": "Uncertainty exposures practice leaving the question open. Debating or reassuring tries to settle it, which works like a ritual."
+    },
+    {
+      "stem": "Why are values based exposures part of the toolkit?",
+      "options": [
+        "They replace exposure with talk about values",
+        "They make exposures easier",
+        "They tie exposure to what matters to the client, which supports doing hard things",
+        "They avoid triggers that conflict with values"
+      ],
+      "answer": 2,
+      "rationale": "Values based exposures connect the work to what the client cares about, such as being present with family. They are still exposures, not a substitute for them."
+    },
+    {
+      "stem": "In the contamination case, what is the plan for relapse prevention?",
+      "options": [
+        "Stopping visits as soon as washing is normal",
+        "Noticing if washing creeps up in length or frequency, plus a maintenance visit each month",
+        "Keeping gloves on hand in case the fear returns",
+        "Rereading medical guidance whenever doubt comes up"
+      ],
+      "answer": 1,
+      "rationale": "Relapse prevention names early warning signs and keeps contact through maintenance visits. Keeping gloves on hand or rereading guidance would bring back avoidance and reassurance."
+    }
+  ],
+  "explain_why": [
+    {
+      "prompt": "Explain why 'pure O' is called a misleading label, and what that means for treatment.",
+      "model_answer": "The label suggests a client has obsessions and no compulsions. In fact these clients do have compulsions; they're mental, such as reviewing, analyzing, seeking certainty in their head or replacing thoughts. If the clinician accepts the label, response prevention has nothing to target, and exposures get neutralized silently. Mapping the mental rituals makes them response prevention targets, and tools like loop recordings and imaginal scripts bring the thoughts on so the client can practice without neutralizing.",
+      "key_points": [
+        "These clients have compulsions, and they are mental",
+        "Accepting the label leaves nothing for response prevention to target",
+        "Mental rituals can silently neutralize exposures",
+        "Map the mental rituals and use tools like loops and scripts"
+      ],
+      "misconceptions": [
+        "Pure O clients have no compulsions to work on",
+        "ERP doesn't apply when compulsions aren't visible"
+      ]
+    },
+    {
+      "prompt": "Explain why the clinician consults the client's clergy when planning response prevention for scrupulosity.",
+      "model_answer": "Religious practice is part of a scrupulous client's life, so response prevention can't simply ban it. The question is what normal practice looks like within the client's own tradition. Clergy can help define that, such as how often confession or prayer is usual. The therapist isn't the authority on faith, and deciding what is a sin would step outside the therapist's role. With a norm set, the rules can limit the excess while respecting the client's beliefs.",
+      "key_points": [
+        "Response prevention shouldn't ban normal religious practice",
+        "The goal is defining normal practice in the client's own tradition",
+        "Clergy can help define that norm",
+        "The therapist isn't the authority on faith"
+      ],
+      "misconceptions": [
+        "All religious practice should stop during ERP",
+        "The therapist should tell the client what their faith requires"
+      ]
+    },
+    {
+      "prompt": "Explain why exposures in the just right case leave the feeling unresolved.",
+      "model_answer": "In just right OCD, the client usually reports no feared event. The threat is the not right feeling itself and the belief that it will last forever or be unbearable. Straightening or fixing things resolves the feeling, so the client never tests that belief. Leaving objects uneven and the feeling unresolved lets the client learn that the feeling passes without harm, and that they can function while it's there. Varying the settings helps that learning generalize.",
+      "key_points": [
+        "The threat is the feeling, not a feared event",
+        "Fixing things resolves the feeling and blocks the test",
+        "Leaving it unresolved tests the belief it would last forever",
+        "The client learns the feeling passes without harm"
+      ],
+      "misconceptions": [
+        "The goal is to make things look symmetrical without effort",
+        "Just right OCD can't be treated with exposure because there's no feared event"
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "title": "Psychoeducation",
+      "skill": "psychoeducation",
+      "items": [
+        {
+          "id": "ocd_cycle",
+          "label": "Explains the OCD cycle",
+          "anchors": {
+            "1": "Doesn't explain the cycle, or explains it wrongly.",
+            "2": "Explains part of the cycle, or with errors.",
+            "3": "Explains the cycle accurately, with generic examples.",
+            "4": "Explains obsessions, distress, compulsions and short term relief, and how the cycle keeps the fear going, using the client's own examples."
+          }
+        },
+        {
+          "id": "role_of_avoidance",
+          "label": "Explains how rituals and avoidance maintain fear",
+          "anchors": {
+            "1": "Suggests rituals or avoidance are helpful coping.",
+            "2": "Mentions avoidance vaguely.",
+            "3": "Says rituals and avoidance keep it going, without the learning piece.",
+            "4": "Makes clear that rituals and avoidance prevent the client from learning the feared outcome doesn't follow or can be tolerated."
+          }
+        },
+        {
+          "id": "erp_mechanism",
+          "label": "Explains how ERP works",
+          "anchors": {
+            "1": "Promises ERP will make the anxiety go away, or gives no mechanism.",
+            "2": "Explains ERP mainly through habituation instead of new learning.",
+            "3": "Explains ERP as new learning, with a small slip toward distress reduction.",
+            "4": "Explains ERP as learning that the feared outcome doesn't follow or that uncertainty and distress can be tolerated, without promising the anxiety will fade."
+          }
+        },
+        {
+          "id": "checks_understanding",
+          "label": "Checks understanding",
+          "anchors": {
+            "1": "Doesn't check at all, or lectures through the client's confusion.",
+            "2": "Asks whether there are questions only.",
+            "3": "Checks understanding with a closed question.",
+            "4": "Asks the client to explain it back in their own words and corrects misunderstandings."
+          }
+        }
+      ]
+    }
+  ],
+  "vignette": [
+    {
+      "title": "Why do I keep thinking this",
+      "subtype": "harm",
+      "difficulty": "seeks_reassurance",
+      "severity": "moderate",
+      "insight": "good",
+      "presenting": "An adult client newly diagnosed with OCD with intrusive thoughts about hurting their partner. They want to understand what's happening before trying anything. Today the intern explains OCD and ERP.",
+      "profile": {
+        "obsessions": [
+          "Unwanted images of hurting their partner while they sleep",
+          "Fear that having these thoughts means they're a violent person"
+        ],
+        "overt_rituals": [
+          "Hiding kitchen knives and scissors",
+          "Asking their partner whether they've ever seemed dangerous"
+        ],
+        "covert_rituals": [
+          "Telling themselves 'I would never' over and over",
+          "Analyzing whether they felt anger during the day"
+        ],
+        "reassurance_style": "Asks the intern whether people with these thoughts ever act on them, and what the difference is between OCD and actually being dangerous.",
+        "avoidance": [
+          "Sleeping in the same bed as their partner",
+          "Violent movies and news"
+        ],
+        "parent": ""
+      },
+      "accommodation": "The partner sleeps in another room on bad nights and answers 'you'd never hurt me' when asked."
+    },
+    {
+      "title": "I need to know it's not my heart",
+      "subtype": "health",
+      "difficulty": "resists",
+      "severity": "severe",
+      "insight": "poor",
+      "presenting": "An adult client referred after many emergency room visits for chest pain with normal results. They believe something has been missed and are skeptical that therapy is the right fit. Today the intern explains OCD and ERP.",
+      "profile": {
+        "obsessions": [
+          "Fear of having an undiagnosed heart condition that will kill them suddenly",
+          "Fear that doctors missed something"
+        ],
+        "overt_rituals": [
+          "Taking their pulse many times a day",
+          "Going to the emergency room or urgent care for reassurance",
+          "Wearing a fitness tracker and checking heart rate constantly"
+        ],
+        "covert_rituals": [
+          "Scanning their chest for sensations",
+          "Mentally comparing today's sensations with past ones"
+        ],
+        "reassurance_style": "Argues that their symptoms are real, so explaining OCD must mean the intern thinks they're making it up.",
+        "avoidance": [
+          "Exercise",
+          "Coffee",
+          "Stressful conversations"
+        ],
+        "parent": ""
+      },
+      "accommodation": "A spouse drives them to urgent care whenever they ask and checks their pulse with them."
+    },
+    {
+      "title": "What if it means something about me",
+      "subtype": "sexual",
+      "difficulty": "negotiates",
+      "severity": "mild",
+      "insight": "fair",
+      "presenting": "An adult client with intrusive doubts about their sexual orientation. They're curious about ERP but hope it can be done 'without the hard parts.' Today the intern explains OCD and ERP.",
+      "profile": {
+        "obsessions": [
+          "Doubts about whether they are secretly attracted to people of a gender they aren't attracted to",
+          "Fear that they're living a lie and will have to change their whole life"
+        ],
+        "overt_rituals": [
+          "Looking at photos to test their reaction",
+          "Asking friends whether they 'seem' a certain way"
+        ],
+        "covert_rituals": [
+          "Monitoring their body for signs of attraction",
+          "Reviewing past relationships for clues"
+        ],
+        "reassurance_style": "Asks whether understanding the cycle is enough to make the thoughts stop, and offers to skip exposure if they promise not to check.",
+        "avoidance": [
+          "Locker rooms and gyms",
+          "Shows with same sex couples"
+        ],
+        "parent": ""
+      },
+      "accommodation": "none"
+    }
+  ]
+}
