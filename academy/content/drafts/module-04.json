@@ -1,0 +1,440 @@
+{
+  "module": 4,
+  "version": "2026-12-14",
+  "chunks": {
+    "25": {
+      "title": "Build the hierarchy with the client",
+      "body": "The fear and avoidance hierarchy (FAH) is built with the client, from the formulation. Start by listing what the client fears and avoids: the feared situations and objects, the outcomes they predict, what they stay away from, and the safety behaviors they lean on. Have the client rate each item with SUDS. Choose a delivery format (graded, incremental or flooding), and mark any items that suit imaginal exposure. Revise the hierarchy when the formulation changes or when an item stops teaching anything new.\n\nFor a client who fears contracting HIV, low items (1 to 3) might be touching chairs, pens, dishes and utensils. A medium item (4 to 6) might be using a shared phone. A high item (7 to 10) might be shaking hands.\n\nWhat to remember: the hierarchy guides the order of exposures without being a rigid ladder, and mixing difficulty can strengthen learning."
+    },
+    "26": {
+      "title": "Exercise: build an FAH",
+      "body": "Try this one on paper. An adult client fears that hitting a bump while driving means he ran someone over. He avoids driving alone, checks his mirrors, retraces routes and asks his wife whether he could have hurt anyone. Before leaving home he walks every room to make sure nothing could cause harm.\n\nWrite his formulation and name the core fear category. List his triggers with SUDS ratings, name the response prevention targets (reassurance included), and sort the items into low, medium and high.\n\nThen compare. His core fear is that the distress of uncertainty will be intolerable and never end, the second category. Low: driving over a bump with a passenger, or walking through the bedroom normally and leaving. Medium: the same bump alone, or walking through the den. High: a bump alone on a street with pedestrians, or walking through the kitchen. Response prevention: one normal mirror check, no retracing, and a plan with his wife for reassurance questions.\n\nWhat to remember: every item comes from the formulation."
+    }
+  },
+  "retrieval": {
+    "25": {
+      "stem": "An intern plans to take a client through their hierarchy one item at a time, never moving on until the current item feels easy. What does this module suggest?",
+      "options": [
+        "Keep that plan, because each item has to feel easy before the next",
+        "Use the hierarchy as a guide to order, and mix in harder items, since mixing difficulty can strengthen learning",
+        "Start with the hardest item so the rest feel easier",
+        "Skip the hierarchy and let the client pick an exposure each week"
+      ],
+      "answer": 1,
+      "rationale": "The hierarchy guides order without being a rigid ladder. Waiting for each item to feel easy treats comfort as the goal and slows treatment. Dropping the hierarchy loses the link between exposures and the formulation."
+    },
+    "26": {
+      "stem": "In the driving case, which response prevention target is a new clinician most likely to miss?",
+      "options": [
+        "Asking his wife whether he could have hurt anyone",
+        "Driving alone",
+        "Hitting a bump on the road",
+        "Walking through the kitchen"
+      ],
+      "answer": 0,
+      "rationale": "Asking his wife is reassurance seeking, and it belongs on the response prevention list with the mirror checking and retracing. Driving alone, bumps and walking through rooms are exposure items, not rituals to block."
+    }
+  },
+  "pretest": [
+    {
+      "stem": "Who should rate the items on a fear and avoidance hierarchy?",
+      "options": [
+        "The clinician, based on clinical experience",
+        "The client, using SUDS",
+        "A family member who knows the client well",
+        "Nobody, since ratings aren't needed"
+      ],
+      "answer": 1,
+      "rationale": "The client rates each item with SUDS, because the ratings describe their own experience. A clinician's guess can be off, especially when rituals are hidden."
+    },
+    {
+      "stem": "How strictly should a client work through their hierarchy?",
+      "options": [
+        "One step at a time, never moving on until an item feels easy",
+        "Always starting with the hardest item",
+        "Only the items the client feels like doing that day",
+        "As a guide to order, sometimes mixing difficulty"
+      ],
+      "answer": 3,
+      "rationale": "Many people picture a ladder climbed one rung at a time. In this program the hierarchy guides order, and mixing difficulty can strengthen learning."
+    },
+    {
+      "stem": "Besides feared situations, what else goes on the hierarchy list?",
+      "options": [
+        "Feared outcomes, avoidance and safety behaviors",
+        "The client's childhood history",
+        "Relaxation exercises for each item",
+        "Only situations the client has never faced"
+      ],
+      "answer": 0,
+      "rationale": "The list includes what the client fears will happen, what they avoid and the safety behaviors they use. Those details let items be built without the safety behaviors."
+    },
+    {
+      "stem": "Which of these is a response prevention target, rather than an exposure item?",
+      "options": [
+        "Leaving the house",
+        "Touching a doorknob",
+        "Asking a partner, 'Are you sure I locked it?'",
+        "Driving at night"
+      ],
+      "answer": 2,
+      "rationale": "Asking for reassurance is a compulsion, so it is something to hold back. The other three are triggers the client approaches during exposure."
+    },
+    {
+      "stem": "A client fears being responsible for a house fire years from now. How might this fear go on the hierarchy?",
+      "options": [
+        "Leave it off, because it can't be tested",
+        "Mark it as an item suited to imaginal exposure",
+        "Reassure the client that it won't happen",
+        "Wait until the client stops worrying about it"
+      ],
+      "answer": 1,
+      "rationale": "Some feared outcomes can't be staged in real life. The hierarchy marks those items for imaginal exposure. Leaving them off leaves part of the fear untouched."
+    }
+  ],
+  "checkpoint": [
+    {
+      "stem": "While building a hierarchy, an intern rates each item themselves because the client keeps changing their mind. What should the intern do instead?",
+      "options": [
+        "Keep rating the items, since the client is unsure",
+        "Skip the ratings and just list the items",
+        "Have the client rate each item and talk through the ones that keep shifting",
+        "Ask a family member to rate the items"
+      ],
+      "answer": 2,
+      "rationale": "The hierarchy is built with the client, and the ratings are theirs. Ratings that keep shifting are worth exploring, since they can point to a hidden safety behavior or a different feared outcome."
+    },
+    {
+      "stem": "A client's formulation is: 'If I touch something others have touched and don't wash, I'll contract HIV.' Which list best fits a hierarchy built from it?",
+      "options": [
+        "Reading about how HIV spreads, and watching hygiene videos",
+        "Breathing exercises before touching anything",
+        "Avoiding shared spaces until the client feels confident",
+        "Touching utensils, using a shared phone and shaking hands, each without washing afterward"
+      ],
+      "answer": 3,
+      "rationale": "Each item comes from the trigger in the formulation and is done without the compulsion, so the feared outcome gets tested. Reading facts is a form of reassurance, and breathing first or avoiding spaces keeps the fear untested."
+    },
+    {
+      "stem": "A client's hierarchy covers washing, and the client mentions silently replaying which surfaces they touched. What should the intern do?",
+      "options": [
+        "Add the mental replaying to the response prevention targets",
+        "Leave it out, since it isn't visible",
+        "Encourage the replaying so the client feels safer during exposures",
+        "Treat the replaying as an exposure item"
+      ],
+      "answer": 0,
+      "rationale": "Covert rituals are response prevention targets too. Leaving out a mental ritual lets the client neutralize every exposure in their head."
+    },
+    {
+      "stem": "A client's spouse says, 'You didn't hit anyone,' several times a week. Where does this belong in the plan?",
+      "options": [
+        "Nowhere, because it helps the client calm down",
+        "As a response prevention target, with a plan for the spouse to stop answering",
+        "As a high item on the hierarchy",
+        "As homework for the spouse to keep doing"
+      ],
+      "answer": 1,
+      "rationale": "Reassurance from family works like a compulsion and keeps the doubt alive. It goes on the response prevention list, with a plan the spouse agrees to."
+    },
+    {
+      "stem": "A client has done several low items, which still feel hard. The intern suggests trying a medium item next session. Is this reasonable?",
+      "options": [
+        "No, each item must feel easy before the next",
+        "No, all the low items have to be finished first",
+        "Yes, the hierarchy guides order without requiring each item to feel easy, and mixing difficulty can help learning",
+        "Yes, because harder items get the distress over with faster"
+      ],
+      "answer": 2,
+      "rationale": "The hierarchy is a guide. Moving on doesn't depend on an item feeling easy, and mixing difficulty can strengthen learning. The last option frames exposure as getting distress over with, which misses the point."
+    },
+    {
+      "stem": "When planning how to deliver a hierarchy, what does the clinician decide?",
+      "options": [
+        "Which relaxation technique to pair with each item",
+        "Whether the format is graded, incremental or flooding",
+        "Whether the client needs medication first",
+        "How many sessions until the client feels calm"
+      ],
+      "answer": 1,
+      "rationale": "Delivery format is part of building the hierarchy. Pairing items with relaxation, or planning around feeling calm, would make distress relief the aim."
+    },
+    {
+      "stem": "Three sessions in, it becomes clear the client's core fear is making their family sick, not getting sick themselves. What should happen to the hierarchy?",
+      "options": [
+        "Keep it as it is, since exposures are already underway",
+        "Stop ERP and return to assessment for several weeks",
+        "Revise it to fit the new formulation",
+        "Add relaxation to the existing items"
+      ],
+      "answer": 2,
+      "rationale": "The hierarchy is revised when the formulation changes. Items that don't touch the real feared outcome won't test it."
+    },
+    {
+      "stem": "A client has done one item many times and says nothing new is being learned from it. What should the clinician do?",
+      "options": [
+        "Revise or replace the item",
+        "Keep repeating it until SUDS reaches 0",
+        "End treatment, since the client is done",
+        "Go back to the lowest item"
+      ],
+      "answer": 0,
+      "rationale": "Items that stop teaching anything get revised. Repeating an item until a rating hits zero makes the number the goal instead of the learning."
+    },
+    {
+      "stem": "In the driving case from this module, which item belongs in the high range?",
+      "options": [
+        "Driving over a bump with a passenger",
+        "Walking through the bedroom normally and leaving",
+        "Walking through the den normally and leaving",
+        "Driving over a bump alone on a street with pedestrians"
+      ],
+      "answer": 3,
+      "rationale": "Driving alone where pedestrians are present comes closest to the feared outcome, so it sits high. The passenger and bedroom items are low, and the den is medium."
+    },
+    {
+      "stem": "While building a hierarchy, a client says, 'I can touch the doorknob if I say a prayer first.' How should this go into the plan?",
+      "options": [
+        "Keep the prayer so the item is easier to start",
+        "Put the prayer on the hierarchy as an exposure item",
+        "List the prayer as a ritual to drop, and make the item touching the doorknob without it",
+        "Take doorknobs off the list"
+      ],
+      "answer": 2,
+      "rationale": "The prayer neutralizes the trigger, so it is a ritual. Items are done without safety behaviors, or the client will credit the prayer for whatever happens."
+    }
+  ],
+  "explain_why": [
+    {
+      "prompt": "Explain why avoidance and safety behaviors belong on the hierarchy list, and not only the feared situations.",
+      "model_answer": "Each exposure is meant to test the feared prediction from the formulation. If the list holds only situations, the client may enter them while still using safety behaviors or partial avoidance, like touching with a sleeve or keeping someone on the phone. Then any good outcome is credited to the safety behavior, and the prediction goes untested. Listing avoidance and safety behaviors lets the clinician build items that are done without them and name each one as a response prevention target.",
+      "key_points": [
+        "Each exposure should test the feared prediction",
+        "Safety behaviors take the credit for good outcomes",
+        "Listing them lets items be built without them",
+        "They become response prevention targets"
+      ],
+      "misconceptions": [
+        "The hierarchy only needs feared situations and ratings",
+        "Safety behaviors are fine on the early items"
+      ]
+    },
+    {
+      "prompt": "Explain why this program treats the hierarchy as a guide rather than a rigid ladder.",
+      "model_answer": "The hierarchy helps clinician and client choose a sensible order, but safety learning doesn't require climbing one rung at a time. Under inhibitory learning, distress doesn't have to drop on one item before the client moves to the next. Mixing easier and harder items, and varying the context, can strengthen learning and help it generalize. A rigid ladder can also teach the client that they must feel comfortable before facing more, which works against what ERP teaches.",
+      "key_points": [
+        "The hierarchy guides order",
+        "Moving on doesn't require an item to feel easy",
+        "Mixing difficulty and varying context can strengthen learning",
+        "A rigid ladder implies comfort is needed first"
+      ],
+      "misconceptions": [
+        "Each item must reach a low SUDS before moving up",
+        "Skipping around the hierarchy is unsafe"
+      ]
+    },
+    {
+      "prompt": "Explain why the client, rather than the clinician, rates the items on the hierarchy.",
+      "model_answer": "SUDS ratings describe the client's own experience of each item, which the clinician can't see from outside. A clinician's guess can be off, especially when rituals are hidden. Rating together also keeps the work collaborative, so the client is invested in the plan and more likely to do exposures between sessions. When a rating surprises the clinician, it is worth exploring, because it can reveal a hidden safety behavior or a different feared outcome.",
+      "key_points": [
+        "Ratings describe the client's own experience",
+        "The clinician's guess can be wrong, especially with hidden rituals",
+        "Rating together builds investment in the plan",
+        "Surprising ratings can reveal hidden safety behaviors or feared outcomes"
+      ],
+      "misconceptions": [
+        "The clinician knows best which items are hard",
+        "Ratings are paperwork that doesn't change the plan"
+      ]
+    }
+  ],
+  "worked_example": [
+    {
+      "title": "A hierarchy for fear of making family ill",
+      "skill": "hierarchy",
+      "case": "A man in his twenties fears that germs from public places will make his elderly parents seriously ill. When he visits them, he washes and changes his clothes as soon as he arrives, won't hug them, and keeps his distance at meals. Before visiting, he asks his sister whether she thinks he's 'clean enough.' His formulation: if I come near my parents after being out in public and don't neutralize it by washing, changing or asking my sister, then I will make them seriously ill.",
+      "steps": [
+        { "label": "Start from the formulation", "text": "The trigger is contact with public places before seeing his parents. The compulsions are washing, changing clothes, keeping his distance and asking his sister. The core fear is specific and testable, so items should test whether his parents get sick." },
+        { "label": "List triggers and feared outcomes", "text": "Grocery carts, bus seats, a coffee shop, his own jacket after being out, and hugging his parents. For each, he predicts the same outcome: his parents become seriously ill and it is his fault." },
+        { "label": "List avoidance and safety behaviors", "text": "Washing on arrival, changing clothes, keeping his distance, wiping his phone, and asking his sister. Items will be done without these, and each becomes a response prevention target." },
+        { "label": "Rate and group", "text": "He rates touching a bus seat and then sitting near his parents at 3, visiting in the clothes he wore to the store at 5, and hugging his parents after a store trip without washing at 8. These make his low, medium and high groups." },
+        { "label": "Plan the delivery", "text": "They choose a graded format and agree the order is a guide. After two low items they'll try a medium one, and they'll vary where the contact happens (store, bus, coffee shop) so the learning carries over." }
+      ],
+      "fade": 0,
+      "blanks": [],
+      "takeaway": "Every item comes from the formulation and is done without the safety behaviors."
+    },
+    {
+      "title": "A hierarchy for harm thoughts about a child",
+      "skill": "hierarchy",
+      "case": "A woman in her thirties has intrusive images of harming her toddler with a kitchen knife. She keeps all knives in a locked drawer, won't bathe her child alone, and silently repeats 'I love her' whenever an image comes. She checks her own feelings for signs of anger. Her formulation: if I am near knives or alone with my child and don't neutralize it by avoiding, keeping other adults around or repeating the phrase, then I will lose control and hurt her, and I'll never be able to stand not knowing.",
+      "steps": [
+        { "label": "Start from the formulation", "text": "The triggers are knives and being alone with her child. The compulsions are avoidance, keeping other adults around and a mental phrase. She can't be shown for certain that she would never act, so items test whether she can tolerate not knowing." },
+        { "label": "List triggers and feared outcomes", "text": "A knife on the counter, cutting fruit with a knife, cutting her child's food, and bathing her child alone. The feared outcome is losing control and hurting her child, and the uncertainty being unbearable." },
+        { "label": "List avoidance and safety behaviors", "text": "The locked drawer, keeping another adult nearby, repeating 'I love her,' and checking her feelings for anger. The phrase and the feeling checks are covert and easy to miss, so they are named out loud." },
+        { "label": "Rate and group", "text": "She rates a knife left on the counter at 3, cutting fruit with her child in the room at 5, cutting her child's food at 7, and bathing her alone at 8. These make her low, medium and high groups." },
+        { "label": "Plan the delivery", "text": "They plan a graded start with a medium item mixed in early, and mark the feared image itself for imaginal exposure, since it can't be staged. Each safety behavior is named as a response prevention target when its item comes up." }
+      ],
+      "fade": 1,
+      "blanks": [1, 3],
+      "takeaway": "When the fear can't be disproved, items test tolerance of uncertainty, and covert rituals go on the list too."
+    },
+    {
+      "title": "A hierarchy for fear of having lied",
+      "skill": "hierarchy",
+      "case": "A man in his forties fears that he has lied without realizing it and is a dishonest person. He rereads every email before sending, adds 'I think' or 'I might be wrong' to plain statements, and confesses small inaccuracies to coworkers. After conversations he replays what he said. He avoids giving opinions in meetings.",
+      "steps": [
+        { "label": "Start from the formulation", "text": "If I say or write something that might be inaccurate and don't neutralize it by rereading, hedging or confessing, then I will have lied and be a dishonest person. This can't be clearly disproved, so items test tolerance of uncertainty." },
+        { "label": "List triggers and feared outcomes", "text": "Sending a short email without rereading, stating a fact without hedging, giving an opinion in a meeting, and leaving a small honest mistake uncorrected. Each time, he fears he has lied and is a bad person." },
+        { "label": "List avoidance and safety behaviors", "text": "Rereading, hedging phrases, confessing, replaying conversations afterward, and avoiding meetings. Each becomes a response prevention target, the mental replaying included." },
+        { "label": "Rate and group", "text": "He rates sending a short email without rereading at 3, a plain statement of fact at 4, an opinion in a meeting at 6, and leaving a small mistake uncorrected at 8." },
+        { "label": "Plan the delivery", "text": "They agree the hierarchy is a guide, plan items across settings (email, meetings, casual talk), and will revise it if the formulation changes or an item stops teaching anything." }
+      ],
+      "fade": 2,
+      "blanks": [1, 2, 3, 4],
+      "takeaway": "A hierarchy maps the formulation into items, built and rated with the client."
+    }
+  ],
+  "rubric": [
+    {
+      "title": "Hierarchy building",
+      "skill": "hierarchy_building",
+      "items": [
+        {
+          "id": "feared_outcomes",
+          "label": "Elicits feared situations and outcomes",
+          "anchors": {
+            "1": "Doesn't elicit triggers, or writes the list for the client.",
+            "2": "Lists triggers without the feared outcomes, or only a few.",
+            "3": "Draws out several triggers with the feared outcome for most.",
+            "4": "Draws out a range of specific triggers and the feared outcome behind each one."
+          }
+        },
+        {
+          "id": "safety_behaviors",
+          "label": "Identifies avoidance and safety behaviors",
+          "anchors": {
+            "1": "Doesn't ask about avoidance or safety behaviors.",
+            "2": "Mentions avoidance in passing only.",
+            "3": "Identifies the main avoidance and some safety behaviors.",
+            "4": "Asks what the client avoids and does to feel safe in each situation, including subtle safety behaviors, so items can be built without them."
+          }
+        },
+        {
+          "id": "ratings_collaboration",
+          "label": "Gets ratings collaboratively",
+          "anchors": {
+            "1": "No ratings, or pushes the client's ratings aside.",
+            "2": "Assigns ratings or order mostly by the intern's judgment.",
+            "3": "Gets ratings for most items with some collaboration.",
+            "4": "Has the client rate items and checks the ratings against the client's sense of difficulty, letting the client shape the list."
+          }
+        },
+        {
+          "id": "flexible_guide",
+          "label": "Treats the hierarchy as a guide",
+          "anchors": {
+            "1": "Frames the goal of each step as getting comfortable before moving on, or sets it up to avoid distress.",
+            "2": "Frames it as a fixed ladder, moving on only when an item feels easy.",
+            "3": "Frames it as flexible, with a slip toward a rigid ladder.",
+            "4": "Frames the hierarchy as a flexible guide for testing predictions, open to varying order and context, and not a ladder to climb one rung at a time until each rung feels easy."
+          }
+        }
+      ]
+    }
+  ],
+  "vignette": [
+    {
+      "title": "Headaches and the search bar",
+      "subtype": "health",
+      "difficulty": "seeks_reassurance",
+      "severity": "moderate",
+      "insight": "good",
+      "presenting": "An adult client whose formulation is done: they fear an undetected brain tumor and check and search for symptoms many times a day. Today the intern and client build the hierarchy together.",
+      "profile": {
+        "obsessions": [
+          "Fear that an ordinary headache or blurry moment is a brain tumor that doctors missed",
+          "Fear of dying young because they didn't catch it in time"
+        ],
+        "overt_rituals": [
+          "Searching symptoms online for an hour or more after any headache",
+          "Testing their own balance and vision in the mirror",
+          "Booking doctor visits and asking for scans"
+        ],
+        "covert_rituals": [
+          "Mentally comparing today's headache with past ones",
+          "Scanning the body for new sensations"
+        ],
+        "reassurance_style": "Asks the intern whether a headache like theirs is ever a tumor, then asks what percent of headaches are serious.",
+        "avoidance": [
+          "Medical dramas and news stories about cancer",
+          "Visiting a friend who had a brain tumor",
+          "Reading the word 'tumor'"
+        ],
+        "parent": ""
+      },
+      "accommodation": "A partner answers health questions most evenings and has started hiding medical news from them."
+    },
+    {
+      "title": "What if none of this is real",
+      "subtype": "existential",
+      "difficulty": "resists",
+      "severity": "severe",
+      "insight": "fair",
+      "presenting": "An adult client with intrusive doubts about whether reality and other people are real. Their formulation is done, and they are wary of the next step. Today the intern and client build the hierarchy together.",
+      "profile": {
+        "obsessions": [
+          "Doubts that the world is real or that they themselves exist",
+          "Fear that the doubt will never stop and they will lose their mind"
+        ],
+        "overt_rituals": [
+          "Pinching themselves or touching objects to feel that they are real",
+          "Asking a sibling whether they seem real"
+        ],
+        "covert_rituals": [
+          "Arguing with the doubt in their head for hours, trying to prove reality",
+          "Replaying philosophy videos in their mind to find the answer"
+        ],
+        "reassurance_style": "Rarely asks outright. Instead argues that the doubt is reasonable and waits for the intern to disagree.",
+        "avoidance": [
+          "Looking at the night sky",
+          "Philosophy and science shows",
+          "Being alone in quiet rooms"
+        ],
+        "parent": ""
+      },
+      "accommodation": "A sibling steers conversations away from space, philosophy and death, and answers 'yes, you're real' when asked."
+    },
+    {
+      "title": "Hand sanitizer at recess",
+      "subtype": "pediatric",
+      "difficulty": "negotiates",
+      "severity": "mild",
+      "insight": "poor",
+      "presenting": "An elementary school student brought in by a parent for worries about germs at school. The formulation is done and the parent is in the room. Today the intern, student and parent build the hierarchy together.",
+      "profile": {
+        "obsessions": [
+          "Fear that germs from other kids will make them throw up",
+          "Feeling that their hands are 'sticky' after touching shared things"
+        ],
+        "overt_rituals": [
+          "Using hand sanitizer after touching anything shared at school",
+          "Washing hands before every snack, even at home",
+          "Refusing to sit on the classroom rug"
+        ],
+        "covert_rituals": [
+          "Counting how many times they touched something",
+          "Telling themselves 'I'm safe, I'm safe' silently"
+        ],
+        "reassurance_style": "Asks the parent, 'Will I throw up?' and bargains to keep sanitizer for 'just the really gross things.'",
+        "avoidance": [
+          "Playground equipment",
+          "The classroom rug",
+          "Sharing crayons or snacks"
+        ],
+        "parent": "A loving, worried parent who packs extra sanitizer in the backpack and answers 'you won't throw up' several times a day, and wants the plan to go slowly."
+      },
+      "accommodation": "The parent packs sanitizer, has asked the teacher to excuse the child from rug time, and answers questions about getting sick."
+    }
+  ]
+}
