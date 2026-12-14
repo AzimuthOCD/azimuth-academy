@@ -158,6 +158,8 @@ th { font-weight: 600; color: var(--ink-2); }
 }
 
 /* Review queue ----------------------------------------------------------- */
+.review-nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+.review-nav .btn { width: auto; }
 main.wide { max-width: 960px; }
 .module-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; }
 .module-tile { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--r-sm); text-decoration: none; color: var(--ink); background: var(--white); min-height: 44px; }

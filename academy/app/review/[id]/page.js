@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { currentUser, hasRole } from "../../../lib/auth.js";
-import { getContent, history, approvalBlockers, TYPE_LABELS } from "../../../lib/content.js";
+import { getContent, history, approvalBlockers, nextDraft, TYPE_LABELS } from "../../../lib/content.js";
 import ContentPreview from "../ContentPreview.js";
 import ReviewActions from "./ReviewActions.js";
 
@@ -20,10 +20,19 @@ export default async function ReviewItem({ params }) {
 
   const blockers = item.status === "draft" ? approvalBlockers(item) : [];
   const h = history(item.id);
+  const next = nextDraft(item);
+  const where = item.module_number ? `module ${item.module_number}` : "this group";
 
   return (
     <main className="wide">
-      <p className="small"><Link href={`/review?module=${item.module_number ?? ""}`}>Back to the queue</Link></p>
+      <nav className="review-nav small" aria-label="Review navigation">
+        <Link href={`/review?module=${item.module_number ?? ""}`}>Back to the queue</Link>
+        {next ? (
+          <Link className="btn" href={`/review/${next.id}`}>Next waiting item</Link>
+        ) : (
+          <span className="muted">Nothing else waiting in {where}</span>
+        )}
+      </nav>
       <h1>{TYPE_LABELS[item.type]} #{item.id}</h1>
       <p className="queue-meta">
         <span className="chip">{item.module_number ? `Module ${item.module_number}: ${item.module_title}` : item.type === "attitudes_item" ? "Attitudes check" : "No module"}</span>
@@ -52,6 +61,8 @@ export default async function ReviewItem({ params }) {
       ) : null}
 
       {item.review_note ? <p className="small"><strong>Review note:</strong> {item.review_note}</p> : null}
+
+      {next ? <p className="small muted">{next.left} other {next.left === 1 ? "item" : "items"} waiting in {where}.</p> : null}
 
       <ReviewActions id={item.id} status={item.status} type={item.type} payload={item.payload} canApprove={blockers.length === 0} />
 

@@ -144,6 +144,32 @@ register("data:text/javascript," + encodeURIComponent(
 const { proxy } = await import("../proxy.js");
 const { issueSession, SESSION_COOKIE } = await import("../lib/session.js");
 const { NextRequest } = await import("next/server");
+// ---------------------------------------------------------------- next item
+
+// Next walks a module's waiting items in queue order, wraps at the end, and
+// skips anything already decided.
+{
+  const m = 8;
+  C.insertDraft({ type: "checkpoint_q", moduleNumber: m, ord: 1, payload: goodMcq, generatedBy: "test" });
+  C.insertDraft({ type: "checkpoint_q", moduleNumber: m, ord: 2, payload: { ...goodMcq, stem: "Second?" }, generatedBy: "test" });
+  C.insertDraft({ type: "pretest_q", moduleNumber: m, ord: 0, payload: { ...goodMcq, stem: "Third?" }, generatedBy: "test" });
+  const order = C.listQueue({ status: "draft", moduleNumber: m }).map((r) => r.id);
+  const walk = order.map((rid) => C.nextDraft(C.getContent(rid))?.id);
+  check("next follows queue order", walk.slice(0, -1).every((n, i) => n === order[i + 1]), JSON.stringify({ order, walk }));
+  check("next wraps to the first waiting item", walk.at(-1) === order[0]);
+  check("next counts the others waiting", C.nextDraft(C.getContent(order[0])).left === order.length - 1);
+  C.reject(order[1], reviewer, "test");
+  check("next skips a decided item", C.nextDraft(C.getContent(order[0]))?.id === order[2]);
+  check("next works from a decided item", C.nextDraft(C.getContent(order[1]))?.id === order[2]);
+  check("next stays in the module", C.listQueue({ status: "draft", moduleNumber: m }).every((r) => C.nextDraft(C.getContent(r.id)) == null || C.getContent(C.nextDraft(C.getContent(r.id)).id).module_number === m));
+}
+{
+  const m = 10;
+  const ids = C.listQueue({ status: "draft", moduleNumber: m }).map((r) => r.id);
+  for (const rid of ids.slice(1)) C.reject(rid, reviewer, "test");
+  check("nothing next when it's the only one waiting", C.nextDraft(C.getContent(ids[0])) === null);
+}
+
 const req = (p, roles) => {
   const headers = roles ? { cookie: `${SESSION_COOKIE}=${issueSession(1, roles)}` } : {};
   return new NextRequest(new URL(p, "http://localhost:3000"), { headers });

@@ -237,6 +237,25 @@ export function listQueue({ status = "draft", type, moduleNumber } = {}) {
   });
 }
 
+/**
+ * The next item waiting for review in the same module, in queue order, so a
+ * reviewer can work through a module without going back to the list. Wraps to
+ * the module's first waiting item once the end is reached. Null when nothing
+ * else in the module is waiting. Attitudes items have no module and are
+ * grouped together the same way.
+ */
+export function nextDraft(row) {
+  const db = getDb();
+  const same = row.module_id == null ? "c.module_id IS NULL" : "c.module_id = ?";
+  const args = row.module_id == null ? [] : [row.module_id];
+  const after = db.prepare(`SELECT c.id FROM content c WHERE c.status = 'draft' AND ${same}
+    AND (c.type, c.ord, c.id) > (?, ?, ?) ORDER BY c.type, c.ord, c.id LIMIT 1`).get(...args, row.type, row.ord, row.id);
+  const first = after || db.prepare(`SELECT c.id FROM content c WHERE c.status = 'draft' AND ${same}
+    AND c.id != ? ORDER BY c.type, c.ord, c.id LIMIT 1`).get(...args, row.id);
+  const left = db.prepare(`SELECT COUNT(*) AS n FROM content c WHERE c.status = 'draft' AND ${same} AND c.id != ?`).get(...args, row.id).n;
+  return first ? { id: first.id, left } : null;
+}
+
 /** Counts by module and status, for the queue's overview. */
 export function queueCounts() {
   return getDb().prepare(`SELECT m.number AS module_number, c.status, COUNT(*) AS n
