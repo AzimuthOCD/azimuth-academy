@@ -1,0 +1,296 @@
+{
+  "module": 1,
+  "version": "2026-12-14",
+  "chunks": {
+    "4": {
+      "title": "ERP is a behavioral form of CBT with two parts",
+      "body": "ERP stands for exposure and response prevention. It is a behavioral form of cognitive behavioral therapy, and it has two parts that are always used together.\n\nExposure means the client deliberately approaches a trigger: a situation, object, image or thought that brings on the obsession. Exposure targets the obsession. Response prevention means the client holds back the compulsion, the avoidance or the reassurance seeking that would usually come next. Response prevention targets the compulsion.\n\nThe point of both parts is learning. In ERP the client discovers that the feared outcome doesn't happen, or that the distress is bearable and passes on its own without a ritual.\n\nWhat to remember: ERP is exposure plus response prevention, and its goal is new learning."
+    },
+    "5": {
+      "title": "How we got here",
+      "body": "OCD has been described for centuries. The earliest reports, from the 1600s, center on religious themes. In 1877 Westphal's writing gave English the terms obsession and compulsion. In the early 1900s, Janet and Freud explained OCD through nerve energy and psychoanalysis.\n\nBehavior therapy changed the picture. In 1958 Wolpe introduced systematic desensitization, built on conditioning research: a fear hierarchy, gradual exposure and relaxation. Its results for OCD were weak. In 1966 Victor Meyer added the missing piece, preventing rituals during exposure, and ERP for OCD began. From 1986 on, Foa and Kozak's emotional processing theory, and then Craske's inhibitory learning model, refined the account of how exposure works.\n\nWhat to remember: exposure alone was not enough for OCD. Adding response prevention is what made ERP effective."
+    },
+    "6": {
+      "title": "Who benefits from exposure based treatment",
+      "body": "Exposure is used across many anxiety related problems, but its role differs by condition.\n\nFor OCD, ERP is the first line psychotherapy. For body dysmorphic disorder and hoarding, ERP is adapted to the disorder. For hair pulling and skin picking, habit reversal or the ComB model leads, and ERP plays a smaller part. Panic disorder and agoraphobia are treated with interoceptive exposure (to body sensations) and in vivo exposure (to real situations). Social anxiety and specific phobia use in vivo exposure, often graded. In generalized anxiety, exposure to worry and uncertainty sits inside a wider CBT plan.\n\nERP is the gold standard for OCD specifically. For the anxiety disorders, the evidence supports exposure based CBT, so we call those exposure treatments.\n\nWhat to remember: ERP is first line for OCD, and the related disorders use exposure in adapted or smaller roles."
+    },
+    "7": {
+      "title": "ERP within the three waves of CBT",
+      "body": "ERP sits inside the larger family of CBT, which grew in three waves. Each wave explains OCD a little differently and brings its own tools.\n\nThe behavioral wave says compulsions are reinforced by the relief they bring, which blocks extinction of the fear. Its tools are education, exposure and response prevention. The cognitive wave says anxiety comes from catastrophic misappraisals, and avoidance keeps those appraisals from being disconfirmed. Its tools include behavioral experiments, the responsibility pie and examining the evidence. The acceptance wave says that trying to control intrusive thoughts backfires and that behavior should follow values. Its tools include mindfulness and ACT.\n\nWhat to remember: ERP is never relaxation training, reassurance or talk therapy about the fear. Insight oriented psychotherapy on its own is ineffective for OCD."
+    },
+    "8": {
+      "title": "What the outcomes show",
+      "body": "OCD takes a heavy toll. About 65 percent of people with OCD say the disorder badly impairs them in at least one major area of life, such as work or family.\n\nTherapy and medication work well together. When CBT with ERP is added for someone already taking a serotonin reuptake inhibitor (SRI), Y-BOCS scores improve by a further 25 to 45 percent. Among people who did not respond to an SRI by itself, somewhere between 40 and 74 percent go on to respond once CBT is added. For OCD that hasn't responded to usual care, intensive programs such as IOP and PHP see 70 to 80 percent of people respond. The combination of CBT and an SRI is also followed by less relapse after treatment stops than medication on its own.\n\nWhat to remember: adding ERP based CBT to medication improves outcomes and lowers relapse."
+    }
+  },
+  "retrieval": {
+    "4": {
+      "stem": "A client with contamination fears touches a public door handle in session, then reaches for hand sanitizer and says, 'Just this once.' What should the clinician do?",
+      "options": [
+        "Allow the sanitizer, since the exposure part is already done",
+        "Ask the client to hold off on the sanitizer, because skipping the ritual is the other half of ERP",
+        "Lead a breathing exercise so the client can settle before deciding",
+        "Mention that the handle was cleaned this morning"
+      ],
+      "answer": 1,
+      "rationale": "ERP has two parts: exposure to the trigger and response prevention of the ritual. Letting the sanitizer through is the tempting mistake, but it keeps the client from learning what happens without the ritual. A breathing exercise treats ERP as relaxation, and mentioning the cleaning is reassurance."
+    },
+    "5": {
+      "stem": "Wolpe's systematic desensitization gave weak results for OCD. What did Victor Meyer add in 1966 that created ERP for OCD?",
+      "options": [
+        "Preventing the client's rituals during exposure",
+        "Relaxation training during each exposure",
+        "A longer and more detailed fear hierarchy",
+        "Interpreting the meaning behind the obsessions"
+      ],
+      "answer": 0,
+      "rationale": "Meyer added response prevention: the client faces the trigger and holds back the ritual. Systematic desensitization already had a hierarchy, gradual exposure and relaxation, so more of those was not the missing piece. Interpreting the obsessions belongs to the psychoanalytic approaches that came before."
+    },
+    "6": {
+      "stem": "A new client's main problem is hair pulling. A colleague suggests standard ERP as the lead treatment. What fits the curriculum best?",
+      "options": [
+        "Standard ERP as the first line treatment, the same as for OCD",
+        "Interoceptive exposure to the urge to pull",
+        "Habit reversal or the ComB model as the lead approach, with ERP in a smaller role",
+        "Insight oriented therapy about why the pulling started"
+      ],
+      "answer": 2,
+      "rationale": "For hair pulling and skin picking, habit reversal or ComB leads and ERP plays a smaller part. Treating every OCD related problem like OCD is a common slip. Interoceptive exposure belongs to panic disorder, and insight oriented therapy alone does not treat these problems."
+    },
+    "7": {
+      "stem": "At the first session, a client says, 'I'm hoping we can talk through where these thoughts come from until they make sense.' What is the most accurate reply?",
+      "options": [
+        "Agree, since understanding the origin of the thoughts is what loosens OCD",
+        "Say you'll start with relaxation training so the fear feels manageable first",
+        "Promise to tell them whenever a thought is nothing to worry about",
+        "Explain that ERP means practicing facing triggers and holding off rituals, because talking about the fear alone doesn't help OCD"
+      ],
+      "answer": 3,
+      "rationale": "ERP is active practice, and insight oriented psychotherapy alone is ineffective for OCD. Agreeing to explore origins sounds supportive but leaves the compulsions untouched. Relaxation training and promising reassurance are two of the things ERP is not."
+    },
+    "8": {
+      "stem": "A client has taken an SRI for a year with little improvement and asks whether therapy is worth trying. What does the evidence in this module support telling them?",
+      "options": [
+        "Therapy rarely helps once medication hasn't worked",
+        "Adding CBT with ERP often turns SRI nonresponders into responders",
+        "They should stop the medication before starting ERP",
+        "A higher dose should come first, because therapy adds little on top of an SRI"
+      ],
+      "answer": 1,
+      "rationale": "Between 40 and 74 percent of SRI nonresponders respond once CBT is added. Assuming a nonresponder is out of options is the mistake behind the first answer. Medication changes are the prescriber's call, and the evidence supports combining the two."
+    }
+  },
+  "pretest": [
+    {
+      "stem": "What is the main aim of an exposure in ERP?",
+      "options": [
+        "For the client to feel calm by the end of the session",
+        "For the client to understand where the fear came from",
+        "For the client to learn something new about the feared outcome or about distress",
+        "For the clinician to prove the fear is irrational with evidence"
+      ],
+      "answer": 2,
+      "rationale": "Many people assume the aim is to feel calm by the end. In ERP the aim is learning: the client finds out that the feared outcome doesn't happen, or that the distress is bearable and passes. A client can stay distressed through a whole exposure and still learn what the exposure was for."
+    },
+    {
+      "stem": "A client with harm fears agrees to hold a knife while cooking and not to ask their partner afterward whether they 'seemed normal.' Which part of this plan is response prevention?",
+      "options": [
+        "Holding the knife",
+        "Not asking the partner for reassurance",
+        "Cooking a full meal",
+        "Rating distress at the start"
+      ],
+      "answer": 1,
+      "rationale": "Response prevention means holding back whatever would usually follow the trigger, and that includes reassurance seeking, not only visible rituals. Holding the knife is the exposure. Reassurance is easy to miss because it looks like an ordinary question."
+    },
+    {
+      "stem": "Where did ERP for OCD come from?",
+      "options": [
+        "Freud's psychoanalytic work in the early 1900s",
+        "Relaxation based systematic desensitization, used without changes",
+        "Mindfulness and acceptance training",
+        "Victor Meyer adding the prevention of rituals to exposure in 1966"
+      ],
+      "answer": 3,
+      "rationale": "Systematic desensitization (1958) gave weak results for OCD. Meyer's addition of response prevention in 1966 created ERP. Psychoanalytic and acceptance approaches came before and after, from different traditions."
+    },
+    {
+      "stem": "For which of these is ERP the first line psychotherapy?",
+      "options": [
+        "Hair pulling",
+        "Skin picking",
+        "OCD",
+        "Generalized anxiety"
+      ],
+      "answer": 2,
+      "rationale": "ERP is the first line psychotherapy for OCD. Hair pulling and skin picking are led by habit reversal or ComB, and generalized anxiety uses exposure to worry and uncertainty within a broader CBT plan."
+    },
+    {
+      "stem": "A client says relaxation exercises help them feel better after a trigger. How does an ERP clinician respond?",
+      "options": [
+        "Build relaxation into every exposure so the client stays comfortable",
+        "Teach relaxation first and begin exposures once the client can stay calm",
+        "Explain that ERP is a different treatment from relaxation, and that it asks the client to face triggers without escaping them",
+        "Drop the exposure plan, since relaxation is already helping"
+      ],
+      "answer": 2,
+      "rationale": "ERP is never relaxation training. Using relaxation to escape a trigger can work like a ritual, so it isn't how exposures are managed. Waiting for calm before starting exposure is a common mistake that can delay treatment indefinitely."
+    }
+  ],
+  "checkpoint": [
+    {
+      "stem": "A client washes after touching a trash can. In an ERP plan, which pairing matches each part to what it targets?",
+      "options": [
+        "Touching the trash can targets the compulsion; not washing targets the obsession",
+        "Touching the trash can targets the obsession; not washing targets the compulsion",
+        "Both parts target the obsession",
+        "Both parts target the client's general stress level"
+      ],
+      "answer": 1,
+      "rationale": "Exposure approaches the trigger, so it targets the obsession. Response prevention holds back the ritual, so it targets the compulsion. Mixing them up leads to plans that expose the client but leave the ritual in place."
+    },
+    {
+      "stem": "At the end of an exposure, a client says, 'My anxiety is still a 7 out of 10, so this didn't work.' What should the clinician do next?",
+      "options": [
+        "Ask what the client noticed about the feared outcome and whether the distress was bearable",
+        "Agree, and plan to repeat the exposure until the number reaches 2",
+        "Tell the client they did great and that next time will feel easier",
+        "Switch to a calming exercise so the session ends on a good note"
+      ],
+      "answer": 0,
+      "rationale": "Under inhibitory learning, distress doesn't have to drop for an exposure to work. The question is what the client learned. Making a distress number the endpoint, or promising that it will feel easier, teaches the client that distress is something to escape."
+    },
+    {
+      "stem": "Which of these is something a client can learn from an exposure, as this module describes it?",
+      "options": [
+        "That their fear was silly all along",
+        "That the feared outcome doesn't happen, or that the distress is bearable and passes",
+        "That rituals are the safest way to cope with triggers",
+        "That the therapist will keep them safe"
+      ],
+      "answer": 1,
+      "rationale": "The module names two kinds of learning: the feared outcome doesn't happen, or the distress is bearable and passes on its own. Calling the fear silly shames the client, and relying on the therapist for safety is a form of reassurance."
+    },
+    {
+      "stem": "Which sequence best describes how ERP developed?",
+      "options": [
+        "Inhibitory learning, then systematic desensitization, then response prevention",
+        "Psychoanalysis led directly to ERP in the early 1900s",
+        "Systematic desensitization (1958), then Meyer's response prevention (1966), then emotional processing theory and inhibitory learning",
+        "ERP began with Craske's inhibitory learning model"
+      ],
+      "answer": 2,
+      "rationale": "Wolpe's systematic desensitization came first and did poorly for OCD. Meyer added response prevention in 1966. Foa and Kozak's emotional processing theory and then Craske's inhibitory learning model followed from 1986 on."
+    },
+    {
+      "stem": "A colleague describes exposure as wearing the fear down until it is gone. Which model in ERP's history moved the focus from that idea to what the client learns?",
+      "options": [
+        "Wolpe's systematic desensitization",
+        "Craske's inhibitory learning model",
+        "Janet's nerve energy account",
+        "Westphal's early descriptions"
+      ],
+      "answer": 1,
+      "rationale": "Inhibitory learning holds that the original fear memory remains, and treatment builds competing safety learning. That moves the measure of success to what the client learned. Systematic desensitization relied on relaxation and gradual steps, and the earlier accounts predate behavior therapy."
+    },
+    {
+      "stem": "A client with panic disorder avoids exercise because a racing heart feels dangerous. Which exposure approach fits?",
+      "options": [
+        "Response prevention for checking rituals only",
+        "Habit reversal training",
+        "Interoceptive exposure to the body sensations, along with in vivo exposure to avoided situations",
+        "Relaxation training to keep the heart rate low"
+      ],
+      "answer": 2,
+      "rationale": "Panic disorder and agoraphobia are treated with interoceptive and in vivo exposure. Keeping the heart rate low is avoidance of the very sensation the client fears. Habit reversal belongs to hair pulling and skin picking."
+    },
+    {
+      "stem": "Which statement about ERP and OCD is accurate?",
+      "options": [
+        "ERP is the first line psychotherapy for OCD",
+        "ERP is mainly a treatment for generalized anxiety",
+        "ERP is a second line option after insight oriented therapy",
+        "ERP only applies to contamination fears"
+      ],
+      "answer": 0,
+      "rationale": "ERP is the first line psychotherapy for OCD across its presentations. Insight oriented therapy alone is ineffective for OCD, so it is not the place to start."
+    },
+    {
+      "stem": "During an exposure, a client asks, 'You'd tell me if this was actually dangerous, right?' What should the clinician do?",
+      "options": [
+        "Say, 'Of course, and this is completely safe'",
+        "Lead a breathing exercise to calm the client down",
+        "Stop the exposure and explore where the fear started",
+        "Decline to settle the doubt and encourage the client to stay with the uncertainty"
+      ],
+      "answer": 3,
+      "rationale": "The question asks for reassurance, and reassurance works like a ritual. Answering it settles the doubt for the client and blocks the learning the exposure is for. Breathing exercises and talking about origins turn ERP into relaxation or talk therapy."
+    },
+    {
+      "stem": "A client says, 'Can we spend today on why I have these thoughts? If I understood them, I think I could stop.' What should the clinician do?",
+      "options": [
+        "Spend the session exploring what the thoughts mean",
+        "Acknowledge the wish, explain that insight alone doesn't help OCD, and return to the planned exposure practice",
+        "Teach a relaxation script instead of exposure today",
+        "Reassure the client that the thoughts mean nothing"
+      ],
+      "answer": 1,
+      "rationale": "Insight oriented psychotherapy alone is ineffective for OCD, so the session goes back to practice. Exploring the meaning of the thoughts can itself become a way of figuring it out, a mental compulsion. Telling the client the thoughts mean nothing is reassurance."
+    },
+    {
+      "stem": "A client taking an SRI asks whether adding therapy changes the chance of relapse after treatment ends. What does the evidence in this module say?",
+      "options": [
+        "Relapse is about the same either way",
+        "Adding therapy raises the risk of relapse",
+        "Combined CBT and an SRI is followed by less relapse than an SRI alone",
+        "Only the medication dose affects relapse"
+      ],
+      "answer": 2,
+      "rationale": "Clients who get both CBT and an SRI relapse less once treatment stops than clients who take an SRI only. The other answers would discourage a client from a treatment with good evidence behind it."
+    }
+  ],
+  "explain_why": [
+    {
+      "prompt": "Explain why ERP needs both exposure and response prevention, and what goes wrong if the client does only the exposure part.",
+      "model_answer": "Exposure brings the client into contact with the trigger that sets off the obsession, and response prevention holds back the compulsion, avoidance or reassurance seeking that would usually follow. If the client faces the trigger and then does the ritual, the ritual gets the credit for whatever happens. The feared prediction is never tested, so the client doesn't learn anything new. Holding back the ritual is what lets the client find out that the feared outcome doesn't happen, or that the distress is bearable and passes. That learning is the point of ERP.",
+      "key_points": [
+        "Exposure targets the obsession by approaching the trigger",
+        "Response prevention targets the compulsion, including avoidance and reassurance seeking",
+        "A ritual after the exposure keeps the feared prediction from being tested",
+        "The aim is new learning about the feared outcome or about distress"
+      ],
+      "misconceptions": [
+        "Exposure alone is enough if the client stays in the situation long enough",
+        "Response prevention is optional once the client feels better"
+      ]
+    },
+    {
+      "prompt": "Explain why a clinician judges an exposure by what the client learned rather than by whether their distress dropped.",
+      "model_answer": "In this program, ERP works through inhibitory learning: the client builds safety learning strong enough to compete with the old danger learning. That learning can happen while distress stays high for the whole exposure. A client might learn that the feared outcome didn't happen, or that they could stand the distress and it passed without a ritual. Judging an exposure by a distress number pulls the clinician toward ending exposures early or choosing easy ones, and teaches the client that distress has to be escaped. Asking what the client learned keeps the focus on testing the feared prediction.",
+      "key_points": [
+        "The aim of exposure is new learning",
+        "Learning can happen while distress stays high",
+        "The client can learn the feared outcome doesn't happen, or that distress is bearable and passes",
+        "Judging by a distress number pulls toward ending early and treating distress as something to escape"
+      ],
+      "misconceptions": [
+        "An exposure only worked if the client felt calm by the end",
+        "Distress ratings are the best way to tell whether ERP is working"
+      ]
+    },
+    {
+      "prompt": "Explain why insight oriented talk therapy on its own isn't enough for OCD, and what ERP does differently.",
+      "model_answer": "Understanding where a fear came from, or why it makes no sense, doesn't change what the client does when the trigger shows up. The compulsions and avoidance continue, and each one brings quick relief that keeps the cycle going. That is why insight oriented psychotherapy alone is ineffective for OCD. ERP has the client practice approaching triggers while holding back rituals, avoidance and reassurance seeking, so the feared predictions get tested in real experience. The change comes from what the client learns by doing.",
+      "key_points": [
+        "Insight alone doesn't change the compulsions or avoidance",
+        "Rituals bring quick relief that keeps the cycle going",
+        "ERP is active practice: facing triggers with response prevention",
+        "Learning comes from testing predictions in experience"
+      ],
+      "misconceptions": [
+        "Once the client understands the origin of the fear, the compulsions will stop",
+        "ERP is a structured way of talking about the fear"
+      ]
+    }
+  ]
+}

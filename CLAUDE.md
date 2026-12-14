@@ -30,6 +30,10 @@ academy/
     generate.js          Drafting jobs: chunk text, questions, worked
                          examples, scenarios. One job at a time, in process.
                          Everything it writes is a draft.
+    drafts.js            Loads content/drafts/module-NN.json at boot: review
+                         queue content written in the repo, through the same
+                         checks as a drafting job. Drafts only, idempotent,
+                         and a rejected draft stays rejected.
     deck.js              Deck export parser and the BTTI slide map, shared
                          by scripts/ingest-deck.mjs and sources.js
     sources.js           Stores the BTTI slides' text from an uploaded export,
@@ -153,6 +157,11 @@ so if a change seems to need it, stop and ask Lukas.
   months; one rehearsal a month, all eight skills in turn, on a new subtype.
   Overdue or low results are flagged for supervisors only, while the intern
   is active.
+- Drafts in the repo (2026-12-14): the first full set of review queue
+  content is written as `content/drafts/module-NN.json` and loaded at boot,
+  instead of clicking through in-app drafting module by module. BTTI
+  paraphrases are committed with their citations; `scripts/drafts-test.mjs`
+  checks them against the local deck export (never committed).
 - BTTI-derived slides (Pollard, Saxena 2024): 8, 19, 20 to 23, 28 to 31, 36 to
   39, 45. Paraphrase and cite; never reproduce verbatim.
 
