@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { currentUser, hasRole } from "../../../lib/auth.js";
-import { getContent, history, approvalBlockers, nextDraft, TYPE_LABELS } from "../../../lib/content.js";
+import { getContent, history, approvalBlockers, nextDraft, TYPES, TYPE_LABELS } from "../../../lib/content.js";
 import ContentPreview from "../ContentPreview.js";
 import ReviewActions from "./ReviewActions.js";
 
@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 
 const STATUS_LABELS = { draft: "Waiting for review", approved: "Approved", rejected: "Rejected", retired: "Retired" };
 
-export default async function ReviewItem({ params }) {
+export default async function ReviewItem({ params, searchParams }) {
   const user = await currentUser();
   if (!user) redirect("/login");
   if (!hasRole(user, "site_supervisor")) redirect("/");
@@ -20,17 +20,23 @@ export default async function ReviewItem({ params }) {
 
   const blockers = item.status === "draft" ? approvalBlockers(item) : [];
   const h = history(item.id);
-  const next = nextDraft(item);
-  const where = item.module_number ? `module ${item.module_number}` : "this group";
+  // The queue's type filter rides along in ?type=, so Next stays in it.
+  const sp = await searchParams;
+  const type = TYPES.includes(sp.type) ? sp.type : "";
+  const qs = type ? `?type=${type}` : "";
+  const next = nextDraft(item, { type });
+  const group = item.module_number ? `module ${item.module_number}` : "this group";
+  const label = type ? TYPE_LABELS[type].toLowerCase() : "item";
+  const noun = (n) => (n === 1 ? label : label.endsWith("why") ? `${label} items` : `${label}s`);
 
   return (
     <main className="wide">
       <nav className="review-nav small" aria-label="Review navigation">
-        <Link href={`/review?module=${item.module_number ?? ""}`}>Back to the queue</Link>
+        <Link href={`/review?module=${item.module_number ?? ""}${type ? `&type=${type}` : ""}`}>Back to the queue</Link>
         {next ? (
-          <Link className="btn" href={`/review/${next.id}`}>Next waiting item</Link>
+          <Link className="btn" href={`/review/${next.id}${qs}`}>Next waiting item</Link>
         ) : (
-          <span className="muted">Nothing else waiting in {where}</span>
+          <span className="muted">No other {noun(2)} waiting in {group}</span>
         )}
       </nav>
       <h1>{TYPE_LABELS[item.type]} #{item.id}</h1>
@@ -62,9 +68,9 @@ export default async function ReviewItem({ params }) {
 
       {item.review_note ? <p className="small"><strong>Review note:</strong> {item.review_note}</p> : null}
 
-      {next ? <p className="small muted">{next.left} other {next.left === 1 ? "item" : "items"} waiting in {where}.</p> : null}
+      {next ? <p className="small muted">{next.left} other {noun(next.left)} waiting in {group}.</p> : null}
 
-      <ReviewActions id={item.id} status={item.status} type={item.type} payload={item.payload} canApprove={blockers.length === 0} />
+      <ReviewActions qs={qs} id={item.id} status={item.status} type={item.type} payload={item.payload} canApprove={blockers.length === 0} />
 
       <div className="card">
         <h2>Provenance</h2>
