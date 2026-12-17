@@ -50,7 +50,7 @@ function fromForm(fields, original) {
 
 const pretty = (k) => k.replace(/_/g, " ").replace(/^./, (c) => c.toUpperCase());
 
-export default function ReviewActions({ id, status, type, payload, canApprove }) {
+export default function ReviewActions({ qs = "", id, status, type, payload, canApprove }) {
   const router = useRouter();
   const [mode, setMode] = useState(null); // "reject" | "retire" | "edit"
   const [note, setNote] = useState("");
@@ -74,7 +74,7 @@ export default function ReviewActions({ id, status, type, payload, canApprove })
       }
       setMode(null);
       setNote("");
-      if (j.id && j.id !== id) router.push(`/review/${j.id}`);
+      if (j.id && j.id !== id) router.push(`/review/${j.id}${qs}`);
       else router.refresh();
     } finally {
       setBusy(false);

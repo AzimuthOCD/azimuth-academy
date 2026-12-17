@@ -90,7 +90,7 @@ export default async function ReviewQueue({ searchParams }) {
           <ul className="queue">
             {rows.map((r) => (
               <li key={r.id}>
-                <Link href={`/review/${r.id}`} className="queue-row">
+                <Link href={`/review/${r.id}${type ? `?type=${type}` : ""}`} className="queue-row">
                   <span className="queue-meta small">
                     <span className="chip">{r.module_number ? `M${r.module_number}` : r.type === "attitudes_item" ? "Attitudes" : "No module"}</span>
                     <span className="chip">{TYPE_LABELS[r.type]}</span>

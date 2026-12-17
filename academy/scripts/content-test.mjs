@@ -164,6 +164,20 @@ const { NextRequest } = await import("next/server");
   check("next stays in the module", C.listQueue({ status: "draft", moduleNumber: m }).every((r) => C.nextDraft(C.getContent(r.id)) == null || C.getContent(C.nextDraft(C.getContent(r.id)).id).module_number === m));
 }
 {
+  // With the queue filtered to one type, next stays in that type.
+  const m = 8;
+  for (const ord of [3, 4]) C.insertDraft({ type: "checkpoint_q", moduleNumber: m, ord, payload: { ...goodMcq, stem: `More ${ord}?` }, generatedBy: "test" });
+  const order = C.listQueue({ status: "draft", moduleNumber: m, type: "checkpoint_q" }).map((r) => r.id);
+  const walk = order.map((rid) => C.nextDraft(C.getContent(rid), { type: "checkpoint_q" })?.id);
+  check("next with a type stays in that type", walk.every((n) => n == null || C.getContent(n).type === "checkpoint_q"));
+  check("next with a type wraps within it", order.length > 2 && walk.at(-1) === order[0]);
+  const pre = C.listQueue({ status: "draft", moduleNumber: m, type: "pretest_q" })[0].id;
+  check("next with a type from another type lands in the filtered type", C.getContent(C.nextDraft(C.getContent(pre), { type: "checkpoint_q" }).id).type === "checkpoint_q");
+  check("next with a type counts only that type", C.nextDraft(C.getContent(order[0]), { type: "checkpoint_q" }).left === order.length - 1);
+  const only = C.listQueue({ status: "draft", moduleNumber: m, type: "pretest_q" });
+  check("nothing next when it's the only one of its type", only.length !== 1 || C.nextDraft(C.getContent(only[0].id), { type: "pretest_q" }) === null);
+}
+{
   const m = 10;
   const ids = C.listQueue({ status: "draft", moduleNumber: m }).map((r) => r.id);
   for (const rid of ids.slice(1)) C.reject(rid, reviewer, "test");

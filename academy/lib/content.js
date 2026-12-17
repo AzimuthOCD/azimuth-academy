@@ -242,17 +242,20 @@ export function listQueue({ status = "draft", type, moduleNumber } = {}) {
  * reviewer can work through a module without going back to the list. Wraps to
  * the module's first waiting item once the end is reached. Null when nothing
  * else in the module is waiting. Attitudes items have no module and are
- * grouped together the same way.
+ * grouped together the same way. With a type, only items of that type count,
+ * so a reviewer who filtered the queue to one type stays in it.
  */
-export function nextDraft(row) {
+export function nextDraft(row, { type } = {}) {
   const db = getDb();
-  const same = row.module_id == null ? "c.module_id IS NULL" : "c.module_id = ?";
+  const where = ["c.status = 'draft'", row.module_id == null ? "c.module_id IS NULL" : "c.module_id = ?"];
   const args = row.module_id == null ? [] : [row.module_id];
-  const after = db.prepare(`SELECT c.id FROM content c WHERE c.status = 'draft' AND ${same}
+  if (type) { where.push("c.type = ?"); args.push(type); }
+  const base = where.join(" AND ");
+  const after = db.prepare(`SELECT c.id FROM content c WHERE ${base}
     AND (c.type, c.ord, c.id) > (?, ?, ?) ORDER BY c.type, c.ord, c.id LIMIT 1`).get(...args, row.type, row.ord, row.id);
-  const first = after || db.prepare(`SELECT c.id FROM content c WHERE c.status = 'draft' AND ${same}
+  const first = after || db.prepare(`SELECT c.id FROM content c WHERE ${base}
     AND c.id != ? ORDER BY c.type, c.ord, c.id LIMIT 1`).get(...args, row.id);
-  const left = db.prepare(`SELECT COUNT(*) AS n FROM content c WHERE c.status = 'draft' AND ${same} AND c.id != ?`).get(...args, row.id).n;
+  const left = db.prepare(`SELECT COUNT(*) AS n FROM content c WHERE ${base} AND c.id != ?`).get(...args, row.id).n;
   return first ? { id: first.id, left } : null;
 }
 
