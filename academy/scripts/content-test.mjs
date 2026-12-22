@@ -157,9 +157,14 @@ const { NextRequest } = await import("next/server");
   const walk = order.map((rid) => C.nextDraft(C.getContent(rid))?.id);
   check("next follows queue order", walk.slice(0, -1).every((n, i) => n === order[i + 1]), JSON.stringify({ order, walk }));
   check("next wraps to the first waiting item", walk.at(-1) === order[0]);
+  const back = order.map((rid) => C.prevDraft(C.getContent(rid))?.id);
+  check("previous follows queue order backwards", back.slice(1).every((n, i) => n === order[i]));
+  check("previous wraps to the last waiting item", back[0] === order.at(-1));
   check("next counts the others waiting", C.nextDraft(C.getContent(order[0])).left === order.length - 1);
   C.reject(order[1], reviewer, "test");
   check("next skips a decided item", C.nextDraft(C.getContent(order[0]))?.id === order[2]);
+  check("previous skips a decided item", C.prevDraft(C.getContent(order[2]))?.id === order[0]);
+  check("previous works from a decided item", C.prevDraft(C.getContent(order[1]))?.id === order[0]);
   check("next works from a decided item", C.nextDraft(C.getContent(order[1]))?.id === order[2]);
   check("next stays in the module", C.listQueue({ status: "draft", moduleNumber: m }).every((r) => C.nextDraft(C.getContent(r.id)) == null || C.getContent(C.nextDraft(C.getContent(r.id)).id).module_number === m));
 }
@@ -173,6 +178,8 @@ const { NextRequest } = await import("next/server");
   check("next with a type wraps within it", order.length > 2 && walk.at(-1) === order[0]);
   const pre = C.listQueue({ status: "draft", moduleNumber: m, type: "pretest_q" })[0].id;
   check("next with a type from another type lands in the filtered type", C.getContent(C.nextDraft(C.getContent(pre), { type: "checkpoint_q" }).id).type === "checkpoint_q");
+  const typedBack = order.map((rid) => C.prevDraft(C.getContent(rid), { type: "checkpoint_q" })?.id);
+  check("previous with a type stays in it and wraps", typedBack[0] === order.at(-1) && typedBack.slice(1).every((n, i) => n === order[i]));
   check("next with a type counts only that type", C.nextDraft(C.getContent(order[0]), { type: "checkpoint_q" }).left === order.length - 1);
   const only = C.listQueue({ status: "draft", moduleNumber: m, type: "pretest_q" });
   check("nothing next when it's the only one of its type", only.length !== 1 || C.nextDraft(C.getContent(only[0].id), { type: "pretest_q" }) === null);
@@ -182,6 +189,7 @@ const { NextRequest } = await import("next/server");
   const ids = C.listQueue({ status: "draft", moduleNumber: m }).map((r) => r.id);
   for (const rid of ids.slice(1)) C.reject(rid, reviewer, "test");
   check("nothing next when it's the only one waiting", C.nextDraft(C.getContent(ids[0])) === null);
+  check("nothing previous either", C.prevDraft(C.getContent(ids[0])) === null);
 }
 
 const req = (p, roles) => {

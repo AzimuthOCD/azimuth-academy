@@ -246,17 +246,26 @@ export function listQueue({ status = "draft", type, moduleNumber } = {}) {
  * so a reviewer who filtered the queue to one type stays in it.
  */
 export function nextDraft(row, { type } = {}) {
+  return adjacentDraft(row, type, ">", "ASC");
+}
+
+/** nextDraft in the other direction, wrapping from the first to the last. */
+export function prevDraft(row, { type } = {}) {
+  return adjacentDraft(row, type, "<", "DESC");
+}
+
+function adjacentDraft(row, type, cmp, dir) {
   const db = getDb();
   const where = ["c.status = 'draft'", row.module_id == null ? "c.module_id IS NULL" : "c.module_id = ?"];
   const args = row.module_id == null ? [] : [row.module_id];
   if (type) { where.push("c.type = ?"); args.push(type); }
   const base = where.join(" AND ");
-  const after = db.prepare(`SELECT c.id FROM content c WHERE ${base}
-    AND (c.type, c.ord, c.id) > (?, ?, ?) ORDER BY c.type, c.ord, c.id LIMIT 1`).get(...args, row.type, row.ord, row.id);
-  const first = after || db.prepare(`SELECT c.id FROM content c WHERE ${base}
-    AND c.id != ? ORDER BY c.type, c.ord, c.id LIMIT 1`).get(...args, row.id);
+  const order = `ORDER BY c.type ${dir}, c.ord ${dir}, c.id ${dir} LIMIT 1`;
+  const found = db.prepare(`SELECT c.id FROM content c WHERE ${base}
+    AND (c.type, c.ord, c.id) ${cmp} (?, ?, ?) ${order}`).get(...args, row.type, row.ord, row.id)
+    || db.prepare(`SELECT c.id FROM content c WHERE ${base} AND c.id != ? ${order}`).get(...args, row.id);
   const left = db.prepare(`SELECT COUNT(*) AS n FROM content c WHERE ${base} AND c.id != ?`).get(...args, row.id).n;
-  return first ? { id: first.id, left } : null;
+  return found ? { id: found.id, left } : null;
 }
 
 /** Counts by module and status, for the queue's overview. */
