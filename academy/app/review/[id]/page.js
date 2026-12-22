@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { currentUser, hasRole } from "../../../lib/auth.js";
-import { getContent, history, approvalBlockers, nextDraft, TYPES, TYPE_LABELS } from "../../../lib/content.js";
+import { getContent, history, approvalBlockers, nextDraft, prevDraft, TYPES, TYPE_LABELS } from "../../../lib/content.js";
 import ContentPreview from "../ContentPreview.js";
 import ReviewActions from "./ReviewActions.js";
 
@@ -25,6 +25,7 @@ export default async function ReviewItem({ params, searchParams }) {
   const type = TYPES.includes(sp.type) ? sp.type : "";
   const qs = type ? `?type=${type}` : "";
   const next = nextDraft(item, { type });
+  const prev = prevDraft(item, { type });
   const group = item.module_number ? `module ${item.module_number}` : "this group";
   const label = type ? TYPE_LABELS[type].toLowerCase() : "item";
   const noun = (n) => (n === 1 ? label : label.endsWith("why") ? `${label} items` : `${label}s`);
@@ -34,7 +35,10 @@ export default async function ReviewItem({ params, searchParams }) {
       <nav className="review-nav small" aria-label="Review navigation">
         <Link href={`/review?module=${item.module_number ?? ""}${type ? `&type=${type}` : ""}`}>Back to the queue</Link>
         {next ? (
-          <Link className="btn" href={`/review/${next.id}${qs}`}>Next waiting item</Link>
+          <span className="review-steps">
+            <Link className="btn btn-secondary" href={`/review/${prev.id}${qs}`} aria-label="Previous waiting item">Previous</Link>
+            <Link className="btn" href={`/review/${next.id}${qs}`} aria-label="Next waiting item">Next</Link>
+          </span>
         ) : (
           <span className="muted">No other {noun(2)} waiting in {group}</span>
         )}
